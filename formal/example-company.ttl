@@ -1,0 +1,1644 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ex: <https://example.org/o2a-example-company/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix o2a: <https://w3id.org/o2a/> .
+ex:acme-digital-leisure-services\/ca-cusned a o2a:ConfigurationArtifact ;
+	o2a:customer_types ex:hotels ;
+	o2a:kind "CA_CUSNED" ;
+	o2a:needs ex:plan-staff-shifts , ex:take-bookings-online ;
+	o2a:state o2a:Validated .
+ex:acme-digital-leisure-services\/ca-gtmacc a o2a:ConfigurationArtifact ;
+	o2a:external_offering_stages ex:app-units\/growth , ex:app-units\/scale , ex:corporate-units\/running , ex:platform-units\/running ;
+	o2a:kind o2a:CAGTMACC ;
+	o2a:state o2a:Validated .
+ex:acme-digital-leisure-services\/ca-offtax a o2a:ConfigurationArtifact ;
+	o2a:kind "CA_OFFTAX" ;
+	o2a:state o2a:Iterated .
+ex:acme-digital-leisure-services\/ca-plmgmt a o2a:ConfigurationArtifact ;
+	o2a:kind "CA_PLMGMT" ;
+	o2a:state o2a:Validated .
+ex:acme-digital-leisure-services\/ca-shrsvc a o2a:ConfigurationArtifact ;
+	o2a:kind o2a:CASHRSVC ;
+	o2a:state o2a:Validated .
+ex:acme-digital-leisure-services\/ca-unilif a o2a:ConfigurationArtifact ;
+	o2a:kind o2a:CAUNILIF ;
+	o2a:state o2a:Iterated .
+ex:acme-digital-leisure-services\/ca-unityp a o2a:ConfigurationArtifact ;
+	o2a:kind "CA_UNITYP" ;
+	o2a:state o2a:Iterated .
+ex:acme-digital-leisure-services a o2a:Organization ;
+	o2a:configuration _:c14n139 ;
+	o2a:operational true ;
+	o2a:root ex:head-office ;
+	o2a:unit_of_account _:c14n147 .
+ex:add-on-market\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:PercentageTake ;
+	o2a:sla _:c14n48 ;
+	o2a:terms _:c14n146 ;
+	o2a:valid_from "2027-05-01"^^xsd:date .
+ex:add-on-market a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n51 ;
+	o2a:equation o2a:PercentageTake ;
+	o2a:name "Add-on market" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:marketplaces .
+ex:analytics-venture-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:analytics-venture .
+ex:analytics-venture-jv a o2a:JointVenture ;
+	o2a:cap_table_allocation _:c14n101 , _:c14n58 ;
+	o2a:constructors ex:booking-team , ex:technology-department ;
+	o2a:contract_node ex:analytics-venture ;
+	o2a:parties ex:booking-team , ex:technology-department ;
+	o2a:retains_revenue true ;
+	o2a:shares _:c14n26 , _:c14n89 ;
+	o2a:sources ex:analytics-venture-default ;
+	o2a:state "ACTIVE" ;
+	o2a:unit_type ex:app-units ;
+	o2a:variant "JOINT_VENTURE" .
+ex:analytics-venture-manual-sale a o2a:ManualSale ;
+	o2a:amount "1000"^^xsd:decimal ;
+	o2a:made_on "2027-09-30"^^xsd:date ;
+	o2a:payer ex:hotel ;
+	o2a:seller ex:analytics-venture ;
+	o2a:to_wallet ex:analytics-venture-default .
+ex:analytics-venture-payout-to-booking-team a o2a:DirectTransfer ;
+	o2a:amount "300"^^xsd:decimal ;
+	o2a:from_node ex:analytics-venture ;
+	o2a:from_wallet ex:analytics-venture-default ;
+	o2a:made_on "2027-12-31"^^xsd:date ;
+	o2a:to_node ex:booking-team ;
+	o2a:to_wallet ex:booking-team-default .
+ex:analytics-venture\/cap-table a o2a:CapTable ;
+	o2a:lines _:c14n154 , _:c14n157 ;
+	o2a:node ex:analytics-venture .
+ex:analytics-venture a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:is_contract_node true ;
+	o2a:lifecycle_stage ex:app-units\/growth ;
+	o2a:name "Analytics Venture" ;
+	o2a:unit_type ex:app-units .
+ex:app-marketplace\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "listed app" ;
+	o2a:sla _:c14n27 ;
+	o2a:terms _:c14n86 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:app-marketplace a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n94 ;
+	o2a:equation o2a:UnitBased ;
+	o2a:name "app marketplace" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:app-platform\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n85 ;
+	o2a:terms _:c14n24 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:app-platform a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n87 ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:equation_changes _:c14n121 ;
+	o2a:name "app platform" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:app-units\/growth a o2a:NodeLifecycleStage ;
+	o2a:name "Growth" ;
+	o2a:unit_type ex:app-units .
+ex:app-units\/launch a o2a:NodeLifecycleStage ;
+	o2a:name "Launch" ;
+	o2a:unit_type ex:app-units .
+ex:app-units\/scale a o2a:NodeLifecycleStage ;
+	o2a:name "Scale" ;
+	o2a:unit_type ex:app-units .
+ex:app-units a o2a:UnitType ;
+	o2a:hierarchy_permission _:c14n80 ;
+	o2a:may_provide_shared_services false ;
+	o2a:name "App units" ;
+	o2a:node_archetype o2a:Core .
+ex:applications a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:Application ;
+	o2a:connections _:c14n112 ;
+	o2a:default_equation o2a:Plan ;
+	o2a:name "Applications" ;
+	o2a:selling_unit_types ex:app-units .
+ex:booking-app-pro a o2a:OrdinaryOffering ;
+	o2a:equation o2a:PerSeat ;
+	o2a:name "booking app pro" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "DRAFT" ;
+	o2a:taxonomy_type ex:applications .
+ex:booking-app-wallet a o2a:Wallet ;
+	o2a:kind o2a:OfferingWallet ;
+	o2a:offering ex:booking-app ;
+	o2a:owner ex:booking-team .
+ex:booking-app\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:PerSeat ;
+	o2a:offering_unit "seat" ;
+	o2a:sla _:c14n2 ;
+	o2a:terms _:c14n117 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:booking-app\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:PerSeat ;
+	o2a:offering_unit "seat" ;
+	o2a:sla _:c14n96 ;
+	o2a:terms _:c14n73 ;
+	o2a:valid_from "2027-04-01"^^xsd:date .
+ex:booking-app\/v3 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n63 ;
+	o2a:terms _:c14n57 ;
+	o2a:valid_from "2027-06-01"^^xsd:date .
+ex:booking-app a o2a:OrdinaryOffering ;
+	o2a:allocation_headcount 3 ;
+	o2a:allocation_weight 6000 ;
+	o2a:billable_interface _:c14n14 ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:equation_changes _:c14n44 ;
+	o2a:external_sale_mark true ;
+	o2a:name "booking app" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "RETIRED" ;
+	o2a:taxonomy_type ex:applications .
+ex:booking-team-buys-cloud-capacity a o2a:Purchase ;
+	o2a:buyer ex:booking-team ;
+	o2a:cost_reading _:c14n33 ;
+	o2a:offering ex:cloud-capacity ;
+	o2a:parties ex:booking-team , ex:cloud-provider ;
+	o2a:seller ex:cloud-provider ;
+	o2a:state "ACTIVE" ;
+	o2a:terms "50 hours at 2 euros" .
+ex:booking-team-buys-data-pipeline a o2a:Purchase ;
+	o2a:buyer ex:booking-team ;
+	o2a:cost_reading _:c14n102 ;
+	o2a:offering ex:data-pipeline ;
+	o2a:parties ex:booking-team , ex:technology-department ;
+	o2a:seller ex:technology-department ;
+	o2a:state "ACTIVE" .
+ex:booking-team-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:booking-team .
+ex:booking-team-pays-cloud-capacity\/2027-01 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n49 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-01-31"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-cloud-capacity .
+ex:booking-team-pays-cloud-capacity\/2027-02 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n120 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-02-28"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-cloud-capacity .
+ex:booking-team-pays-cloud-capacity\/2027-03 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n28 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-03-31"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-cloud-capacity .
+ex:booking-team-pays-cloud-capacity\/2027-04 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n16 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-cloud-capacity .
+ex:booking-team-pays-data-pipeline\/2027-01 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n122 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-01-31"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-data-pipeline ;
+	o2a:to_wallet ex:data-pipeline-wallet .
+ex:booking-team-pays-data-pipeline\/2027-02 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n148 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-02-28"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-data-pipeline ;
+	o2a:to_wallet ex:data-pipeline-wallet .
+ex:booking-team-pays-data-pipeline\/2027-03 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n164 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-03-31"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-data-pipeline ;
+	o2a:to_wallet ex:data-pipeline-wallet .
+ex:booking-team-pays-data-pipeline\/2027-04 a o2a:PurchasePayment ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:cost_reading _:c14n20 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:purchase ex:booking-team-buys-data-pipeline ;
+	o2a:to_wallet ex:data-pipeline-wallet .
+ex:booking-team-support-tool a o2a:DirectCost ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:kind o2a:FixedCost ;
+	o2a:node ex:booking-team ;
+	o2a:offering ex:booking-app ;
+	o2a:recorded_on "2027-08-31"^^xsd:date .
+ex:booking-team-testing-tool a o2a:DirectCost ;
+	o2a:amount "100"^^xsd:decimal ;
+	o2a:kind o2a:GeneralCOGS ;
+	o2a:node ex:booking-team ;
+	o2a:recorded_on "2027-07-31"^^xsd:date .
+ex:booking-team-unit-lead a o2a:PersonHolder .
+ex:booking-team\/cap-table a o2a:CapTable ;
+	o2a:lines _:c14n106 , _:c14n66 ;
+	o2a:node ex:booking-team .
+ex:booking-team a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:employee_headcount 5 ;
+	o2a:lifecycle_stage ex:app-units\/growth ;
+	o2a:name "Booking Team" ;
+	o2a:unit_type ex:app-units .
+ex:channel-manager\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "property" ;
+	o2a:sla _:c14n75 ;
+	o2a:terms _:c14n119 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:channel-manager a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n67 ;
+	o2a:equation o2a:UnitBased ;
+	o2a:name "channel manager" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:cloud-capacity\/v1 a o2a:BillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "hour" ;
+	o2a:terms _:c14n81 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:cloud-capacity\/v2 a o2a:BillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "hour" ;
+	o2a:terms _:c14n125 ;
+	o2a:valid_from "2027-07-01"^^xsd:date .
+ex:cloud-capacity a o2a:ExternalOffering ;
+	o2a:archetype o2a:InfrastructureCapacity ;
+	o2a:billable_interface _:c14n97 ;
+	o2a:equation o2a:UnitBased ;
+	o2a:name "cloud capacity" ;
+	o2a:owner ex:cloud-provider ;
+	o2a:state "ACTIVE" .
+ex:cloud-provider-split a o2a:RevenueSplit ;
+	o2a:parties ex:cloud-provider , ex:technology-department ;
+	o2a:shares _:c14n6 ;
+	o2a:sources ex:data-pipeline-wallet ;
+	o2a:state "ACTIVE" ;
+	o2a:variant o2a:StandaloneRevenueSplit .
+ex:cloud-provider a o2a:ExternalNode ;
+	o2a:name "cloud provider" .
+ex:corporate-units\/running a o2a:NodeLifecycleStage ;
+	o2a:name "Running" ;
+	o2a:unit_type ex:corporate-units .
+ex:corporate-units a o2a:UnitType ;
+	o2a:hierarchy_permission _:c14n160 ;
+	o2a:may_provide_shared_services false ;
+	o2a:name "Corporate units" ;
+	o2a:node_archetype o2a:Container .
+ex:data-pipeline-wallet a o2a:Wallet ;
+	o2a:kind o2a:OfferingWallet ;
+	o2a:offering ex:data-pipeline ;
+	o2a:owner ex:technology-department .
+ex:data-pipeline\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "run" ;
+	o2a:sla _:c14n29 ;
+	o2a:terms _:c14n15 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:data-pipeline a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n91 ;
+	o2a:equation o2a:UnitBased ;
+	o2a:name "data pipeline" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:delivery-services a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:ProfessionalService ;
+	o2a:default_equation o2a:TimeAndMaterials ;
+	o2a:name "Delivery services" ;
+	o2a:selling_unit_types ex:platform-units .
+ex:design-studio a o2a:ExternalNode ;
+	o2a:name "design studio" .
+ex:guest-messaging-app\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:PerSeat ;
+	o2a:offering_unit "seat" ;
+	o2a:sla _:c14n25 ;
+	o2a:terms _:c14n143 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:guest-messaging-app a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n115 ;
+	o2a:equation o2a:PerSeat ;
+	o2a:name "guest messaging app" ;
+	o2a:owner ex:messaging-team ;
+	o2a:state "DEPRECATED" ;
+	o2a:taxonomy_type ex:applications .
+ex:guest-suite-wallet a o2a:Wallet ;
+	o2a:kind o2a:BundleWallet ;
+	o2a:offering ex:guest-suite .
+ex:guest-suite\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n118 ;
+	o2a:terms _:c14n153 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:guest-suite a o2a:Bundle ;
+	o2a:billable_interface _:c14n129 ;
+	o2a:components ex:channel-manager , ex:guest-messaging-app ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:name "Guest suite" ;
+	o2a:state "DEPRECATED" ;
+	o2a:taxonomy_type ex:suites .
+ex:guesthouse-buys-add-on-market a o2a:Purchase ;
+	o2a:buyer ex:guesthouse ;
+	o2a:offering ex:add-on-market ;
+	o2a:parties ex:booking-team , ex:guesthouse ;
+	o2a:seller ex:booking-team ;
+	o2a:state "ACTIVE" .
+ex:guesthouse-buys-booking-app a o2a:Purchase ;
+	o2a:buyer ex:guesthouse ;
+	o2a:offering ex:booking-app ;
+	o2a:parties ex:booking-team , ex:guesthouse ;
+	o2a:seller ex:booking-team ;
+	o2a:state "ACTIVE" .
+ex:guesthouse-pays-booking-app\/2027-04 a o2a:PurchasePayment ;
+	o2a:amount "200"^^xsd:decimal ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:purchase ex:guesthouse-buys-booking-app ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:guesthouse a o2a:ExternalBuyer ;
+	o2a:customer_type ex:hotels ;
+	o2a:name "guesthouse" .
+ex:head-office-buys-cloud-capacity a o2a:Purchase ;
+	o2a:buyer ex:head-office ;
+	o2a:offering ex:cloud-capacity ;
+	o2a:parties ex:cloud-provider , ex:head-office ;
+	o2a:seller ex:cloud-provider ;
+	o2a:state "ACTIVE" .
+ex:head-office-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:head-office .
+ex:head-office-invests-in-booking-team\/lump-sum-released a o2a:DirectTransfer ;
+	o2a:amount "2000"^^xsd:decimal ;
+	o2a:from_node ex:head-office ;
+	o2a:from_wallet ex:head-office-default ;
+	o2a:made_on "2027-04-02"^^xsd:date ;
+	o2a:to_node ex:booking-team ;
+	o2a:to_wallet ex:booking-team-default .
+ex:head-office-invests-in-booking-team\/lump-sum a o2a:Disbursement ;
+	o2a:amount "2000"^^xsd:decimal ;
+	o2a:kind "LUMP_SUM" ;
+	o2a:release_milestone ex:head-office-invests-in-booking-team\/m1 .
+ex:head-office-invests-in-booking-team\/m1 a o2a:Milestone ;
+	o2a:accepted_at "2027-04-02T10:00:00+02:00"^^xsd:dateTime ;
+	o2a:condition "the first hotel is live, that is the hotel's Purchase of the booking app is Active" ;
+	o2a:effects o2a:MoveCash ;
+	o2a:state o2a:Reached .
+ex:head-office-invests-in-booking-team\/m2 a o2a:Milestone ;
+	o2a:condition "the booking app reaches 200 seats" ;
+	o2a:effects o2a:MoveEquity ;
+	o2a:state o2a:Pending .
+ex:head-office-invests-in-booking-team a o2a:Investment ;
+	o2a:disbursements ex:head-office-invests-in-booking-team\/lump-sum ;
+	o2a:investee ex:booking-team ;
+	o2a:investors ex:head-office ;
+	o2a:milestones ex:head-office-invests-in-booking-team\/m1 , ex:head-office-invests-in-booking-team\/m2 ;
+	o2a:parties ex:booking-team , ex:head-office ;
+	o2a:resulting_cap_table _:c14n18 , _:c14n64 ;
+	o2a:state "ACTIVE" .
+ex:head-office-loan-to-reviews-team\/interest a o2a:DirectTransfer ;
+	o2a:amount "250"^^xsd:decimal ;
+	o2a:from_node ex:reviews-team ;
+	o2a:from_wallet ex:reviews-team-default ;
+	o2a:made_on "2027-12-15"^^xsd:date ;
+	o2a:pays_interest_of ex:head-office-loan-to-reviews-team ;
+	o2a:to_node ex:head-office ;
+	o2a:to_wallet ex:head-office-default .
+ex:head-office-loan-to-reviews-team\/repayment-1 a o2a:DirectTransfer ;
+	o2a:amount "4000"^^xsd:decimal ;
+	o2a:from_node ex:reviews-team ;
+	o2a:from_wallet ex:reviews-team-default ;
+	o2a:made_on "2027-09-30"^^xsd:date ;
+	o2a:repays ex:head-office-loan-to-reviews-team ;
+	o2a:to_node ex:head-office ;
+	o2a:to_wallet ex:head-office-default .
+ex:head-office-loan-to-reviews-team\/repayment-2 a o2a:DirectTransfer ;
+	o2a:amount "6000"^^xsd:decimal ;
+	o2a:from_node ex:reviews-team ;
+	o2a:from_wallet ex:reviews-team-default ;
+	o2a:made_on "2027-12-15"^^xsd:date ;
+	o2a:repays ex:head-office-loan-to-reviews-team ;
+	o2a:to_node ex:head-office ;
+	o2a:to_wallet ex:head-office-default .
+ex:head-office-loan-to-reviews-team a o2a:Loan ;
+	o2a:amount "10000"^^xsd:decimal ;
+	o2a:from_node ex:head-office ;
+	o2a:from_wallet ex:head-office-default ;
+	o2a:interest "250"^^xsd:decimal ;
+	o2a:made_on "2027-03-01"^^xsd:date ;
+	o2a:repayment_date "2027-12-31"^^xsd:date ;
+	o2a:to_node ex:reviews-team ;
+	o2a:to_wallet ex:reviews-team-default .
+ex:head-office-rent-2027-05 a o2a:DirectCost ;
+	o2a:amount "1000"^^xsd:decimal ;
+	o2a:kind o2a:FixedCost ;
+	o2a:node ex:head-office ;
+	o2a:recorded_on "2027-05-01"^^xsd:date .
+ex:head-office-rent-share\/2027-05 a o2a:ManualSale ;
+	o2a:amount "300"^^xsd:decimal ;
+	o2a:cost_reading _:c14n9 ;
+	o2a:from_wallet ex:booking-team-default ;
+	o2a:made_on "2027-05-31"^^xsd:date ;
+	o2a:payer ex:booking-team ;
+	o2a:seller ex:head-office ;
+	o2a:to_wallet ex:head-office-default .
+ex:head-office\/cap-table a o2a:CapTable ;
+	o2a:lines _:c14n163 ;
+	o2a:node ex:head-office .
+ex:head-office a o2a:Root ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:lifecycle_stage ex:corporate-units\/running ;
+	o2a:name "head office" ;
+	o2a:unit_type ex:corporate-units .
+ex:hosting-services a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:InfrastructureCapacity ;
+	o2a:default_equation o2a:CostPassThrough ;
+	o2a:name "Hosting services" ;
+	o2a:selling_unit_types ex:app-units .
+ex:hosting\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:CostPassThrough ;
+	o2a:sla _:c14n35 ;
+	o2a:terms _:c14n141 ;
+	o2a:valid_from "2027-05-01"^^xsd:date .
+ex:hosting a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n116 ;
+	o2a:equation o2a:CostPassThrough ;
+	o2a:name "hosting Offering" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:hosting-services .
+ex:hotel-buys-add-on-market a o2a:Purchase ;
+	o2a:buyer ex:hotel ;
+	o2a:offering ex:add-on-market ;
+	o2a:parties ex:booking-team , ex:hotel ;
+	o2a:seller ex:booking-team ;
+	o2a:state "ACTIVE" .
+ex:hotel-buys-booking-app a o2a:Purchase ;
+	o2a:buyer ex:hotel ;
+	o2a:offering ex:booking-app ;
+	o2a:parties ex:booking-team , ex:hotel ;
+	o2a:seller ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:tags "Partner" ;
+	o2a:terms "agreed rate 8 euros per seat, 100 seats" .
+ex:hotel-buys-hotel-suite a o2a:Purchase ;
+	o2a:buyer ex:hotel ;
+	o2a:offering ex:hotel-suite ;
+	o2a:parties ex:head-office , ex:hotel ;
+	o2a:seller ex:head-office ;
+	o2a:state "ACTIVE" ;
+	o2a:tags "Partner" .
+ex:hotel-buys-integration-service\/booking-import a o2a:Milestone ;
+	o2a:condition "the booking import is accepted" ;
+	o2a:scope "booking import" ;
+	o2a:state o2a:Pending .
+ex:hotel-buys-integration-service\/channel-manager-connection a o2a:Milestone ;
+	o2a:accepted_at "2027-05-10T10:00:00+02:00"^^xsd:dateTime ;
+	o2a:condition "the channel manager connection is accepted" ;
+	o2a:scope "channel manager connection" ;
+	o2a:state o2a:Reached .
+ex:hotel-buys-integration-service a o2a:Purchase ;
+	o2a:buyer ex:hotel ;
+	o2a:equation o2a:FixedPricePerScope ;
+	o2a:milestones ex:hotel-buys-integration-service\/booking-import , ex:hotel-buys-integration-service\/channel-manager-connection ;
+	o2a:offering ex:integration-service ;
+	o2a:parties ex:booking-team , ex:hotel ;
+	o2a:seller ex:booking-team ;
+	o2a:state "ACTIVE" .
+ex:hotel-data-pack\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n0 ;
+	o2a:terms _:c14n136 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:hotel-data-pack a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n7 ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:name "hotel data pack" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:packages .
+ex:hotel-pays-booking-app\/2027-01 a o2a:PurchasePayment ;
+	o2a:amount "800"^^xsd:decimal ;
+	o2a:made_on "2027-01-31"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-booking-app ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:hotel-pays-booking-app\/2027-02 a o2a:PurchasePayment ;
+	o2a:amount "800"^^xsd:decimal ;
+	o2a:made_on "2027-02-28"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-booking-app ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:hotel-pays-booking-app\/2027-03 a o2a:PurchasePayment ;
+	o2a:amount "800"^^xsd:decimal ;
+	o2a:made_on "2027-03-31"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-booking-app ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:hotel-pays-booking-app\/2027-04 a o2a:PurchasePayment ;
+	o2a:amount "800"^^xsd:decimal ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-booking-app ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:hotel-pays-hotel-suite\/2027-06 a o2a:PurchasePayment ;
+	o2a:amount "1000"^^xsd:decimal ;
+	o2a:made_on "2027-06-30"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-hotel-suite ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:hotel-suite-wallet .
+ex:hotel-setup-manual-sale a o2a:ManualSale ;
+	o2a:amount "40"^^xsd:decimal ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:payer ex:hotel ;
+	o2a:seller ex:booking-team ;
+	o2a:tags "Setup" ;
+	o2a:to_wallet ex:booking-team-default .
+ex:hotel-suite-split\/2027-06\/booking-app a o2a:RoutedAmount ;
+	o2a:amount "700"^^xsd:decimal ;
+	o2a:from_wallet ex:hotel-suite-wallet ;
+	o2a:made_on "2027-06-30"^^xsd:date ;
+	o2a:origin_offering ex:hotel-suite ;
+	o2a:revenue_split ex:hotel-suite-split ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:booking-app-wallet .
+ex:hotel-suite-split\/2027-06\/data-pipeline a o2a:RoutedAmount ;
+	o2a:amount "200"^^xsd:decimal ;
+	o2a:from_wallet ex:hotel-suite-wallet ;
+	o2a:made_on "2027-06-30"^^xsd:date ;
+	o2a:origin_offering ex:hotel-suite ;
+	o2a:revenue_split ex:hotel-suite-split ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:data-pipeline-wallet .
+ex:hotel-suite-split a o2a:RevenueSplit ;
+	o2a:parties ex:booking-team , ex:head-office , ex:technology-department ;
+	o2a:shares _:c14n36 , _:c14n47 ;
+	o2a:sources ex:hotel-suite-wallet ;
+	o2a:state "ACTIVE" ;
+	o2a:variant o2a:BundleLinkedRevenueSplit .
+ex:hotel-suite-wallet a o2a:Wallet ;
+	o2a:kind o2a:BundleWallet ;
+	o2a:offering ex:hotel-suite .
+ex:hotel-suite\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n156 ;
+	o2a:terms _:c14n82 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:hotel-suite a o2a:Bundle ;
+	o2a:billable_interface _:c14n93 ;
+	o2a:components ex:booking-app , ex:data-pipeline ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:name "Hotel suite" ;
+	o2a:state "DEPRECATED" ;
+	o2a:taxonomy_type ex:suites .
+ex:hotel a o2a:ExternalBuyer ;
+	o2a:customer_type ex:hotels ;
+	o2a:name "hotel" .
+ex:hotels a o2a:CustomerType ;
+	o2a:name "Hotels" .
+ex:human-resources-department-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:human-resources-department .
+ex:human-resources-department a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:lifecycle_stage ex:shared-service-units\/running ;
+	o2a:name "Human Resources Department" ;
+	o2a:unit_type ex:shared-service-units .
+ex:insights-venture-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:insights-venture .
+ex:insights-venture-jv\/market-study\/booking-team a o2a:RoutedAmount ;
+	o2a:amount "500"^^xsd:decimal ;
+	o2a:from_wallet ex:insights-venture-default ;
+	o2a:made_on "2027-09-30"^^xsd:date ;
+	o2a:revenue_split ex:insights-venture-jv ;
+	o2a:to_wallet ex:booking-team-default .
+ex:insights-venture-jv\/market-study\/technology-department a o2a:RoutedAmount ;
+	o2a:amount "500"^^xsd:decimal ;
+	o2a:from_wallet ex:insights-venture-default ;
+	o2a:made_on "2027-09-30"^^xsd:date ;
+	o2a:revenue_split ex:insights-venture-jv ;
+	o2a:to_wallet ex:technology-department-default .
+ex:insights-venture-jv a o2a:JointVenture ;
+	o2a:cap_table_allocation _:c14n46 , _:c14n77 ;
+	o2a:constructors ex:booking-team , ex:technology-department ;
+	o2a:contract_node ex:insights-venture ;
+	o2a:parties ex:booking-team , ex:technology-department ;
+	o2a:retains_revenue false ;
+	o2a:shares _:c14n110 , _:c14n127 ;
+	o2a:sources ex:insights-venture-default ;
+	o2a:state "ACTIVE" ;
+	o2a:unit_type ex:app-units ;
+	o2a:variant "JOINT_VENTURE" .
+ex:insights-venture-market-study a o2a:ManualSale ;
+	o2a:amount "1000"^^xsd:decimal ;
+	o2a:made_on "2027-09-30"^^xsd:date ;
+	o2a:payer ex:hotel ;
+	o2a:seller ex:insights-venture ;
+	o2a:to_wallet ex:insights-venture-default .
+ex:insights-venture\/cap-table a o2a:CapTable ;
+	o2a:lines _:c14n158 , _:c14n72 ;
+	o2a:node ex:insights-venture .
+ex:insights-venture a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:is_contract_node true ;
+	o2a:lifecycle_stage ex:app-units\/growth ;
+	o2a:name "Insights Venture" ;
+	o2a:unit_type ex:app-units .
+ex:integration-service\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FixedPricePerScope ;
+	o2a:sla _:c14n107 ;
+	o2a:terms _:c14n79 ;
+	o2a:valid_from "2027-04-01"^^xsd:date .
+ex:integration-service a o2a:OrdinaryOffering ;
+	o2a:allocation_headcount 1 ;
+	o2a:allocation_weight 4000 ;
+	o2a:billable_interface _:c14n159 ;
+	o2a:equation o2a:FixedPricePerScope ;
+	o2a:name "integration service" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:integration-services .
+ex:integration-services a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:ProfessionalService ;
+	o2a:default_equation o2a:FixedPricePerScope ;
+	o2a:name "Integration services" ;
+	o2a:selling_unit_types ex:app-units , ex:platform-units .
+ex:lab-units\/stage-1 a o2a:NodeLifecycleStage ;
+	o2a:name "Stage 1" ;
+	o2a:unit_type ex:lab-units .
+ex:lab-units a o2a:UnitType ;
+	o2a:hierarchy_permission _:c14n13 ;
+	o2a:may_provide_shared_services false ;
+	o2a:name "Lab units" ;
+	o2a:node_archetype o2a:Unspecified .
+ex:legal-department-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:legal-department .
+ex:legal-department a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:lifecycle_stage ex:shared-service-units\/running ;
+	o2a:name "Legal Department" ;
+	o2a:unit_type ex:shared-service-units .
+ex:legal-desk-wallet a o2a:Wallet ;
+	o2a:kind o2a:OfferingWallet ;
+	o2a:offering ex:legal-desk ;
+	o2a:owner ex:legal-department .
+ex:legal-desk a o2a:SharedServiceOffering ;
+	o2a:charge_period "one month" ;
+	o2a:consuming_nodes _:c14n54 ;
+	o2a:fixed_amount "30"^^xsd:decimal ;
+	o2a:name "legal desk" ;
+	o2a:owner ex:legal-department ;
+	o2a:payment_model o2a:FixedAllocation ;
+	o2a:state "ACTIVE" .
+ex:login-service\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:UnitBased ;
+	o2a:offering_unit "user" ;
+	o2a:sla _:c14n12 ;
+	o2a:terms _:c14n128 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:login-service a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n55 ;
+	o2a:equation o2a:UnitBased ;
+	o2a:name "login service" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:marketplaces a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:BrokerMarketplace ;
+	o2a:default_equation o2a:PercentageTake ;
+	o2a:name "Marketplaces" ;
+	o2a:selling_unit_types ex:app-units .
+ex:messaging-team-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:messaging-team .
+ex:messaging-team a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:lifecycle_stage ex:app-units\/growth ;
+	o2a:name "Messaging Team" ;
+	o2a:unit_type ex:app-units .
+ex:occupancy-insights-wallet a o2a:Wallet ;
+	o2a:kind o2a:OfferingWallet ;
+	o2a:offering ex:occupancy-insights ;
+	o2a:owner ex:insights-venture .
+ex:occupancy-insights\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:Plan ;
+	o2a:sla _:c14n53 ;
+	o2a:terms _:c14n155 ;
+	o2a:valid_from "2027-10-01"^^xsd:date .
+ex:occupancy-insights a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n99 ;
+	o2a:equation o2a:Plan ;
+	o2a:name "occupancy insights" ;
+	o2a:owner ex:insights-venture ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:applications .
+ex:packages a o2a:OfferingTaxonomyType ;
+	o2a:archetype o2a:BundleOfferingArchetype ;
+	o2a:default_equation o2a:FlatSubscription ;
+	o2a:name "Packages" ;
+	o2a:selling_unit_types ex:app-units .
+ex:partner-split\/2027-04 a o2a:RoutedAmount ;
+	o2a:amount "40"^^xsd:decimal ;
+	o2a:from_wallet ex:booking-app-wallet ;
+	o2a:made_on "2027-04-30"^^xsd:date ;
+	o2a:origin_offering ex:booking-app ;
+	o2a:revenue_split ex:partner-split ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:head-office-default .
+ex:partner-split\/2027-06 a o2a:RoutedAmount ;
+	o2a:amount "35"^^xsd:decimal ;
+	o2a:from_wallet ex:booking-app-wallet ;
+	o2a:made_on "2027-06-30"^^xsd:date ;
+	o2a:origin_offering ex:hotel-suite ;
+	o2a:revenue_split ex:partner-split ;
+	o2a:tags "Partner" ;
+	o2a:to_wallet ex:head-office-default .
+ex:partner-split\/second-hotel a o2a:Milestone ;
+	o2a:condition "a second hotel buys the booking app under a Purchase tagged Partner" ;
+	o2a:effects o2a:ChangeParameters ;
+	o2a:state o2a:Pending .
+ex:partner-split a o2a:RevenueSplit ;
+	o2a:ends_on "2028-03-31"^^xsd:date ;
+	o2a:milestones ex:partner-split\/second-hotel ;
+	o2a:parties ex:booking-team , ex:head-office ;
+	o2a:shares _:c14n78 ;
+	o2a:sources ex:booking-app-wallet ;
+	o2a:state "ACTIVE" ;
+	o2a:tag_filter "Partner" ;
+	o2a:variant o2a:StandaloneRevenueSplit .
+ex:payroll-service-wallet a o2a:Wallet ;
+	o2a:kind o2a:OfferingWallet ;
+	o2a:offering ex:payroll-service ;
+	o2a:owner ex:human-resources-department .
+ex:payroll-service a o2a:SharedServiceOffering ;
+	o2a:amount_per_employee "10"^^xsd:decimal ;
+	o2a:charge_period "one month" ;
+	o2a:consuming_nodes _:c14n137 , _:c14n74 ;
+	o2a:name "payroll service" ;
+	o2a:owner ex:human-resources-department ;
+	o2a:payment_model o2a:FixedPerEmployee ;
+	o2a:state "ACTIVE" ;
+	o2a:tags "Payroll" .
+ex:plan-staff-shifts a o2a:Need ;
+	o2a:name "Plan staff shifts" .
+ex:platform-services a o2a:OfferingTaxonomyType ;
+	o2a:default_equation o2a:UnitBased ;
+	o2a:name "Platform services" ;
+	o2a:selling_unit_types ex:platform-units .
+ex:platform-units\/running a o2a:NodeLifecycleStage ;
+	o2a:name "Running" ;
+	o2a:unit_type ex:platform-units .
+ex:platform-units a o2a:UnitType ;
+	o2a:hierarchy_permission _:c14n10 ;
+	o2a:may_provide_shared_services false ;
+	o2a:name "Platform units" ;
+	o2a:node_archetype o2a:Supporting .
+ex:reports\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:Plan ;
+	o2a:sla _:c14n104 ;
+	o2a:terms _:c14n133 ;
+	o2a:valid_from "2027-06-01"^^xsd:date .
+ex:reports a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n32 ;
+	o2a:equation o2a:Plan ;
+	o2a:equation_changes _:c14n17 ;
+	o2a:name "Reports" ;
+	o2a:owner ex:reviews-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:applications .
+ex:review-tracker\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:PerSeat ;
+	o2a:offering_unit "seat" ;
+	o2a:sla _:c14n151 ;
+	o2a:terms _:c14n126 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:review-tracker a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n161 ;
+	o2a:equation o2a:PerSeat ;
+	o2a:name "review tracker" ;
+	o2a:owner ex:reviews-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:applications .
+ex:review-widget\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:sla _:c14n103 ;
+	o2a:terms _:c14n131 ;
+	o2a:valid_from "2027-06-01"^^xsd:date .
+ex:review-widget a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n134 ;
+	o2a:equation o2a:FlatSubscription ;
+	o2a:equation_changes _:c14n31 ;
+	o2a:name "review widget" ;
+	o2a:owner ex:reviews-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:applications .
+ex:reviews-team-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:reviews-team .
+ex:reviews-team a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:lifecycle_stage ex:app-units\/growth ;
+	o2a:name "Reviews Team" ;
+	o2a:unit_type ex:app-units .
+ex:room-connection\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:OutcomeBased ;
+	o2a:sla _:c14n140 ;
+	o2a:terms _:c14n43 ;
+	o2a:valid_from "2027-05-01"^^xsd:date .
+ex:room-connection a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n30 ;
+	o2a:equation o2a:OutcomeBased ;
+	o2a:equation_changes _:c14n124 ;
+	o2a:name "room connection" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:delivery-services .
+ex:room-monitoring-service a o2a:Oracle ;
+	o2a:name "external monitoring service" .
+ex:setup-advice\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:TimeAndMaterials ;
+	o2a:offering_unit "hour" ;
+	o2a:sla _:c14n61 ;
+	o2a:terms _:c14n34 ;
+	o2a:valid_from "2027-05-01"^^xsd:date .
+ex:setup-advice a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n84 ;
+	o2a:equation o2a:TimeAndMaterials ;
+	o2a:name "setup advice" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:delivery-services .
+ex:shared-service-units\/running a o2a:NodeLifecycleStage ;
+	o2a:name "Running" ;
+	o2a:unit_type ex:shared-service-units .
+ex:shared-service-units a o2a:UnitType ;
+	o2a:hierarchy_permission _:c14n22 ;
+	o2a:may_provide_shared_services true ;
+	o2a:name "Shared service units" ;
+	o2a:node_archetype o2a:Generic .
+ex:sms-alerts\/v2 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:TwoPartTariff ;
+	o2a:offering_unit "message" ;
+	o2a:sla _:c14n60 ;
+	o2a:terms _:c14n21 ;
+	o2a:valid_from "2027-06-01"^^xsd:date .
+ex:sms-alerts a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n92 ;
+	o2a:equation o2a:TwoPartTariff ;
+	o2a:equation_changes _:c14n65 ;
+	o2a:name "SMS alerts" ;
+	o2a:owner ex:technology-department ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:platform-services .
+ex:suites a o2a:OfferingTaxonomyType ;
+	o2a:default_equation o2a:FlatSubscription ;
+	o2a:name "Suites" .
+ex:support-ticket-tracker a o2a:Oracle ;
+	o2a:name "external support ticket tracker" .
+ex:sync-service\/v1 a o2a:OrdinaryBillableInterfaceVersion ;
+	o2a:billing_period "MONTH" ;
+	o2a:equation o2a:FixedPricePerScope ;
+	o2a:sla _:c14n98 ;
+	o2a:terms _:c14n83 ;
+	o2a:valid_from "2027-01-01"^^xsd:date .
+ex:sync-service a o2a:OrdinaryOffering ;
+	o2a:billable_interface _:c14n52 ;
+	o2a:equation o2a:FixedPricePerScope ;
+	o2a:name "sync service" ;
+	o2a:owner ex:booking-team ;
+	o2a:state "ACTIVE" ;
+	o2a:taxonomy_type ex:integration-services .
+ex:take-bookings-online a o2a:Need ;
+	o2a:customer_type ex:hotels ;
+	o2a:name "Take bookings online" .
+ex:technology-department-default a o2a:Wallet ;
+	o2a:kind o2a:DefaultWallet ;
+	o2a:owner ex:technology-department .
+ex:technology-department-lead a o2a:PersonHolder .
+ex:technology-department-server a o2a:DirectCost ;
+	o2a:amount "3600"^^xsd:decimal ;
+	o2a:capex_mark _:c14n109 ;
+	o2a:kind o2a:FixedCost ;
+	o2a:node ex:technology-department ;
+	o2a:recorded_on "2027-04-01"^^xsd:date .
+ex:technology-department\/cap-table a o2a:CapTable ;
+	o2a:first_allocation _:c14n76 ;
+	o2a:lines _:c14n1 , _:c14n152 ;
+	o2a:node ex:technology-department .
+ex:technology-department a o2a:InternalNode ;
+	o2a:allocation_method o2a:ProportionalToRevenue ;
+	o2a:employee_headcount 8 ;
+	o2a:lifecycle_stage ex:platform-units\/running ;
+	o2a:name "Technology Department" ;
+	o2a:parent ex:booking-team ;
+	o2a:unit_type ex:platform-units .
+ex:uptime-monitor a o2a:Oracle ;
+	o2a:name "external uptime monitor" .
+_:c14n0 a o2a:SLA ;
+	o2a:metrics _:c14n186 .
+_:c14n1 a o2a:CapTableLine ;
+	o2a:basis_points 1000 ;
+	o2a:holder_person ex:technology-department-lead .
+_:c14n10 a o2a:HierarchyPermission ;
+	o2a:may_contain_children false ;
+	o2a:may_have_parent true .
+_:c14n100 a o2a:Relation ;
+	o2a:relation_type o2a:ComposesInto ;
+	o2a:source ex:channel-manager ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:guest-suite .
+_:c14n101 a o2a:CapTableLine ;
+	o2a:basis_points 5000 ;
+	o2a:holder_node ex:technology-department .
+_:c14n102 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n103 a o2a:SLA ;
+	o2a:metrics _:c14n178 .
+_:c14n104 a o2a:SLA ;
+	o2a:metrics _:c14n191 .
+_:c14n105 a o2a:ReferencedTransaction ;
+	o2a:amount "300"^^xsd:decimal ;
+	o2a:buyer ex:hotel ;
+	o2a:occurred_on "2027-05-12"^^xsd:date ;
+	o2a:purchase ex:hotel-buys-add-on-market ;
+	o2a:seller_offering ex:data-pipeline .
+_:c14n106 a o2a:CapTableLine ;
+	o2a:basis_points 7000 ;
+	o2a:holder_node ex:head-office .
+_:c14n107 a o2a:SLA ;
+	o2a:metrics _:c14n170 .
+_:c14n108 a o2a:PlanFee ;
+	o2a:fee "120"^^xsd:decimal ;
+	o2a:plan "basic" .
+_:c14n109 a o2a:CapexMark ;
+	o2a:depreciation_years 3 .
+_:c14n11 a o2a:PAndLObjective ;
+	o2a:margin o2a:GrossMargin ;
+	o2a:percentage "-20"^^xsd:decimal ;
+	o2a:stage ex:app-units\/launch ;
+	o2a:unit_type ex:app-units .
+_:c14n110 a o2a:Share ;
+	o2a:basis_points 5000 ;
+	o2a:destination_wallet ex:booking-team-default .
+_:c14n111 a o2a:Relation ;
+	o2a:relation_type o2a:Aggregates ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:app-marketplace .
+_:c14n112 a o2a:Connection ;
+	o2a:other_end_type ex:platform-services ;
+	o2a:relation_type o2a:DependsOn ;
+	o2a:sense o2a:EncapsulatedDependency .
+_:c14n113 a o2a:PlanFee ;
+	o2a:fee "500"^^xsd:decimal ;
+	o2a:plan "standard" .
+_:c14n114 a o2a:Relation ;
+	o2a:relation_type o2a:ComposesInto ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:hotel-suite .
+_:c14n115 a o2a:OrdinaryBillableInterface ;
+	o2a:versions ex:guest-messaging-app\/v1 .
+_:c14n116 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:hosting\/v1 ;
+	o2a:versions ex:hosting\/v1 .
+_:c14n117 a o2a:InterfaceTerms ;
+	o2a:seat_count_basis "END_OF_PERIOD" ;
+	o2a:seat_rate "10"^^xsd:decimal .
+_:c14n118 a o2a:SLA ;
+	o2a:metrics _:c14n182 .
+_:c14n119 a o2a:InterfaceTerms ;
+	o2a:unit_rate "200"^^xsd:decimal .
+_:c14n12 a o2a:SLA ;
+	o2a:metrics _:c14n184 .
+_:c14n120 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n121 a o2a:EquationChange ;
+	o2a:actor "not given in the case" ;
+	o2a:date "2027-01-01"^^xsd:date ;
+	o2a:new_equation o2a:FlatSubscription ;
+	o2a:previous_equation o2a:UnitBased ;
+	o2a:reason "not given in the case" .
+_:c14n122 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n123 a o2a:ScopePrice ;
+	o2a:price "100"^^xsd:decimal ;
+	o2a:scope "booking sync" .
+_:c14n124 a o2a:EquationChange ;
+	o2a:actor "not given in the case" ;
+	o2a:date "2027-05-01"^^xsd:date ;
+	o2a:new_equation o2a:OutcomeBased ;
+	o2a:previous_equation o2a:TimeAndMaterials ;
+	o2a:reason "not given in the case" .
+_:c14n125 a o2a:InterfaceTerms ;
+	o2a:unit_rate 2.5 .
+_:c14n126 a o2a:InterfaceTerms ;
+	o2a:seat_count_basis "END_OF_PERIOD" ;
+	o2a:seat_rate "5"^^xsd:decimal .
+_:c14n127 a o2a:Share ;
+	o2a:basis_points 5000 ;
+	o2a:destination_wallet ex:technology-department-default .
+_:c14n128 a o2a:InterfaceTerms ;
+	o2a:unit_rate "1"^^xsd:decimal .
+_:c14n129 a o2a:OrdinaryBillableInterface ;
+	o2a:versions ex:guest-suite\/v1 .
+_:c14n13 a o2a:HierarchyPermission ;
+	o2a:may_contain_children false ;
+	o2a:may_have_parent true .
+_:c14n130 a o2a:SharedServiceCharge ;
+	o2a:amount "50"^^xsd:decimal ;
+	o2a:consuming_node ex:booking-team ;
+	o2a:offering ex:payroll-service ;
+	o2a:payer ex:head-office ;
+	o2a:period "2027-04" .
+_:c14n131 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "300"^^xsd:decimal .
+_:c14n132 a o2a:Relation ;
+	o2a:multiplicity 4 ;
+	o2a:relation_type o2a:InstanceOf ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:app-platform .
+_:c14n133 a o2a:InterfaceTerms ;
+	o2a:plans _:c14n108 , _:c14n71 .
+_:c14n134 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:review-widget\/v2 ;
+	o2a:versions ex:review-widget\/v2 .
+_:c14n135 a o2a:RoleRate ;
+	o2a:rate "80"^^xsd:decimal ;
+	o2a:role "senior" .
+_:c14n136 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "300"^^xsd:decimal .
+_:c14n137 a o2a:ConsumingNode ;
+	o2a:node ex:booking-team ;
+	o2a:payer "ROOT" .
+_:c14n138 a o2a:SharedServiceCharge ;
+	o2a:amount "30"^^xsd:decimal ;
+	o2a:consuming_node ex:technology-department ;
+	o2a:offering ex:legal-desk ;
+	o2a:payer ex:head-office ;
+	o2a:period "2027-04" .
+_:c14n139 a o2a:Configuration ;
+	o2a:artifacts ex:acme-digital-leisure-services\/ca-cusned , ex:acme-digital-leisure-services\/ca-gtmacc , ex:acme-digital-leisure-services\/ca-offtax , ex:acme-digital-leisure-services\/ca-plmgmt , ex:acme-digital-leisure-services\/ca-shrsvc , ex:acme-digital-leisure-services\/ca-unilif , ex:acme-digital-leisure-services\/ca-unityp .
+_:c14n14 a o2a:OrdinaryBillableInterface ;
+	o2a:versions ex:booking-app\/v1 , ex:booking-app\/v2 , ex:booking-app\/v3 .
+_:c14n140 a o2a:SLA ;
+	o2a:metrics _:c14n172 .
+_:c14n141 a o2a:InterfaceTerms ;
+	o2a:markup_percent "10"^^xsd:decimal .
+_:c14n142 a o2a:Relation ;
+	o2a:relation_type o2a:Substitutable ;
+	o2a:source ex:data-pipeline ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:sync-service .
+_:c14n143 a o2a:InterfaceTerms ;
+	o2a:seat_count_basis "END_OF_PERIOD" ;
+	o2a:seat_rate "5"^^xsd:decimal .
+_:c14n144 a o2a:Relation ;
+	o2a:relation_type o2a:Complements ;
+	o2a:source ex:channel-manager ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:booking-app .
+_:c14n145 a o2a:ScopePrice ;
+	o2a:price "300"^^xsd:decimal ;
+	o2a:scope "channel manager connection" .
+_:c14n146 a o2a:InterfaceTerms ;
+	o2a:take_application "ADDED_TO_BUYER_AMOUNT" ;
+	o2a:take_percent "10"^^xsd:decimal .
+_:c14n147 a o2a:UnitOfAccount ;
+	o2a:name "euro" .
+_:c14n148 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n149 a o2a:Relation ;
+	o2a:relation_type o2a:DependsOn ;
+	o2a:sense o2a:EncapsulatedDependency ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:cloud-capacity .
+_:c14n15 a o2a:InterfaceTerms ;
+	o2a:unit_rate "5"^^xsd:decimal .
+_:c14n150 a o2a:Relation ;
+	o2a:end_date "2027-04-01"^^xsd:date ;
+	o2a:relation_type o2a:ComposesInto ;
+	o2a:source ex:review-tracker ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:guest-suite .
+_:c14n151 a o2a:SLA ;
+	o2a:metrics _:c14n188 .
+_:c14n152 a o2a:CapTableLine ;
+	o2a:basis_points 9000 ;
+	o2a:holder_node ex:head-office .
+_:c14n153 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "600"^^xsd:decimal .
+_:c14n154 a o2a:CapTableLine ;
+	o2a:basis_points 5000 ;
+	o2a:holder_node ex:booking-team .
+_:c14n155 a o2a:InterfaceTerms ;
+	o2a:plans _:c14n113 .
+_:c14n156 a o2a:SLA ;
+	o2a:metrics _:c14n190 .
+_:c14n157 a o2a:CapTableLine ;
+	o2a:basis_points 5000 ;
+	o2a:holder_node ex:technology-department .
+_:c14n158 a o2a:CapTableLine ;
+	o2a:basis_points 6000 ;
+	o2a:holder_node ex:booking-team .
+_:c14n159 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:integration-service\/v1 ;
+	o2a:versions ex:integration-service\/v1 .
+_:c14n16 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n160 a o2a:HierarchyPermission ;
+	o2a:may_contain_children true ;
+	o2a:may_have_parent false .
+_:c14n161 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:review-tracker\/v1 ;
+	o2a:versions ex:review-tracker\/v1 .
+_:c14n162 a o2a:SuppliedInput ;
+	o2a:component ex:data-pipeline ;
+	o2a:quantity "20"^^xsd:decimal .
+_:c14n163 a o2a:CapTableLine ;
+	o2a:basis_points 10000 ;
+	o2a:holder_node ex:head-office .
+_:c14n164 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n165 a o2a:Relation ;
+	o2a:relation_type o2a:ComposesInto ;
+	o2a:source ex:guest-messaging-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:guest-suite .
+_:c14n166 a o2a:NeedCoverageLine ;
+	o2a:covering_offerings _:c14n50 ;
+	o2a:need ex:take-bookings-online ;
+	o2a:result "COVERED" .
+_:c14n167 a o2a:NeedCoverageLine ;
+	o2a:covering_offerings _:c14n3 ;
+	o2a:need ex:take-bookings-online ;
+	o2a:result "COVERED" .
+_:c14n168 a o2a:NeedCoverageLine ;
+	o2a:need ex:plan-staff-shifts ;
+	o2a:result "UNCOVERED" .
+_:c14n169 a o2a:NeedCoverageLine ;
+	o2a:need ex:plan-staff-shifts ;
+	o2a:result "UNCOVERED" .
+_:c14n17 a o2a:EquationChange ;
+	o2a:actor "not given in the case" ;
+	o2a:date "2027-06-01"^^xsd:date ;
+	o2a:new_equation o2a:Plan ;
+	o2a:previous_equation o2a:PerSeat ;
+	o2a:reason "not given in the case" .
+_:c14n170 a o2a:SLAMetric ;
+	o2a:level "within one working day" ;
+	o2a:measurement_source ex:support-ticket-tracker ;
+	o2a:metric "response time" .
+_:c14n171 a o2a:SLAMetric ;
+	o2a:level "within one working day" ;
+	o2a:measurement_source ex:support-ticket-tracker ;
+	o2a:metric "response time" .
+_:c14n172 a o2a:SLAMetric ;
+	o2a:level "within one working day" ;
+	o2a:measurement_source ex:support-ticket-tracker ;
+	o2a:metric "response time" .
+_:c14n173 a o2a:SLAMetric ;
+	o2a:level "within one working day" ;
+	o2a:measurement_source ex:support-ticket-tracker ;
+	o2a:metric "response time" .
+_:c14n174 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n175 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n176 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n177 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n178 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n179 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n18 a o2a:CapTableLine ;
+	o2a:basis_points 3000 ;
+	o2a:holder_person ex:booking-team-unit-lead .
+_:c14n180 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n181 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n182 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n183 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n184 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n185 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n186 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n187 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n188 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n189 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n19 a o2a:PAndLObjective ;
+	o2a:margin o2a:NetMargin ;
+	o2a:percentage "15"^^xsd:decimal ;
+	o2a:stage ex:app-units\/scale ;
+	o2a:unit_type ex:app-units .
+_:c14n190 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n191 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n192 a o2a:SLAMetric ;
+	o2a:level "99.5 percent in each billing period" ;
+	o2a:measurement_source ex:uptime-monitor ;
+	o2a:metric "availability" .
+_:c14n2 a o2a:SLA ;
+	o2a:metrics _:c14n181 .
+_:c14n20 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n21 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "60"^^xsd:decimal ;
+	o2a:unit_rate "1"^^xsd:decimal .
+_:c14n22 a o2a:HierarchyPermission ;
+	o2a:may_contain_children false ;
+	o2a:may_have_parent true .
+_:c14n23 a o2a:OfferingTaxonomy ;
+	o2a:types ex:applications , ex:delivery-services , ex:hosting-services , ex:integration-services , ex:marketplaces , ex:packages , ex:platform-services , ex:suites .
+_:c14n24 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "400"^^xsd:decimal .
+_:c14n25 a o2a:SLA ;
+	o2a:metrics _:c14n177 .
+_:c14n26 a o2a:Share ;
+	o2a:basis_points 5000 ;
+	o2a:destination_wallet ex:technology-department-default .
+_:c14n27 a o2a:SLA ;
+	o2a:metrics _:c14n185 .
+_:c14n28 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n29 a o2a:SLA ;
+	o2a:metrics _:c14n189 .
+_:c14n3 a o2a:CoveringOffering ;
+	o2a:offering ex:booking-app ;
+	o2a:state "RETIRED" .
+_:c14n30 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:room-connection\/v2 ;
+	o2a:versions ex:room-connection\/v2 .
+_:c14n31 a o2a:EquationChange ;
+	o2a:actor "not given in the case" ;
+	o2a:date "2027-06-01"^^xsd:date ;
+	o2a:new_equation o2a:FlatSubscription ;
+	o2a:previous_equation o2a:PerSeat ;
+	o2a:reason "not given in the case" .
+_:c14n32 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:reports\/v2 ;
+	o2a:versions ex:reports\/v2 .
+_:c14n33 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n34 a o2a:InterfaceTerms ;
+	o2a:markup_percent "10"^^xsd:decimal ;
+	o2a:role_rates _:c14n135 .
+_:c14n35 a o2a:SLA ;
+	o2a:metrics _:c14n175 .
+_:c14n36 a o2a:Share ;
+	o2a:basis_points 7000 ;
+	o2a:destination_wallet ex:booking-app-wallet .
+_:c14n37 a o2a:NeedCoverage ;
+	o2a:lines _:c14n167 , _:c14n169 ;
+	o2a:reading_time "2028-06-01T09:00:00+02:00"^^xsd:dateTime .
+_:c14n38 a o2a:SharedServiceCharge ;
+	o2a:amount "80"^^xsd:decimal ;
+	o2a:consuming_node ex:technology-department ;
+	o2a:offering ex:payroll-service ;
+	o2a:payer ex:head-office ;
+	o2a:period "2027-04" .
+_:c14n39 a o2a:OrganizationData ;
+	o2a:bundles ex:guest-suite , ex:hotel-suite ;
+	o2a:cap_tables ex:analytics-venture\/cap-table , ex:booking-team\/cap-table , ex:head-office\/cap-table , ex:insights-venture\/cap-table , ex:technology-department\/cap-table ;
+	o2a:composed_costs _:c14n8 ;
+	o2a:direct_costs ex:booking-team-support-tool , ex:booking-team-testing-tool , ex:head-office-rent-2027-05 , ex:technology-department-server ;
+	o2a:direct_transfers ex:analytics-venture-payout-to-booking-team , ex:head-office-invests-in-booking-team\/lump-sum-released , ex:head-office-loan-to-reviews-team\/interest , ex:head-office-loan-to-reviews-team\/repayment-1 , ex:head-office-loan-to-reviews-team\/repayment-2 ;
+	o2a:external_buyers ex:guesthouse , ex:hotel ;
+	o2a:external_nodes ex:cloud-provider , ex:design-studio ;
+	o2a:external_offerings ex:cloud-capacity ;
+	o2a:internal_nodes ex:analytics-venture , ex:booking-team , ex:human-resources-department , ex:insights-venture , ex:legal-department , ex:messaging-team , ex:reviews-team , ex:technology-department ;
+	o2a:investments ex:head-office-invests-in-booking-team ;
+	o2a:joint_ventures ex:analytics-venture-jv , ex:insights-venture-jv ;
+	o2a:loans ex:head-office-loan-to-reviews-team ;
+	o2a:manual_sales ex:analytics-venture-manual-sale , ex:head-office-rent-share\/2027-05 , ex:hotel-setup-manual-sale , ex:insights-venture-market-study ;
+	o2a:measurements _:c14n45 , _:c14n95 ;
+	o2a:need_coverages _:c14n37 , _:c14n5 ;
+	o2a:node_lifecycle_stages ex:app-units\/growth , ex:app-units\/launch , ex:app-units\/scale , ex:corporate-units\/running , ex:lab-units\/stage-1 , ex:platform-units\/running , ex:shared-service-units\/running ;
+	o2a:offering_taxonomies _:c14n23 ;
+	o2a:oracles ex:room-monitoring-service , ex:support-ticket-tracker , ex:uptime-monitor ;
+	o2a:ordinary_offerings ex:add-on-market , ex:app-marketplace , ex:app-platform , ex:booking-app-pro , ex:booking-app , ex:channel-manager , ex:data-pipeline , ex:guest-messaging-app , ex:hosting , ex:hotel-data-pack , ex:integration-service , ex:login-service , ex:occupancy-insights , ex:reports , ex:review-tracker , ex:review-widget , ex:room-connection , ex:setup-advice , ex:sms-alerts , ex:sync-service ;
+	o2a:organizations ex:acme-digital-leisure-services ;
+	o2a:p_and_l_objectives _:c14n11 , _:c14n19 , _:c14n70 ;
+	o2a:person_holders ex:booking-team-unit-lead , ex:technology-department-lead ;
+	o2a:purchase_payments ex:booking-team-pays-cloud-capacity\/2027-01 , ex:booking-team-pays-cloud-capacity\/2027-02 , ex:booking-team-pays-cloud-capacity\/2027-03 , ex:booking-team-pays-cloud-capacity\/2027-04 , ex:booking-team-pays-data-pipeline\/2027-01 , ex:booking-team-pays-data-pipeline\/2027-02 , ex:booking-team-pays-data-pipeline\/2027-03 , ex:booking-team-pays-data-pipeline\/2027-04 , ex:guesthouse-pays-booking-app\/2027-04 , ex:hotel-pays-booking-app\/2027-01 , ex:hotel-pays-booking-app\/2027-02 , ex:hotel-pays-booking-app\/2027-03 , ex:hotel-pays-booking-app\/2027-04 , ex:hotel-pays-hotel-suite\/2027-06 ;
+	o2a:purchases ex:booking-team-buys-cloud-capacity , ex:booking-team-buys-data-pipeline , ex:guesthouse-buys-add-on-market , ex:guesthouse-buys-booking-app , ex:head-office-buys-cloud-capacity , ex:hotel-buys-add-on-market , ex:hotel-buys-booking-app , ex:hotel-buys-hotel-suite , ex:hotel-buys-integration-service ;
+	o2a:referenced_transactions _:c14n105 , _:c14n90 ;
+	o2a:relations _:c14n100 , _:c14n111 , _:c14n114 , _:c14n132 , _:c14n142 , _:c14n144 , _:c14n149 , _:c14n150 , _:c14n165 , _:c14n4 , _:c14n40 , _:c14n41 , _:c14n56 , _:c14n62 , _:c14n69 , _:c14n88 ;
+	o2a:revenue_splits ex:cloud-provider-split , ex:hotel-suite-split , ex:partner-split ;
+	o2a:roots ex:head-office ;
+	o2a:routed_amounts ex:hotel-suite-split\/2027-06\/booking-app , ex:hotel-suite-split\/2027-06\/data-pipeline , ex:insights-venture-jv\/market-study\/booking-team , ex:insights-venture-jv\/market-study\/technology-department , ex:partner-split\/2027-04 , ex:partner-split\/2027-06 ;
+	o2a:shared_service_charges _:c14n130 , _:c14n138 , _:c14n38 ;
+	o2a:shared_service_offerings ex:legal-desk , ex:payroll-service ;
+	o2a:unit_types ex:app-units , ex:corporate-units , ex:lab-units , ex:platform-units , ex:shared-service-units ;
+	o2a:wallets ex:analytics-venture-default , ex:booking-app-wallet , ex:booking-team-default , ex:data-pipeline-wallet , ex:guest-suite-wallet , ex:head-office-default , ex:hotel-suite-wallet , ex:human-resources-department-default , ex:insights-venture-default , ex:legal-department-default , ex:legal-desk-wallet , ex:messaging-team-default , ex:occupancy-insights-wallet , ex:payroll-service-wallet , ex:reviews-team-default , ex:technology-department-default .
+_:c14n4 a o2a:Relation ;
+	o2a:relation_type o2a:Replaces ;
+	o2a:source ex:booking-app-pro ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:booking-app .
+_:c14n40 a o2a:Relation ;
+	o2a:relation_type o2a:Aggregates ;
+	o2a:source ex:data-pipeline ;
+	o2a:start_date "2027-05-01"^^xsd:date ;
+	o2a:target_offering ex:add-on-market .
+_:c14n41 a o2a:Relation ;
+	o2a:relation_type o2a:ComposesInto ;
+	o2a:source ex:data-pipeline ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:hotel-suite .
+_:c14n42 a o2a:SuppliedInput ;
+	o2a:component ex:app-platform .
+_:c14n43 a o2a:InterfaceTerms ;
+	o2a:outcome "a room connected to the booking app" ;
+	o2a:price_per_outcome "50"^^xsd:decimal .
+_:c14n44 a o2a:EquationChange ;
+	o2a:actor "unit lead of the Booking Team" ;
+	o2a:date "2027-06-01"^^xsd:date ;
+	o2a:new_equation o2a:FlatSubscription ;
+	o2a:previous_equation o2a:PerSeat ;
+	o2a:reason "hotels asked for one fixed monthly price" .
+_:c14n45 a o2a:Measurement ;
+	o2a:measures "availability of the booking app in March 2027" ;
+	o2a:oracle ex:uptime-monitor ;
+	o2a:value 99.7999999999999971578290569595992565155029296875 .
+_:c14n46 a o2a:CapTableLine ;
+	o2a:basis_points 4000 ;
+	o2a:holder_node ex:technology-department .
+_:c14n47 a o2a:Share ;
+	o2a:basis_points 2000 ;
+	o2a:destination_wallet ex:data-pipeline-wallet .
+_:c14n48 a o2a:SLA ;
+	o2a:metrics _:c14n183 .
+_:c14n49 a o2a:CostReading ;
+	o2a:kind o2a:OfferingCOGS ;
+	o2a:offering ex:booking-app .
+_:c14n5 a o2a:NeedCoverage ;
+	o2a:lines _:c14n166 , _:c14n168 ;
+	o2a:reading_time "2027-03-01T09:00:00+01:00"^^xsd:dateTime .
+_:c14n50 a o2a:CoveringOffering ;
+	o2a:offering ex:booking-app ;
+	o2a:state "ACTIVE" .
+_:c14n51 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:add-on-market\/v1 ;
+	o2a:versions ex:add-on-market\/v1 .
+_:c14n52 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:sync-service\/v1 ;
+	o2a:versions ex:sync-service\/v1 .
+_:c14n53 a o2a:SLA ;
+	o2a:metrics _:c14n174 .
+_:c14n54 a o2a:ConsumingNode ;
+	o2a:node ex:technology-department ;
+	o2a:payer "ROOT" .
+_:c14n55 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:login-service\/v1 ;
+	o2a:versions ex:login-service\/v1 .
+_:c14n56 a o2a:Relation ;
+	o2a:relation_type o2a:Addresses ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_need ex:take-bookings-online .
+_:c14n57 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "1000"^^xsd:decimal .
+_:c14n58 a o2a:CapTableLine ;
+	o2a:basis_points 5000 ;
+	o2a:holder_node ex:booking-team .
+_:c14n59 a o2a:SuppliedInput ;
+	o2a:component ex:cloud-capacity ;
+	o2a:quantity "50"^^xsd:decimal .
+_:c14n6 a o2a:Share ;
+	o2a:basis_points 300 ;
+	o2a:destination_node ex:cloud-provider .
+_:c14n60 a o2a:SLA ;
+	o2a:metrics _:c14n179 .
+_:c14n61 a o2a:SLA ;
+	o2a:metrics _:c14n171 .
+_:c14n62 a o2a:Relation ;
+	o2a:marked_required true ;
+	o2a:relation_type o2a:DependsOn ;
+	o2a:sense o2a:PrerequisiteDependency ;
+	o2a:source ex:channel-manager ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:booking-app .
+_:c14n63 a o2a:SLA ;
+	o2a:metrics _:c14n176 .
+_:c14n64 a o2a:CapTableLine ;
+	o2a:basis_points 7000 ;
+	o2a:holder_node ex:head-office .
+_:c14n65 a o2a:EquationChange ;
+	o2a:actor "not given in the case" ;
+	o2a:date "2027-06-01"^^xsd:date ;
+	o2a:new_equation o2a:TwoPartTariff ;
+	o2a:previous_equation o2a:UnitBased ;
+	o2a:reason "not given in the case" .
+_:c14n66 a o2a:CapTableLine ;
+	o2a:basis_points 3000 ;
+	o2a:holder_person ex:booking-team-unit-lead .
+_:c14n67 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:channel-manager\/v1 ;
+	o2a:versions ex:channel-manager\/v1 .
+_:c14n68 a o2a:ScopePrice ;
+	o2a:price "200"^^xsd:decimal ;
+	o2a:scope "booking import" .
+_:c14n69 a o2a:Relation ;
+	o2a:relation_type o2a:DependsOn ;
+	o2a:sense o2a:PrerequisiteDependency ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:login-service .
+_:c14n7 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:hotel-data-pack\/v1 ;
+	o2a:versions ex:hotel-data-pack\/v1 .
+_:c14n70 a o2a:PAndLObjective ;
+	o2a:margin o2a:NetMargin ;
+	o2a:percentage "0"^^xsd:decimal ;
+	o2a:stage ex:app-units\/growth ;
+	o2a:unit_type ex:app-units .
+_:c14n71 a o2a:PlanFee ;
+	o2a:fee "240"^^xsd:decimal ;
+	o2a:plan "full" .
+_:c14n72 a o2a:CapTableLine ;
+	o2a:basis_points 4000 ;
+	o2a:holder_node ex:technology-department .
+_:c14n73 a o2a:InterfaceTerms ;
+	o2a:seat_count_basis "END_OF_PERIOD" ;
+	o2a:seat_rate "12"^^xsd:decimal .
+_:c14n74 a o2a:ConsumingNode ;
+	o2a:node ex:technology-department ;
+	o2a:payer "ROOT" .
+_:c14n75 a o2a:SLA ;
+	o2a:metrics _:c14n192 .
+_:c14n76 a o2a:CapTableLine ;
+	o2a:basis_points 10000 ;
+	o2a:holder_node ex:head-office .
+_:c14n77 a o2a:CapTableLine ;
+	o2a:basis_points 6000 ;
+	o2a:holder_node ex:booking-team .
+_:c14n78 a o2a:Share ;
+	o2a:basis_points 500 ;
+	o2a:destination_wallet ex:head-office-default .
+_:c14n79 a o2a:InterfaceTerms ;
+	o2a:scopes _:c14n145 , _:c14n68 .
+_:c14n8 a o2a:ComposedCost ;
+	o2a:amount "300"^^xsd:decimal ;
+	o2a:inputs _:c14n162 , _:c14n42 , _:c14n59 ;
+	o2a:offering ex:booking-app ;
+	o2a:period "2027-01" .
+_:c14n80 a o2a:HierarchyPermission ;
+	o2a:may_contain_children true ;
+	o2a:may_have_parent true .
+_:c14n81 a o2a:InterfaceTerms ;
+	o2a:unit_rate "2"^^xsd:decimal .
+_:c14n82 a o2a:InterfaceTerms ;
+	o2a:fixed_fee "1000"^^xsd:decimal .
+_:c14n83 a o2a:InterfaceTerms ;
+	o2a:scopes _:c14n123 .
+_:c14n84 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:setup-advice\/v1 ;
+	o2a:versions ex:setup-advice\/v1 .
+_:c14n85 a o2a:SLA ;
+	o2a:metrics _:c14n187 .
+_:c14n86 a o2a:InterfaceTerms ;
+	o2a:unit_rate "50"^^xsd:decimal .
+_:c14n87 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:app-platform\/v2 ;
+	o2a:versions ex:app-platform\/v2 .
+_:c14n88 a o2a:Relation ;
+	o2a:end_date "2027-07-01"^^xsd:date ;
+	o2a:relation_type o2a:DependsOn ;
+	o2a:sense o2a:EncapsulatedDependency ;
+	o2a:source ex:booking-app ;
+	o2a:start_date "2027-01-01"^^xsd:date ;
+	o2a:target_offering ex:data-pipeline .
+_:c14n89 a o2a:Share ;
+	o2a:basis_points 5000 ;
+	o2a:destination_wallet ex:booking-team-default .
+_:c14n9 a o2a:CostReading ;
+	o2a:kind o2a:FixedCost .
+_:c14n90 a o2a:ReferencedTransaction ;
+	o2a:amount "200"^^xsd:decimal ;
+	o2a:buyer ex:guesthouse ;
+	o2a:occurred_on "2027-05-20"^^xsd:date ;
+	o2a:purchase ex:guesthouse-buys-add-on-market ;
+	o2a:seller_offering ex:data-pipeline .
+_:c14n91 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:data-pipeline\/v1 ;
+	o2a:versions ex:data-pipeline\/v1 .
+_:c14n92 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:sms-alerts\/v2 ;
+	o2a:versions ex:sms-alerts\/v2 .
+_:c14n93 a o2a:OrdinaryBillableInterface ;
+	o2a:versions ex:hotel-suite\/v1 .
+_:c14n94 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:app-marketplace\/v1 ;
+	o2a:versions ex:app-marketplace\/v1 .
+_:c14n95 a o2a:Measurement ;
+	o2a:measures "rooms connected to the booking app, the defined outcome of room connection" ;
+	o2a:oracle ex:room-monitoring-service ;
+	o2a:value "24"^^xsd:decimal .
+_:c14n96 a o2a:SLA ;
+	o2a:metrics _:c14n180 .
+_:c14n97 a o2a:BillableInterface ;
+	o2a:effective_version ex:cloud-capacity\/v2 ;
+	o2a:versions ex:cloud-capacity\/v1 , ex:cloud-capacity\/v2 .
+_:c14n98 a o2a:SLA ;
+	o2a:metrics _:c14n173 .
+_:c14n99 a o2a:OrdinaryBillableInterface ;
+	o2a:effective_version ex:occupancy-insights\/v1 ;
+	o2a:versions ex:occupancy-insights\/v1 .

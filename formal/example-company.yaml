@@ -1,0 +1,1512 @@
+# The example company of O2A 1.0, 10 December 2026, as data in the format of the formal model.
+organizations:
+- id: ex:acme-digital-leisure-services
+  root: ex:head-office
+  operational: true
+  configuration:
+    artifacts:
+    - id: ex:acme-digital-leisure-services/ca-unityp
+      kind: CA_UNITYP
+      state: ITERATED
+    - id: ex:acme-digital-leisure-services/ca-unilif
+      kind: CA_UNILIF
+      state: ITERATED
+    - id: ex:acme-digital-leisure-services/ca-cusned
+      kind: CA_CUSNED
+      state: VALIDATED
+      customer_types:
+      - id: ex:hotels
+        name: Hotels
+      needs:
+      - id: ex:take-bookings-online
+        name: Take bookings online
+        customer_type: ex:hotels
+      - id: ex:plan-staff-shifts
+        name: Plan staff shifts
+    - id: ex:acme-digital-leisure-services/ca-offtax
+      kind: CA_OFFTAX
+      state: ITERATED
+    - id: ex:acme-digital-leisure-services/ca-plmgmt
+      kind: CA_PLMGMT
+      state: VALIDATED
+    - id: ex:acme-digital-leisure-services/ca-shrsvc
+      kind: CA_SHRSVC
+      state: VALIDATED
+    - id: ex:acme-digital-leisure-services/ca-gtmacc
+      kind: CA_GTMACC
+      state: VALIDATED
+      external_offering_stages:
+      - ex:app-units/growth
+      - ex:app-units/scale
+      - ex:platform-units/running
+      - ex:corporate-units/running
+  unit_of_account:
+    name: euro
+roots:
+- id: ex:head-office
+  name: head office
+  unit_type: ex:corporate-units
+  lifecycle_stage: ex:corporate-units/running
+internal_nodes:
+- id: ex:booking-team
+  name: Booking Team
+  unit_type: ex:app-units
+  lifecycle_stage: ex:app-units/growth
+  employee_headcount: 5
+- id: ex:messaging-team
+  name: Messaging Team
+  unit_type: ex:app-units
+  lifecycle_stage: ex:app-units/growth
+- id: ex:reviews-team
+  name: Reviews Team
+  unit_type: ex:app-units
+  lifecycle_stage: ex:app-units/growth
+- id: ex:technology-department
+  name: Technology Department
+  unit_type: ex:platform-units
+  lifecycle_stage: ex:platform-units/running
+  employee_headcount: 8
+  parent: ex:booking-team
+- id: ex:human-resources-department
+  name: Human Resources Department
+  unit_type: ex:shared-service-units
+  lifecycle_stage: ex:shared-service-units/running
+- id: ex:legal-department
+  name: Legal Department
+  unit_type: ex:shared-service-units
+  lifecycle_stage: ex:shared-service-units/running
+- id: ex:insights-venture
+  name: Insights Venture
+  unit_type: ex:app-units
+  lifecycle_stage: ex:app-units/growth
+  is_contract_node: true
+- id: ex:analytics-venture
+  name: Analytics Venture
+  unit_type: ex:app-units
+  lifecycle_stage: ex:app-units/growth
+  is_contract_node: true
+external_buyers:
+- id: ex:hotel
+  name: hotel
+  customer_type: ex:hotels
+- id: ex:guesthouse
+  name: guesthouse
+  customer_type: ex:hotels
+external_nodes:
+- id: ex:cloud-provider
+  name: cloud provider
+- id: ex:design-studio
+  name: design studio
+unit_types:
+- id: ex:app-units
+  name: App units
+  node_archetype: CORE
+  hierarchy_permission:
+    may_contain_children: true
+    may_have_parent: true
+  may_provide_shared_services: false
+- id: ex:platform-units
+  name: Platform units
+  node_archetype: SUPPORTING
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: false
+- id: ex:shared-service-units
+  name: Shared service units
+  node_archetype: GENERIC
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: true
+- id: ex:corporate-units
+  name: Corporate units
+  node_archetype: CONTAINER
+  hierarchy_permission:
+    may_contain_children: true
+    may_have_parent: false
+  may_provide_shared_services: false
+- id: ex:lab-units
+  name: Lab units
+  node_archetype: UNSPECIFIED
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: false
+node_lifecycle_stages:
+- id: ex:app-units/launch
+  name: Launch
+  unit_type: ex:app-units
+- id: ex:app-units/growth
+  name: Growth
+  unit_type: ex:app-units
+- id: ex:app-units/scale
+  name: Scale
+  unit_type: ex:app-units
+- id: ex:platform-units/running
+  name: Running
+  unit_type: ex:platform-units
+- id: ex:shared-service-units/running
+  name: Running
+  unit_type: ex:shared-service-units
+- id: ex:corporate-units/running
+  name: Running
+  unit_type: ex:corporate-units
+- id: ex:lab-units/stage-1
+  name: Stage 1
+  unit_type: ex:lab-units
+offering_taxonomies:
+- types:
+  - id: ex:applications
+    name: Applications
+    archetype: APPLICATION
+    default_equation: PLAN
+    selling_unit_types:
+    - ex:app-units
+    connections:
+    - relation_type: DEPENDS_ON
+      other_end_type: ex:platform-services
+      sense: ENCAPSULATED
+  - id: ex:platform-services
+    name: Platform services
+    default_equation: UNIT_BASED
+    selling_unit_types:
+    - ex:platform-units
+  - id: ex:suites
+    name: Suites
+    default_equation: FLAT_SUBSCRIPTION
+  - id: ex:packages
+    name: Packages
+    archetype: BUNDLE
+    default_equation: FLAT_SUBSCRIPTION
+    selling_unit_types:
+    - ex:app-units
+  - id: ex:hosting-services
+    name: Hosting services
+    archetype: INFRASTRUCTURE_CAPACITY
+    default_equation: COST_PASS_THROUGH
+    selling_unit_types:
+    - ex:app-units
+  - id: ex:integration-services
+    name: Integration services
+    archetype: PROFESSIONAL_SERVICE
+    default_equation: FIXED_PRICE_PER_SCOPE
+    selling_unit_types:
+    - ex:app-units
+    - ex:platform-units
+  - id: ex:delivery-services
+    name: Delivery services
+    archetype: PROFESSIONAL_SERVICE
+    default_equation: TIME_AND_MATERIALS
+    selling_unit_types:
+    - ex:platform-units
+  - id: ex:marketplaces
+    name: Marketplaces
+    archetype: BROKER_MARKETPLACE
+    default_equation: PERCENTAGE_TAKE
+    selling_unit_types:
+    - ex:app-units
+ordinary_offerings:
+- id: ex:booking-app
+  name: booking app
+  owner: ex:booking-team
+  state: RETIRED
+  external_sale_mark: true
+  taxonomy_type: ex:applications
+  equation: FLAT_SUBSCRIPTION
+  equation_changes:
+  - date: '2027-06-01'
+    previous_equation: PER_SEAT
+    new_equation: FLAT_SUBSCRIPTION
+    reason: hotels asked for one fixed monthly price
+    actor: unit lead of the Booking Team
+  billable_interface:
+    versions:
+    - id: ex:booking-app/v1
+      equation: PER_SEAT
+      offering_unit: seat
+      terms:
+        seat_rate: 10
+        seat_count_basis: END_OF_PERIOD
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    - id: ex:booking-app/v2
+      equation: PER_SEAT
+      offering_unit: seat
+      terms:
+        seat_rate: 12
+        seat_count_basis: END_OF_PERIOD
+      billing_period: MONTH
+      valid_from: '2027-04-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    - id: ex:booking-app/v3
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 1000
+      billing_period: MONTH
+      valid_from: '2027-06-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+  allocation_headcount: 3
+  allocation_weight: 6000
+- id: ex:data-pipeline
+  name: data pipeline
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: UNIT_BASED
+  billable_interface:
+    versions:
+    - id: ex:data-pipeline/v1
+      equation: UNIT_BASED
+      offering_unit: run
+      terms:
+        unit_rate: 5
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:data-pipeline/v1
+- id: ex:integration-service
+  name: integration service
+  owner: ex:booking-team
+  state: ACTIVE
+  taxonomy_type: ex:integration-services
+  equation: FIXED_PRICE_PER_SCOPE
+  billable_interface:
+    versions:
+    - id: ex:integration-service/v1
+      equation: FIXED_PRICE_PER_SCOPE
+      terms:
+        scopes:
+        - scope: channel manager connection
+          price: 300
+        - scope: booking import
+          price: 200
+      billing_period: MONTH
+      valid_from: '2027-04-01'
+      sla:
+        metrics:
+        - metric: response time
+          level: within one working day
+          measurement_source: ex:support-ticket-tracker
+    effective_version: ex:integration-service/v1
+  allocation_headcount: 1
+  allocation_weight: 4000
+- id: ex:hosting
+  name: hosting Offering
+  owner: ex:booking-team
+  state: ACTIVE
+  taxonomy_type: ex:hosting-services
+  equation: COST_PASS_THROUGH
+  billable_interface:
+    versions:
+    - id: ex:hosting/v1
+      equation: COST_PASS_THROUGH
+      terms:
+        markup_percent: 10
+      billing_period: MONTH
+      valid_from: '2027-05-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:hosting/v1
+- id: ex:add-on-market
+  name: Add-on market
+  owner: ex:booking-team
+  state: ACTIVE
+  taxonomy_type: ex:marketplaces
+  equation: PERCENTAGE_TAKE
+  billable_interface:
+    versions:
+    - id: ex:add-on-market/v1
+      equation: PERCENTAGE_TAKE
+      terms:
+        take_percent: 10
+        take_application: ADDED_TO_BUYER_AMOUNT
+      billing_period: MONTH
+      valid_from: '2027-05-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:add-on-market/v1
+- id: ex:hotel-data-pack
+  name: hotel data pack
+  owner: ex:booking-team
+  state: ACTIVE
+  taxonomy_type: ex:packages
+  equation: FLAT_SUBSCRIPTION
+  billable_interface:
+    versions:
+    - id: ex:hotel-data-pack/v1
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 300
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:hotel-data-pack/v1
+- id: ex:review-widget
+  name: review widget
+  owner: ex:reviews-team
+  state: ACTIVE
+  taxonomy_type: ex:applications
+  equation: FLAT_SUBSCRIPTION
+  equation_changes:
+  - date: '2027-06-01'
+    previous_equation: PER_SEAT
+    new_equation: FLAT_SUBSCRIPTION
+    reason: not given in the case
+    actor: not given in the case
+  billable_interface:
+    versions:
+    - id: ex:review-widget/v2
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 300
+      billing_period: MONTH
+      valid_from: '2027-06-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:review-widget/v2
+- id: ex:reports
+  name: Reports
+  owner: ex:reviews-team
+  state: ACTIVE
+  taxonomy_type: ex:applications
+  equation: PLAN
+  equation_changes:
+  - date: '2027-06-01'
+    previous_equation: PER_SEAT
+    new_equation: PLAN
+    reason: not given in the case
+    actor: not given in the case
+  billable_interface:
+    versions:
+    - id: ex:reports/v2
+      equation: PLAN
+      terms:
+        plans:
+        - plan: basic
+          fee: 120
+        - plan: full
+          fee: 240
+      billing_period: MONTH
+      valid_from: '2027-06-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:reports/v2
+- id: ex:sms-alerts
+  name: SMS alerts
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: TWO_PART_TARIFF
+  equation_changes:
+  - date: '2027-06-01'
+    previous_equation: UNIT_BASED
+    new_equation: TWO_PART_TARIFF
+    reason: not given in the case
+    actor: not given in the case
+  billable_interface:
+    versions:
+    - id: ex:sms-alerts/v2
+      equation: TWO_PART_TARIFF
+      offering_unit: message
+      terms:
+        fixed_fee: 60
+        unit_rate: 1
+      billing_period: MONTH
+      valid_from: '2027-06-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:sms-alerts/v2
+- id: ex:setup-advice
+  name: setup advice
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:delivery-services
+  equation: TIME_AND_MATERIALS
+  billable_interface:
+    versions:
+    - id: ex:setup-advice/v1
+      equation: TIME_AND_MATERIALS
+      offering_unit: hour
+      terms:
+        role_rates:
+        - role: senior
+          rate: 80
+        markup_percent: 10
+      billing_period: MONTH
+      valid_from: '2027-05-01'
+      sla:
+        metrics:
+        - metric: response time
+          level: within one working day
+          measurement_source: ex:support-ticket-tracker
+    effective_version: ex:setup-advice/v1
+- id: ex:room-connection
+  name: room connection
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:delivery-services
+  equation: OUTCOME_BASED
+  equation_changes:
+  - date: '2027-05-01'
+    previous_equation: TIME_AND_MATERIALS
+    new_equation: OUTCOME_BASED
+    reason: not given in the case
+    actor: not given in the case
+  billable_interface:
+    versions:
+    - id: ex:room-connection/v2
+      equation: OUTCOME_BASED
+      terms:
+        outcome: a room connected to the booking app
+        price_per_outcome: 50
+      billing_period: MONTH
+      valid_from: '2027-05-01'
+      sla:
+        metrics:
+        - metric: response time
+          level: within one working day
+          measurement_source: ex:support-ticket-tracker
+    effective_version: ex:room-connection/v2
+- id: ex:sync-service
+  name: sync service
+  owner: ex:booking-team
+  state: ACTIVE
+  taxonomy_type: ex:integration-services
+  equation: FIXED_PRICE_PER_SCOPE
+  billable_interface:
+    versions:
+    - id: ex:sync-service/v1
+      equation: FIXED_PRICE_PER_SCOPE
+      terms:
+        scopes:
+        - scope: booking sync
+          price: 100
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: response time
+          level: within one working day
+          measurement_source: ex:support-ticket-tracker
+    effective_version: ex:sync-service/v1
+- id: ex:booking-app-pro
+  name: booking app pro
+  owner: ex:booking-team
+  state: DRAFT
+  taxonomy_type: ex:applications
+  equation: PER_SEAT
+- id: ex:app-platform
+  name: app platform
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: FLAT_SUBSCRIPTION
+  equation_changes:
+  - date: '2027-01-01'
+    previous_equation: UNIT_BASED
+    new_equation: FLAT_SUBSCRIPTION
+    reason: not given in the case
+    actor: not given in the case
+  billable_interface:
+    versions:
+    - id: ex:app-platform/v2
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 400
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:app-platform/v2
+- id: ex:app-marketplace
+  name: app marketplace
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: UNIT_BASED
+  billable_interface:
+    versions:
+    - id: ex:app-marketplace/v1
+      equation: UNIT_BASED
+      offering_unit: listed app
+      terms:
+        unit_rate: 50
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:app-marketplace/v1
+- id: ex:login-service
+  name: login service
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: UNIT_BASED
+  billable_interface:
+    versions:
+    - id: ex:login-service/v1
+      equation: UNIT_BASED
+      offering_unit: user
+      terms:
+        unit_rate: 1
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:login-service/v1
+- id: ex:channel-manager
+  name: channel manager
+  owner: ex:technology-department
+  state: ACTIVE
+  taxonomy_type: ex:platform-services
+  equation: UNIT_BASED
+  billable_interface:
+    versions:
+    - id: ex:channel-manager/v1
+      equation: UNIT_BASED
+      offering_unit: property
+      terms:
+        unit_rate: 200
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:channel-manager/v1
+- id: ex:guest-messaging-app
+  name: guest messaging app
+  owner: ex:messaging-team
+  state: DEPRECATED
+  taxonomy_type: ex:applications
+  equation: PER_SEAT
+  billable_interface:
+    versions:
+    - id: ex:guest-messaging-app/v1
+      equation: PER_SEAT
+      offering_unit: seat
+      terms:
+        seat_rate: 5
+        seat_count_basis: END_OF_PERIOD
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+- id: ex:review-tracker
+  name: review tracker
+  owner: ex:reviews-team
+  state: ACTIVE
+  taxonomy_type: ex:applications
+  equation: PER_SEAT
+  billable_interface:
+    versions:
+    - id: ex:review-tracker/v1
+      equation: PER_SEAT
+      offering_unit: seat
+      terms:
+        seat_rate: 5
+        seat_count_basis: END_OF_PERIOD
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:review-tracker/v1
+- id: ex:occupancy-insights
+  name: occupancy insights
+  owner: ex:insights-venture
+  state: ACTIVE
+  taxonomy_type: ex:applications
+  equation: PLAN
+  billable_interface:
+    versions:
+    - id: ex:occupancy-insights/v1
+      equation: PLAN
+      terms:
+        plans:
+        - plan: standard
+          fee: 500
+      billing_period: MONTH
+      valid_from: '2027-10-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+    effective_version: ex:occupancy-insights/v1
+bundles:
+- id: ex:hotel-suite
+  name: Hotel suite
+  state: DEPRECATED
+  taxonomy_type: ex:suites
+  equation: FLAT_SUBSCRIPTION
+  components:
+  - ex:booking-app
+  - ex:data-pipeline
+  billable_interface:
+    versions:
+    - id: ex:hotel-suite/v1
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 1000
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+- id: ex:guest-suite
+  name: Guest suite
+  state: DEPRECATED
+  taxonomy_type: ex:suites
+  equation: FLAT_SUBSCRIPTION
+  components:
+  - ex:channel-manager
+  - ex:guest-messaging-app
+  billable_interface:
+    versions:
+    - id: ex:guest-suite/v1
+      equation: FLAT_SUBSCRIPTION
+      terms:
+        fixed_fee: 600
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+      sla:
+        metrics:
+        - metric: availability
+          level: 99.5 percent in each billing period
+          measurement_source: ex:uptime-monitor
+shared_service_offerings:
+- id: ex:payroll-service
+  name: payroll service
+  owner: ex:human-resources-department
+  state: ACTIVE
+  tags:
+  - Payroll
+  payment_model: FIXED_PER_EMPLOYEE
+  amount_per_employee: 10
+  charge_period: one month
+  consuming_nodes:
+  - node: ex:booking-team
+    payer: ROOT
+  - node: ex:technology-department
+    payer: ROOT
+- id: ex:legal-desk
+  name: legal desk
+  owner: ex:legal-department
+  state: ACTIVE
+  payment_model: FIXED_ALLOCATION
+  fixed_amount: 30
+  charge_period: one month
+  consuming_nodes:
+  - node: ex:technology-department
+    payer: ROOT
+external_offerings:
+- id: ex:cloud-capacity
+  name: cloud capacity
+  owner: ex:cloud-provider
+  state: ACTIVE
+  archetype: INFRASTRUCTURE_CAPACITY
+  equation: UNIT_BASED
+  billable_interface:
+    versions:
+    - id: ex:cloud-capacity/v1
+      equation: UNIT_BASED
+      offering_unit: hour
+      terms:
+        unit_rate: 2
+      billing_period: MONTH
+      valid_from: '2027-01-01'
+    - id: ex:cloud-capacity/v2
+      equation: UNIT_BASED
+      offering_unit: hour
+      terms:
+        unit_rate: 2.5
+      billing_period: MONTH
+      valid_from: '2027-07-01'
+    effective_version: ex:cloud-capacity/v2
+relations:
+- relation_type: DEPENDS_ON
+  source: ex:booking-app
+  target_offering: ex:data-pipeline
+  sense: ENCAPSULATED
+  start_date: '2027-01-01'
+  end_date: '2027-07-01'
+- relation_type: DEPENDS_ON
+  source: ex:booking-app
+  target_offering: ex:cloud-capacity
+  sense: ENCAPSULATED
+  start_date: '2027-01-01'
+- relation_type: INSTANCE_OF
+  source: ex:booking-app
+  target_offering: ex:app-platform
+  multiplicity: 4
+  start_date: '2027-01-01'
+- relation_type: AGGREGATES
+  source: ex:booking-app
+  target_offering: ex:app-marketplace
+  start_date: '2027-01-01'
+- relation_type: COMPOSES_INTO
+  source: ex:booking-app
+  target_offering: ex:hotel-suite
+  start_date: '2027-01-01'
+- relation_type: COMPOSES_INTO
+  source: ex:data-pipeline
+  target_offering: ex:hotel-suite
+  start_date: '2027-01-01'
+- relation_type: DEPENDS_ON
+  source: ex:booking-app
+  target_offering: ex:login-service
+  sense: PREREQUISITE
+  start_date: '2027-01-01'
+- relation_type: DEPENDS_ON
+  source: ex:channel-manager
+  target_offering: ex:booking-app
+  sense: PREREQUISITE
+  marked_required: true
+  start_date: '2027-01-01'
+- relation_type: COMPLEMENTS
+  source: ex:channel-manager
+  target_offering: ex:booking-app
+  start_date: '2027-01-01'
+- relation_type: REPLACES
+  source: ex:booking-app-pro
+  target_offering: ex:booking-app
+  start_date: '2027-01-01'
+- relation_type: SUBSTITUTABLE
+  source: ex:data-pipeline
+  target_offering: ex:sync-service
+  start_date: '2027-01-01'
+- relation_type: AGGREGATES
+  source: ex:data-pipeline
+  target_offering: ex:add-on-market
+  start_date: '2027-05-01'
+- relation_type: COMPOSES_INTO
+  source: ex:channel-manager
+  target_offering: ex:guest-suite
+  start_date: '2027-01-01'
+- relation_type: COMPOSES_INTO
+  source: ex:guest-messaging-app
+  target_offering: ex:guest-suite
+  start_date: '2027-01-01'
+- relation_type: COMPOSES_INTO
+  source: ex:review-tracker
+  target_offering: ex:guest-suite
+  start_date: '2027-01-01'
+  end_date: '2027-04-01'
+- relation_type: ADDRESSES
+  source: ex:booking-app
+  target_need: ex:take-bookings-online
+  start_date: '2027-01-01'
+oracles:
+- id: ex:uptime-monitor
+  name: external uptime monitor
+- id: ex:room-monitoring-service
+  name: external monitoring service
+- id: ex:support-ticket-tracker
+  name: external support ticket tracker
+measurements:
+- oracle: ex:uptime-monitor
+  value: 99.8
+  measures: availability of the booking app in March 2027
+- oracle: ex:room-monitoring-service
+  value: 24
+  measures: rooms connected to the booking app, the defined outcome of room connection
+referenced_transactions:
+- buyer: ex:hotel
+  purchase: ex:hotel-buys-add-on-market
+  seller_offering: ex:data-pipeline
+  amount: 300
+  occurred_on: '2027-05-12'
+- buyer: ex:guesthouse
+  purchase: ex:guesthouse-buys-add-on-market
+  seller_offering: ex:data-pipeline
+  amount: 200
+  occurred_on: '2027-05-20'
+shared_service_charges:
+- offering: ex:payroll-service
+  consuming_node: ex:booking-team
+  payer: ex:head-office
+  period: 2027-04
+  amount: 50
+- offering: ex:payroll-service
+  consuming_node: ex:technology-department
+  payer: ex:head-office
+  period: 2027-04
+  amount: 80
+- offering: ex:legal-desk
+  consuming_node: ex:technology-department
+  payer: ex:head-office
+  period: 2027-04
+  amount: 30
+composed_costs:
+- offering: ex:booking-app
+  period: 2027-01
+  inputs:
+  - component: ex:data-pipeline
+    quantity: 20
+  - component: ex:cloud-capacity
+    quantity: 50
+  - component: ex:app-platform
+  amount: 300
+need_coverages:
+- reading_time: '2027-03-01T09:00:00+01:00'
+  lines:
+  - need: ex:take-bookings-online
+    result: COVERED
+    covering_offerings:
+    - offering: ex:booking-app
+      state: ACTIVE
+  - need: ex:plan-staff-shifts
+    result: UNCOVERED
+- reading_time: '2028-06-01T09:00:00+02:00'
+  lines:
+  - need: ex:take-bookings-online
+    result: COVERED
+    covering_offerings:
+    - offering: ex:booking-app
+      state: RETIRED
+  - need: ex:plan-staff-shifts
+    result: UNCOVERED
+purchases:
+- id: ex:hotel-buys-booking-app
+  parties:
+  - ex:hotel
+  - ex:booking-team
+  state: ACTIVE
+  buyer: ex:hotel
+  seller: ex:booking-team
+  offering: ex:booking-app
+  tags:
+  - Partner
+  terms: agreed rate 8 euros per seat, 100 seats
+- id: ex:hotel-buys-integration-service
+  parties:
+  - ex:hotel
+  - ex:booking-team
+  state: ACTIVE
+  buyer: ex:hotel
+  seller: ex:booking-team
+  offering: ex:integration-service
+  equation: FIXED_PRICE_PER_SCOPE
+  milestones:
+  - id: ex:hotel-buys-integration-service/channel-manager-connection
+    condition: the channel manager connection is accepted
+    scope: channel manager connection
+    state: REACHED
+    accepted_at: '2027-05-10T10:00:00+02:00'
+  - id: ex:hotel-buys-integration-service/booking-import
+    condition: the booking import is accepted
+    scope: booking import
+    state: PENDING
+- id: ex:booking-team-buys-data-pipeline
+  parties:
+  - ex:booking-team
+  - ex:technology-department
+  state: ACTIVE
+  buyer: ex:booking-team
+  seller: ex:technology-department
+  offering: ex:data-pipeline
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:hotel-buys-hotel-suite
+  parties:
+  - ex:hotel
+  - ex:head-office
+  state: ACTIVE
+  buyer: ex:hotel
+  seller: ex:head-office
+  offering: ex:hotel-suite
+  tags:
+  - Partner
+- id: ex:guesthouse-buys-booking-app
+  parties:
+  - ex:guesthouse
+  - ex:booking-team
+  state: ACTIVE
+  buyer: ex:guesthouse
+  seller: ex:booking-team
+  offering: ex:booking-app
+- id: ex:booking-team-buys-cloud-capacity
+  parties:
+  - ex:booking-team
+  - ex:cloud-provider
+  state: ACTIVE
+  buyer: ex:booking-team
+  seller: ex:cloud-provider
+  offering: ex:cloud-capacity
+  terms: 50 hours at 2 euros
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:head-office-buys-cloud-capacity
+  parties:
+  - ex:head-office
+  - ex:cloud-provider
+  state: ACTIVE
+  buyer: ex:head-office
+  seller: ex:cloud-provider
+  offering: ex:cloud-capacity
+- id: ex:hotel-buys-add-on-market
+  parties:
+  - ex:hotel
+  - ex:booking-team
+  state: ACTIVE
+  buyer: ex:hotel
+  seller: ex:booking-team
+  offering: ex:add-on-market
+- id: ex:guesthouse-buys-add-on-market
+  parties:
+  - ex:guesthouse
+  - ex:booking-team
+  state: ACTIVE
+  buyer: ex:guesthouse
+  seller: ex:booking-team
+  offering: ex:add-on-market
+revenue_splits:
+- id: ex:partner-split
+  variant: STANDALONE
+  parties:
+  - ex:booking-team
+  - ex:head-office
+  state: ACTIVE
+  sources:
+  - ex:booking-app-wallet
+  shares:
+  - destination_wallet: ex:head-office-default
+    basis_points: 500
+  tag_filter:
+  - Partner
+  ends_on: '2028-03-31'
+  milestones:
+  - id: ex:partner-split/second-hotel
+    condition: a second hotel buys the booking app under a Purchase tagged Partner
+    state: PENDING
+    effects:
+    - CHANGE_PARAMETERS
+- id: ex:hotel-suite-split
+  variant: BUNDLE_LINKED
+  parties:
+  - ex:head-office
+  - ex:booking-team
+  - ex:technology-department
+  state: ACTIVE
+  sources:
+  - ex:hotel-suite-wallet
+  shares:
+  - destination_wallet: ex:booking-app-wallet
+    basis_points: 7000
+  - destination_wallet: ex:data-pipeline-wallet
+    basis_points: 2000
+- id: ex:cloud-provider-split
+  variant: STANDALONE
+  parties:
+  - ex:technology-department
+  - ex:cloud-provider
+  state: ACTIVE
+  sources:
+  - ex:data-pipeline-wallet
+  shares:
+  - destination_node: ex:cloud-provider
+    basis_points: 300
+joint_ventures:
+- id: ex:insights-venture-jv
+  variant: JOINT_VENTURE
+  parties:
+  - ex:booking-team
+  - ex:technology-department
+  state: ACTIVE
+  contract_node: ex:insights-venture
+  constructors:
+  - ex:booking-team
+  - ex:technology-department
+  unit_type: ex:app-units
+  cap_table_allocation:
+  - holder_node: ex:booking-team
+    basis_points: 6000
+  - holder_node: ex:technology-department
+    basis_points: 4000
+  sources:
+  - ex:insights-venture-default
+  shares:
+  - destination_wallet: ex:booking-team-default
+    basis_points: 5000
+  - destination_wallet: ex:technology-department-default
+    basis_points: 5000
+- id: ex:analytics-venture-jv
+  variant: JOINT_VENTURE
+  parties:
+  - ex:booking-team
+  - ex:technology-department
+  state: ACTIVE
+  contract_node: ex:analytics-venture
+  constructors:
+  - ex:booking-team
+  - ex:technology-department
+  unit_type: ex:app-units
+  cap_table_allocation:
+  - holder_node: ex:booking-team
+    basis_points: 5000
+  - holder_node: ex:technology-department
+    basis_points: 5000
+  sources:
+  - ex:analytics-venture-default
+  shares:
+  - destination_wallet: ex:booking-team-default
+    basis_points: 5000
+  - destination_wallet: ex:technology-department-default
+    basis_points: 5000
+  retains_revenue: true
+investments:
+- id: ex:head-office-invests-in-booking-team
+  parties:
+  - ex:head-office
+  - ex:booking-team
+  state: ACTIVE
+  investors:
+  - ex:head-office
+  investee: ex:booking-team
+  resulting_cap_table:
+  - holder_node: ex:head-office
+    basis_points: 7000
+  - holder_person: ex:booking-team-unit-lead
+    basis_points: 3000
+  milestones:
+  - id: ex:head-office-invests-in-booking-team/m1
+    condition: the first hotel is live, that is the hotel's Purchase of the booking app is Active
+    state: REACHED
+    accepted_at: '2027-04-02T10:00:00+02:00'
+    effects:
+    - MOVE_CASH
+  - id: ex:head-office-invests-in-booking-team/m2
+    condition: the booking app reaches 200 seats
+    state: PENDING
+    effects:
+    - MOVE_EQUITY
+  disbursements:
+  - id: ex:head-office-invests-in-booking-team/lump-sum
+    kind: LUMP_SUM
+    amount: 2000
+    release_milestone: ex:head-office-invests-in-booking-team/m1
+wallets:
+- id: ex:head-office-default
+  kind: DEFAULT_WALLET
+  owner: ex:head-office
+- id: ex:booking-team-default
+  kind: DEFAULT_WALLET
+  owner: ex:booking-team
+- id: ex:messaging-team-default
+  kind: DEFAULT_WALLET
+  owner: ex:messaging-team
+- id: ex:reviews-team-default
+  kind: DEFAULT_WALLET
+  owner: ex:reviews-team
+- id: ex:technology-department-default
+  kind: DEFAULT_WALLET
+  owner: ex:technology-department
+- id: ex:human-resources-department-default
+  kind: DEFAULT_WALLET
+  owner: ex:human-resources-department
+- id: ex:legal-department-default
+  kind: DEFAULT_WALLET
+  owner: ex:legal-department
+- id: ex:insights-venture-default
+  kind: DEFAULT_WALLET
+  owner: ex:insights-venture
+- id: ex:analytics-venture-default
+  kind: DEFAULT_WALLET
+  owner: ex:analytics-venture
+- id: ex:booking-app-wallet
+  kind: OFFERING_WALLET
+  owner: ex:booking-team
+  offering: ex:booking-app
+- id: ex:data-pipeline-wallet
+  kind: OFFERING_WALLET
+  owner: ex:technology-department
+  offering: ex:data-pipeline
+- id: ex:payroll-service-wallet
+  kind: OFFERING_WALLET
+  owner: ex:human-resources-department
+  offering: ex:payroll-service
+- id: ex:legal-desk-wallet
+  kind: OFFERING_WALLET
+  owner: ex:legal-department
+  offering: ex:legal-desk
+- id: ex:occupancy-insights-wallet
+  kind: OFFERING_WALLET
+  owner: ex:insights-venture
+  offering: ex:occupancy-insights
+- id: ex:hotel-suite-wallet
+  kind: BUNDLE_WALLET
+  offering: ex:hotel-suite
+- id: ex:guest-suite-wallet
+  kind: BUNDLE_WALLET
+  offering: ex:guest-suite
+direct_costs:
+- id: ex:head-office-rent-2027-05
+  node: ex:head-office
+  kind: FIXED_COST
+  amount: 1000
+  recorded_on: '2027-05-01'
+- id: ex:technology-department-server
+  node: ex:technology-department
+  kind: FIXED_COST
+  amount: 3600
+  recorded_on: '2027-04-01'
+  capex_mark:
+    depreciation_years: 3
+- id: ex:booking-team-testing-tool
+  node: ex:booking-team
+  kind: GENERAL_COGS
+  amount: 100
+  recorded_on: '2027-07-31'
+- id: ex:booking-team-support-tool
+  node: ex:booking-team
+  kind: FIXED_COST
+  offering: ex:booking-app
+  amount: 100
+  recorded_on: '2027-08-31'
+purchase_payments:
+- id: ex:hotel-pays-booking-app/2027-01
+  purchase: ex:hotel-buys-booking-app
+  amount: 800
+  made_on: '2027-01-31'
+  to_wallet: ex:booking-app-wallet
+  tags:
+  - Partner
+- id: ex:booking-team-pays-data-pipeline/2027-01
+  purchase: ex:booking-team-buys-data-pipeline
+  amount: 100
+  made_on: '2027-01-31'
+  from_wallet: ex:booking-team-default
+  to_wallet: ex:data-pipeline-wallet
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:booking-team-pays-cloud-capacity/2027-01
+  purchase: ex:booking-team-buys-cloud-capacity
+  amount: 100
+  made_on: '2027-01-31'
+  from_wallet: ex:booking-team-default
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:hotel-pays-booking-app/2027-02
+  purchase: ex:hotel-buys-booking-app
+  amount: 800
+  made_on: '2027-02-28'
+  to_wallet: ex:booking-app-wallet
+  tags:
+  - Partner
+- id: ex:booking-team-pays-data-pipeline/2027-02
+  purchase: ex:booking-team-buys-data-pipeline
+  amount: 100
+  made_on: '2027-02-28'
+  from_wallet: ex:booking-team-default
+  to_wallet: ex:data-pipeline-wallet
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:booking-team-pays-cloud-capacity/2027-02
+  purchase: ex:booking-team-buys-cloud-capacity
+  amount: 100
+  made_on: '2027-02-28'
+  from_wallet: ex:booking-team-default
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:hotel-pays-booking-app/2027-03
+  purchase: ex:hotel-buys-booking-app
+  amount: 800
+  made_on: '2027-03-31'
+  to_wallet: ex:booking-app-wallet
+  tags:
+  - Partner
+- id: ex:booking-team-pays-data-pipeline/2027-03
+  purchase: ex:booking-team-buys-data-pipeline
+  amount: 100
+  made_on: '2027-03-31'
+  from_wallet: ex:booking-team-default
+  to_wallet: ex:data-pipeline-wallet
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:booking-team-pays-cloud-capacity/2027-03
+  purchase: ex:booking-team-buys-cloud-capacity
+  amount: 100
+  made_on: '2027-03-31'
+  from_wallet: ex:booking-team-default
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:hotel-pays-booking-app/2027-04
+  purchase: ex:hotel-buys-booking-app
+  amount: 800
+  made_on: '2027-04-30'
+  to_wallet: ex:booking-app-wallet
+  tags:
+  - Partner
+- id: ex:guesthouse-pays-booking-app/2027-04
+  purchase: ex:guesthouse-buys-booking-app
+  amount: 200
+  made_on: '2027-04-30'
+  to_wallet: ex:booking-app-wallet
+- id: ex:booking-team-pays-data-pipeline/2027-04
+  purchase: ex:booking-team-buys-data-pipeline
+  amount: 100
+  made_on: '2027-04-30'
+  from_wallet: ex:booking-team-default
+  to_wallet: ex:data-pipeline-wallet
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:booking-team-pays-cloud-capacity/2027-04
+  purchase: ex:booking-team-buys-cloud-capacity
+  amount: 100
+  made_on: '2027-04-30'
+  from_wallet: ex:booking-team-default
+  cost_reading:
+    kind: OFFERING_COGS
+    offering: ex:booking-app
+- id: ex:hotel-pays-hotel-suite/2027-06
+  purchase: ex:hotel-buys-hotel-suite
+  amount: 1000
+  made_on: '2027-06-30'
+  to_wallet: ex:hotel-suite-wallet
+  tags:
+  - Partner
+manual_sales:
+- id: ex:hotel-setup-manual-sale
+  seller: ex:booking-team
+  payer: ex:hotel
+  amount: 40
+  made_on: '2027-04-30'
+  to_wallet: ex:booking-team-default
+  tags:
+  - Setup
+- id: ex:head-office-rent-share/2027-05
+  seller: ex:head-office
+  payer: ex:booking-team
+  amount: 300
+  made_on: '2027-05-31'
+  from_wallet: ex:booking-team-default
+  to_wallet: ex:head-office-default
+  cost_reading:
+    kind: FIXED_COST
+- id: ex:insights-venture-market-study
+  seller: ex:insights-venture
+  payer: ex:hotel
+  amount: 1000
+  made_on: '2027-09-30'
+  to_wallet: ex:insights-venture-default
+- id: ex:analytics-venture-manual-sale
+  seller: ex:analytics-venture
+  payer: ex:hotel
+  amount: 1000
+  made_on: '2027-09-30'
+  to_wallet: ex:analytics-venture-default
+direct_transfers:
+- id: ex:head-office-invests-in-booking-team/lump-sum-released
+  from_node: ex:head-office
+  to_node: ex:booking-team
+  amount: 2000
+  made_on: '2027-04-02'
+  from_wallet: ex:head-office-default
+  to_wallet: ex:booking-team-default
+- id: ex:analytics-venture-payout-to-booking-team
+  from_node: ex:analytics-venture
+  to_node: ex:booking-team
+  amount: 300
+  made_on: '2027-12-31'
+  from_wallet: ex:analytics-venture-default
+  to_wallet: ex:booking-team-default
+- id: ex:head-office-loan-to-reviews-team/repayment-1
+  from_node: ex:reviews-team
+  to_node: ex:head-office
+  amount: 4000
+  made_on: '2027-09-30'
+  from_wallet: ex:reviews-team-default
+  to_wallet: ex:head-office-default
+  repays: ex:head-office-loan-to-reviews-team
+- id: ex:head-office-loan-to-reviews-team/repayment-2
+  from_node: ex:reviews-team
+  to_node: ex:head-office
+  amount: 6000
+  made_on: '2027-12-15'
+  from_wallet: ex:reviews-team-default
+  to_wallet: ex:head-office-default
+  repays: ex:head-office-loan-to-reviews-team
+- id: ex:head-office-loan-to-reviews-team/interest
+  from_node: ex:reviews-team
+  to_node: ex:head-office
+  amount: 250
+  made_on: '2027-12-15'
+  from_wallet: ex:reviews-team-default
+  to_wallet: ex:head-office-default
+  pays_interest_of: ex:head-office-loan-to-reviews-team
+loans:
+- id: ex:head-office-loan-to-reviews-team
+  from_node: ex:head-office
+  to_node: ex:reviews-team
+  amount: 10000
+  made_on: '2027-03-01'
+  from_wallet: ex:head-office-default
+  to_wallet: ex:reviews-team-default
+  repayment_date: '2027-12-31'
+  interest: 250
+routed_amounts:
+- id: ex:partner-split/2027-04
+  revenue_split: ex:partner-split
+  amount: 40
+  made_on: '2027-04-30'
+  from_wallet: ex:booking-app-wallet
+  to_wallet: ex:head-office-default
+  origin_offering: ex:booking-app
+  tags:
+  - Partner
+- id: ex:hotel-suite-split/2027-06/booking-app
+  revenue_split: ex:hotel-suite-split
+  amount: 700
+  made_on: '2027-06-30'
+  from_wallet: ex:hotel-suite-wallet
+  to_wallet: ex:booking-app-wallet
+  origin_offering: ex:hotel-suite
+  tags:
+  - Partner
+- id: ex:hotel-suite-split/2027-06/data-pipeline
+  revenue_split: ex:hotel-suite-split
+  amount: 200
+  made_on: '2027-06-30'
+  from_wallet: ex:hotel-suite-wallet
+  to_wallet: ex:data-pipeline-wallet
+  origin_offering: ex:hotel-suite
+  tags:
+  - Partner
+- id: ex:partner-split/2027-06
+  revenue_split: ex:partner-split
+  amount: 35
+  made_on: '2027-06-30'
+  from_wallet: ex:booking-app-wallet
+  to_wallet: ex:head-office-default
+  origin_offering: ex:hotel-suite
+  tags:
+  - Partner
+- id: ex:insights-venture-jv/market-study/booking-team
+  revenue_split: ex:insights-venture-jv
+  amount: 500
+  made_on: '2027-09-30'
+  from_wallet: ex:insights-venture-default
+  to_wallet: ex:booking-team-default
+- id: ex:insights-venture-jv/market-study/technology-department
+  revenue_split: ex:insights-venture-jv
+  amount: 500
+  made_on: '2027-09-30'
+  from_wallet: ex:insights-venture-default
+  to_wallet: ex:technology-department-default
+person_holders:
+- id: ex:booking-team-unit-lead
+- id: ex:technology-department-lead
+cap_tables:
+- id: ex:head-office/cap-table
+  node: ex:head-office
+  lines:
+  - holder_node: ex:head-office
+    basis_points: 10000
+- id: ex:booking-team/cap-table
+  node: ex:booking-team
+  lines:
+  - holder_node: ex:head-office
+    basis_points: 7000
+  - holder_person: ex:booking-team-unit-lead
+    basis_points: 3000
+- id: ex:technology-department/cap-table
+  node: ex:technology-department
+  first_allocation:
+  - holder_node: ex:head-office
+    basis_points: 10000
+  lines:
+  - holder_node: ex:head-office
+    basis_points: 9000
+  - holder_person: ex:technology-department-lead
+    basis_points: 1000
+- id: ex:insights-venture/cap-table
+  node: ex:insights-venture
+  lines:
+  - holder_node: ex:booking-team
+    basis_points: 6000
+  - holder_node: ex:technology-department
+    basis_points: 4000
+- id: ex:analytics-venture/cap-table
+  node: ex:analytics-venture
+  lines:
+  - holder_node: ex:booking-team
+    basis_points: 5000
+  - holder_node: ex:technology-department
+    basis_points: 5000
+p_and_l_objectives:
+- unit_type: ex:app-units
+  stage: ex:app-units/launch
+  margin: GROSS_MARGIN
+  percentage: -20
+- unit_type: ex:app-units
+  stage: ex:app-units/growth
+  margin: NET_MARGIN
+  percentage: 0
+- unit_type: ex:app-units
+  stage: ex:app-units/scale
+  margin: NET_MARGIN
+  percentage: 15

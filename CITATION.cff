@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you build on O2A or write about it, please cite it as below."
+title: "O2A, Open Organization Alliance standard"
+version: "1.0"
+date-released: "2026-12-10"
+authors:
+  - name: "Boundaryless S.R.L."
+license: MIT
+url: "https://docs.boundaryless.io/o2a"
+repository-code: "https://github.com/Boundaryless-io/o2a-releases"
+preferred-citation:
+  type: standard
+  title: "O2A, Open Organization Alliance standard"
+  version: "1.0"
+  date-released: "2026-12-10"
+  authors:
+    - name: "Boundaryless S.R.L."
+  url: "https://docs.boundaryless.io/o2a"

@@ -1,0 +1,4157 @@
+{
+  "standard": "O2A, Open Organization Alliance",
+  "version": "1.0",
+  "released": "2026-12-10",
+  "copyright": "© Boundaryless S.R.L.",
+  "license": "MIT, see LICENSE",
+  "note": "The ratified statements are O2A. Each number gives the section of the statement, then its place in the section.",
+  "count": 503,
+  "sections": [
+    {
+      "number": 1,
+      "page": "What is O2A",
+      "title": "Nodes, Offerings and Contracts",
+      "statements": 3
+    },
+    {
+      "number": 2,
+      "page": "Language, configuration, implementation",
+      "title": "Language, configuration, implementation",
+      "statements": 7
+    },
+    {
+      "number": 3,
+      "page": "Configuration",
+      "title": "Configuration",
+      "statements": 38
+    },
+    {
+      "number": 4,
+      "page": "Nodes",
+      "title": "The organization",
+      "statements": 16
+    },
+    {
+      "number": 5,
+      "page": "Nodes",
+      "title": "Unit Types and archetypes",
+      "statements": 26
+    },
+    {
+      "number": 6,
+      "page": "Nodes",
+      "title": "External Nodes",
+      "statements": 8
+    },
+    {
+      "number": 7,
+      "page": "Nodes",
+      "title": "Change over time",
+      "statements": 9
+    },
+    {
+      "number": 8,
+      "page": "Offerings & Composition",
+      "title": "Offerings",
+      "statements": 17
+    },
+    {
+      "number": 9,
+      "page": "Offerings & Composition",
+      "title": "Billable Interfaces",
+      "statements": 67
+    },
+    {
+      "number": 10,
+      "page": "Offerings & Composition",
+      "title": "Shared services, the life of an Offering and external Offerings",
+      "statements": 33
+    },
+    {
+      "number": 11,
+      "page": "Offerings & Composition",
+      "title": "Composition",
+      "statements": 61
+    },
+    {
+      "number": 12,
+      "page": "Contracts",
+      "title": "Every Contract",
+      "statements": 24
+    },
+    {
+      "number": 13,
+      "page": "Contracts",
+      "title": "Purchases",
+      "statements": 12
+    },
+    {
+      "number": 14,
+      "page": "Contracts",
+      "title": "Revenue Splits",
+      "statements": 34
+    },
+    {
+      "number": 15,
+      "page": "Contracts",
+      "title": "Joint Ventures",
+      "statements": 26
+    },
+    {
+      "number": 16,
+      "page": "Contracts",
+      "title": "Investments",
+      "statements": 24
+    },
+    {
+      "number": 17,
+      "page": "Payments, equity and results",
+      "title": "Wallets and costs",
+      "statements": 22
+    },
+    {
+      "number": 18,
+      "page": "Payments, equity and results",
+      "title": "Payments",
+      "statements": 26
+    },
+    {
+      "number": 19,
+      "page": "Payments, equity and results",
+      "title": "Reading a P&L",
+      "statements": 34
+    },
+    {
+      "number": 20,
+      "page": "Payments, equity and results",
+      "title": "Equity",
+      "statements": 16
+    }
+  ],
+  "statements": [
+    {
+      "n": "1.1",
+      "text": "O2A means Open Organization Alliance.",
+      "page": "What is O2A",
+      "section": "Nodes, Offerings and Contracts",
+      "block": "What O2A covers and leaves open",
+      "link": "docs/03-what-is-o2a.md#what-o2a-covers-and-leaves-open"
+    },
+    {
+      "n": "1.2",
+      "text": "O2A is a semantic standard for organizational structure, offerings, agreements and value flows.",
+      "page": "What is O2A",
+      "section": "Nodes, Offerings and Contracts",
+      "block": "What O2A covers and leaves open",
+      "link": "docs/03-what-is-o2a.md#what-o2a-covers-and-leaves-open"
+    },
+    {
+      "n": "1.3",
+      "text": "O2A does not prescribe a software architecture, API, storage engine or user interface.",
+      "page": "What is O2A",
+      "section": "Nodes, Offerings and Contracts",
+      "block": "What O2A covers and leaves open",
+      "link": "docs/03-what-is-o2a.md#what-o2a-covers-and-leaves-open"
+    },
+    {
+      "n": "2.1",
+      "text": "Configuration is the process by which an organization tailors O2A to its structure.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "What configuration is",
+      "link": "docs/05-language-configuration-implementation.md#what-configuration-is"
+    },
+    {
+      "n": "2.2",
+      "text": "A Configuration Artifact holds an organization's configuration for a defined area, under the configuration governance rules.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "What configuration is",
+      "link": "docs/05-language-configuration-implementation.md#what-configuration-is"
+    },
+    {
+      "n": "2.3",
+      "text": "O2A contains the configuration rules, not an organization's actual configuration values.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "What configuration is",
+      "link": "docs/05-language-configuration-implementation.md#what-configuration-is"
+    },
+    {
+      "n": "2.4",
+      "text": "Every value is authored, recorded or derived.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "Authored, recorded and derived values",
+      "link": "docs/05-language-configuration-implementation.md#authored-recorded-and-derived-values"
+    },
+    {
+      "n": "2.5",
+      "text": "Someone decides an authored value.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "Authored, recorded and derived values",
+      "link": "docs/05-language-configuration-implementation.md#authored-recorded-and-derived-values"
+    },
+    {
+      "n": "2.6",
+      "text": "A recorded value describes something that happened.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "Authored, recorded and derived values",
+      "link": "docs/05-language-configuration-implementation.md#authored-recorded-and-derived-values"
+    },
+    {
+      "n": "2.7",
+      "text": "A formula computes a derived value from source data.",
+      "page": "Language, configuration, implementation",
+      "section": "",
+      "block": "Authored, recorded and derived values",
+      "link": "docs/05-language-configuration-implementation.md#authored-recorded-and-derived-values"
+    },
+    {
+      "n": "3.1",
+      "text": "O2A defines seven kinds of Configuration Artifact.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.2",
+      "text": "Unit Types and Hierarchy (CA-UNITYP) configures the Unit Types and their hierarchy permissions.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.3",
+      "text": "Unit Lifecycle (CA-UNILIF) configures Node Lifecycle Stages for each Unit Type: the stages an organization uses to describe its Nodes.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.4",
+      "text": "Customers and Needs (CA-CUSNED) is the Configuration Artifact that defines an organization's customer-segment types and need categories.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.5",
+      "text": "Offering Taxonomy Types (CA-OFFTAX) configures the organization's classifications of Offerings, the catalog items it makes available.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.6",
+      "text": "P&L Management (CA-PLMGMT) configures how the organization governs profit and loss by Unit Type and Node Lifecycle Stage.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.7",
+      "text": "Shared Services (CA-SHRSVC) configures payment parameter defaults for services shared within the organization.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.8",
+      "text": "Go-to-Market Access (CA-GTMACC) governs which Unit Types may offer to external Nodes and at which Node Lifecycle Stages.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Seven kinds of Configuration Artifact",
+      "link": "docs/06-configuration.md#seven-kinds-of-configuration-artifact"
+    },
+    {
+      "n": "3.9",
+      "text": "The configuration governance state set is exactly Draft, Validated and Iterated.",
+      "page": "Configuration",
+      "section": "",
+      "block": "States of a Configuration Artifact",
+      "link": "docs/06-configuration.md#states-of-a-configuration-artifact"
+    },
+    {
+      "n": "3.10",
+      "text": "In Draft, configuration rules and structure are being defined.",
+      "page": "Configuration",
+      "section": "",
+      "block": "States of a Configuration Artifact",
+      "link": "docs/06-configuration.md#states-of-a-configuration-artifact"
+    },
+    {
+      "n": "3.11",
+      "text": "A Draft artifact exists as authored configuration but does not unlock dependent areas.",
+      "page": "Configuration",
+      "section": "",
+      "block": "States of a Configuration Artifact",
+      "link": "docs/06-configuration.md#states-of-a-configuration-artifact"
+    },
+    {
+      "n": "3.12",
+      "text": "A Validated artifact has been confirmed and actively governs behavior.",
+      "page": "Configuration",
+      "section": "",
+      "block": "States of a Configuration Artifact",
+      "link": "docs/06-configuration.md#states-of-a-configuration-artifact"
+    },
+    {
+      "n": "3.13",
+      "text": "An Iterated artifact has been refined at least once after validation and governs behavior as a Validated artifact does.",
+      "page": "Configuration",
+      "section": "",
+      "block": "States of a Configuration Artifact",
+      "link": "docs/06-configuration.md#states-of-a-configuration-artifact"
+    },
+    {
+      "n": "3.14",
+      "text": "A Configuration Artifact is unlocked only when every artifact it depends on is Validated or Iterated.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.15",
+      "text": "CA-CUSNED and CA-UNITYP depend on no other artifact.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.16",
+      "text": "CA-OFFTAX depends on CA-CUSNED and CA-UNITYP.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.17",
+      "text": "CA-UNILIF depends on CA-UNITYP.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.18",
+      "text": "CA-PLMGMT depends on the effective CA-UNILIF basis, explicit or implicit.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.19",
+      "text": "CA-SHRSVC depends on CA-PLMGMT.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.20",
+      "text": "CA-GTMACC depends on CA-CUSNED, CA-UNITYP and the effective CA-UNILIF basis.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The order of configuration",
+      "link": "docs/06-configuration.md#the-order-of-configuration"
+    },
+    {
+      "n": "3.21",
+      "text": "CA-UNILIF configures Node Lifecycle Stages per Unit Type.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.22",
+      "text": "The selected configuration supplies one lifecycle definition per Unit Type.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.23",
+      "text": "Explicit authoring of CA-UNILIF is optional.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.24",
+      "text": "An omitted CA-UNILIF uses one supplied implicit stage after the Validated Unit Type prerequisite.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.25",
+      "text": "That permitted implicit basis counts as the effective Validated CA-UNILIF state for unlocking CA-PLMGMT and CA-GTMACC.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.26",
+      "text": "An explicit CA-UNILIF Draft is not an omitted artifact.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Authoring the Unit Lifecycle",
+      "link": "docs/06-configuration.md#authoring-the-unit-lifecycle"
+    },
+    {
+      "n": "3.27",
+      "text": "Providing value to customers is the organization's primary collective outcome because it provides the means to sustain the organization over time.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.28",
+      "text": "Customer types and Needs describe whom the organization aims to serve and what it aims to address.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.29",
+      "text": "A Customer type is a customer segment configured in CA-CUSNED.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.30",
+      "text": "A Need is a Need category configured in CA-CUSNED. Need category is another name for a Need.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.31",
+      "text": "A Need may identify the Customer type that has it.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.32",
+      "text": "Customer types and Needs are authored in CA-CUSNED and referenced from the Offering graph.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.33",
+      "text": "O2A describes Customer types and Need categories, not individual accounts.",
+      "page": "Configuration",
+      "section": "",
+      "block": "Customer types and Needs",
+      "link": "docs/06-configuration.md#customer-types-and-needs"
+    },
+    {
+      "n": "3.34",
+      "text": "CA-CUSNED, CA-UNITYP, CA-OFFTAX and CA-PLMGMT form the minimally required configuration basis.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The required configuration basis",
+      "link": "docs/06-configuration.md#the-required-configuration-basis"
+    },
+    {
+      "n": "3.35",
+      "text": "An organization is operational only when each artifact of its minimally required configuration basis is Validated or Iterated.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The required configuration basis",
+      "link": "docs/06-configuration.md#the-required-configuration-basis"
+    },
+    {
+      "n": "3.36",
+      "text": "Nodes, Offerings and Contracts can be created only after their governing configuration basis exists.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The required configuration basis",
+      "link": "docs/06-configuration.md#the-required-configuration-basis"
+    },
+    {
+      "n": "3.37",
+      "text": "CA-SHRSVC is required to create shared-service Offerings.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The required configuration basis",
+      "link": "docs/06-configuration.md#the-required-configuration-basis"
+    },
+    {
+      "n": "3.38",
+      "text": "CA-GTMACC is required where access to external buyers needs governance.",
+      "page": "Configuration",
+      "section": "",
+      "block": "The required configuration basis",
+      "link": "docs/06-configuration.md#the-required-configuration-basis"
+    },
+    {
+      "n": "4.1",
+      "text": "A Node denotes an organizational unit.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "What a Node is",
+      "link": "docs/07-nodes.md#what-a-node-is"
+    },
+    {
+      "n": "4.2",
+      "text": "A Node can represent a team, department, business unit, subsidiary, shared vehicle or another discrete organizational group.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "What a Node is",
+      "link": "docs/07-nodes.md#what-a-node-is"
+    },
+    {
+      "n": "4.3",
+      "text": "A Node can own resources, provide services and enter Contracts, subject to its applicable rules.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "What a Node is",
+      "link": "docs/07-nodes.md#what-a-node-is"
+    },
+    {
+      "n": "4.4",
+      "text": "A Node can record its employee headcount.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "What a Node is",
+      "link": "docs/07-nodes.md#what-a-node-is"
+    },
+    {
+      "n": "4.5",
+      "text": "A natural person is never a Node.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "What a Node is",
+      "link": "docs/07-nodes.md#what-a-node-is"
+    },
+    {
+      "n": "4.6",
+      "text": "An organization is defined by the existence of its Root.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.7",
+      "text": "Every organization has one Root.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.8",
+      "text": "The organization Root is itself a Node.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.9",
+      "text": "Root always occupies the top of the operating hierarchy.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.10",
+      "text": "The internal operating hierarchy is a rooted, acyclic tree of arbitrary depth.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.11",
+      "text": "The organization root remains parentless.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.12",
+      "text": "An ordinary internal non-root Node without an explicit parent is a direct child of Root.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Root and the tree of Nodes",
+      "link": "docs/07-nodes.md#root-and-the-tree-of-nodes"
+    },
+    {
+      "n": "4.13",
+      "text": "An external Node represents a party outside the Root organization and stays outside its operating hierarchy.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Nodes outside the organization",
+      "link": "docs/07-nodes.md#nodes-outside-the-organization"
+    },
+    {
+      "n": "4.14",
+      "text": "An external Node has no parent.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Nodes outside the organization",
+      "link": "docs/07-nodes.md#nodes-outside-the-organization"
+    },
+    {
+      "n": "4.15",
+      "text": "An external Node has no child.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Nodes outside the organization",
+      "link": "docs/07-nodes.md#nodes-outside-the-organization"
+    },
+    {
+      "n": "4.16",
+      "text": "Root is never external.",
+      "page": "Nodes",
+      "section": "The organization",
+      "block": "Nodes outside the organization",
+      "link": "docs/07-nodes.md#nodes-outside-the-organization"
+    },
+    {
+      "n": "5.1",
+      "text": "A Unit Type is a category of Nodes defined by an organization, with common rules for Nodes of that type.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Unit Type is",
+      "link": "docs/07-nodes.md#what-a-unit-type-is"
+    },
+    {
+      "n": "5.2",
+      "text": "Each internal Node belongs to exactly one Unit Type.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Unit Type is",
+      "link": "docs/07-nodes.md#what-a-unit-type-is"
+    },
+    {
+      "n": "5.3",
+      "text": "Every internal Node references exactly one Unit Type in CA-UNITYP.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Unit Type is",
+      "link": "docs/07-nodes.md#what-a-unit-type-is"
+    },
+    {
+      "n": "5.4",
+      "text": "An external Node has no Unit Type.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Unit Type is",
+      "link": "docs/07-nodes.md#what-a-unit-type-is"
+    },
+    {
+      "n": "5.5",
+      "text": "A Node can be Parent to other Nodes when the applicable Unit Types permit that relationship.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.6",
+      "text": "Each Unit Type explicitly states whether its Nodes may contain children.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.7",
+      "text": "Each Unit Type explicitly states whether its Nodes may have a parent.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.8",
+      "text": "Creation and parent reassignment require the parent’s Unit Type to permit children.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.9",
+      "text": "Creation and parent reassignment require the child’s Unit Type to permit a parent.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.10",
+      "text": "These hierarchy permissions also apply to an implicit Root parent.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "Who may be Parent of whom",
+      "link": "docs/07-nodes.md#who-may-be-parent-of-whom"
+    },
+    {
+      "n": "5.11",
+      "text": "A Node archetype is a category defined by O2A that describes the general role of a Node.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Node archetype is",
+      "link": "docs/07-nodes.md#what-a-node-archetype-is"
+    },
+    {
+      "n": "5.12",
+      "text": "Each Unit Type selects exactly one Node archetype.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Node archetype is",
+      "link": "docs/07-nodes.md#what-a-node-archetype-is"
+    },
+    {
+      "n": "5.13",
+      "text": "Each internal Node has the Node archetype selected for its Unit Type.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Node archetype is",
+      "link": "docs/07-nodes.md#what-a-node-archetype-is"
+    },
+    {
+      "n": "5.14",
+      "text": "Different Unit Types can select the same Node archetype.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "What a Node archetype is",
+      "link": "docs/07-nodes.md#what-a-node-archetype-is"
+    },
+    {
+      "n": "5.15",
+      "text": "The allowed node archetypes are Core, Supporting, Generic, Container and Unspecified.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.16",
+      "text": "The Core Node archetype describes revenue-generating Unit Types with differentiated value and P&L responsibility.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.17",
+      "text": "The Supporting Node archetype describes Unit Types that provide enabling capabilities to other Nodes.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.18",
+      "text": "The Generic Node archetype describes Unit Types that provide commodity services shared across the organization.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.19",
+      "text": "The Unspecified Node archetype is the explicit fallback when the Node archetype is not yet determined.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.20",
+      "text": "Core, Supporting, Generic and Unspecified describe Unit Types for analysis; none of them limits what the Nodes of a Unit Type may do.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The five Node archetypes",
+      "link": "docs/07-nodes.md#the-five-node-archetypes"
+    },
+    {
+      "n": "5.21",
+      "text": "A Container Node can contain child Nodes in the operating hierarchy; it does not require a child at creation.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "5.22",
+      "text": "Container is a Node archetype; Parent describes a relationship between Nodes.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "5.23",
+      "text": "Container is the only Node archetype that limits what its Nodes may do: it limits the ownership of Offerings.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "5.24",
+      "text": "A Container Node cannot own an Offering.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "5.25",
+      "text": "A Container Node cannot sell through a Purchase role that requires ownership of the sold Offering.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "5.26",
+      "text": "A Container Node may act as buyer, investor, investee, Revenue Split participant or equity holder when the other Contract rules permit.",
+      "page": "Nodes",
+      "section": "Unit Types and archetypes",
+      "block": "The Container archetype",
+      "link": "docs/07-nodes.md#the-container-archetype"
+    },
+    {
+      "n": "6.1",
+      "text": "An external Node may act as a Contract party, Purchase buyer, seller of its external Offerings, investor, holder of another Node’s equity, Revenue Split destination, lender or borrower.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "The roles of an external Node",
+      "link": "docs/07-nodes.md#the-roles-of-an-external-node"
+    },
+    {
+      "n": "6.2",
+      "text": "An external Node can own external Offerings.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "The roles of an external Node",
+      "link": "docs/07-nodes.md#the-roles-of-an-external-node"
+    },
+    {
+      "n": "6.3",
+      "text": "An external Node can sell its external Offerings to internal Nodes through a Purchase.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "The roles of an external Node",
+      "link": "docs/07-nodes.md#the-roles-of-an-external-node"
+    },
+    {
+      "n": "6.4",
+      "text": "An external Node can name one Customer type from the organization's configuration. The Customer type says which customer segment the external Node belongs to.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "Customer type of an external Node",
+      "link": "docs/07-nodes.md#customer-type-of-an-external-node"
+    },
+    {
+      "n": "6.5",
+      "text": "An external Node that buys through a Purchase must name its Customer type.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "Customer type of an external Node",
+      "link": "docs/07-nodes.md#customer-type-of-an-external-node"
+    },
+    {
+      "n": "6.6",
+      "text": "An external Node that only invests, holds equity, is a Revenue Split destination, sells external Offerings, lends or borrows needs no Customer type.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "Customer type of an external Node",
+      "link": "docs/07-nodes.md#customer-type-of-an-external-node"
+    },
+    {
+      "n": "6.7",
+      "text": "A Customer type classifies an external Node and neither adds nor removes any of its roles.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "Customer type of an external Node",
+      "link": "docs/07-nodes.md#customer-type-of-an-external-node"
+    },
+    {
+      "n": "6.8",
+      "text": "A Customer type cannot be removed from the configuration while an external Node names it.",
+      "page": "Nodes",
+      "section": "External Nodes",
+      "block": "Customer type of an external Node",
+      "link": "docs/07-nodes.md#customer-type-of-an-external-node"
+    },
+    {
+      "n": "7.1",
+      "text": "Root is created once, when the organization is set up.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The life of Root",
+      "link": "docs/07-nodes.md#the-life-of-root"
+    },
+    {
+      "n": "7.2",
+      "text": "Root receives its Unit Type when the organization is set up.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The life of Root",
+      "link": "docs/07-nodes.md#the-life-of-root"
+    },
+    {
+      "n": "7.3",
+      "text": "Root never terminates.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The life of Root",
+      "link": "docs/07-nodes.md#the-life-of-root"
+    },
+    {
+      "n": "7.4",
+      "text": "An internal Node has exactly one current Node Lifecycle Stage.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The stage of a Node",
+      "link": "docs/07-nodes.md#the-stage-of-a-node"
+    },
+    {
+      "n": "7.5",
+      "text": "Each supplied Node Lifecycle Stage must belong to that Node's Unit Type.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The stage of a Node",
+      "link": "docs/07-nodes.md#the-stage-of-a-node"
+    },
+    {
+      "n": "7.6",
+      "text": "Stage strings establish no global taxonomy, stage order or transition graph.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "The stage of a Node",
+      "link": "docs/07-nodes.md#the-stage-of-a-node"
+    },
+    {
+      "n": "7.7",
+      "text": "Parent reassignment changes only the operating hierarchy.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "Moving a Node",
+      "link": "docs/07-nodes.md#moving-a-node"
+    },
+    {
+      "n": "7.8",
+      "text": "Parent reassignment preserves equity.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "Moving a Node",
+      "link": "docs/07-nodes.md#moving-a-node"
+    },
+    {
+      "n": "7.9",
+      "text": "Ownership and investment eligibility are not constrained by the operating hierarchy.",
+      "page": "Nodes",
+      "section": "Change over time",
+      "block": "Moving a Node",
+      "link": "docs/07-nodes.md#moving-a-node"
+    },
+    {
+      "n": "8.1",
+      "text": "An Offering is something a Node provides: a catalog item that can be bought, subscribed to or used.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "What an Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-an-offering-is"
+    },
+    {
+      "n": "8.2",
+      "text": "An Offering has an owner.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "What an Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-an-offering-is"
+    },
+    {
+      "n": "8.3",
+      "text": "An Offering can provide value to customers by addressing a Need.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "What an Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-an-offering-is"
+    },
+    {
+      "n": "8.4",
+      "text": "An Offering may address no Need.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "What an Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-an-offering-is"
+    },
+    {
+      "n": "8.5",
+      "text": "An Offering that is neither a Bundle nor an external Offering belongs to one eligible internal Node.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.6",
+      "text": "An external Offering is something an external Node provides to the organization. It belongs to that external Node.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.7",
+      "text": "An ordinary Offering is an Offering that is neither a shared-service Offering nor an external Offering.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.8",
+      "text": "External Nodes own no ordinary Offerings.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.9",
+      "text": "An Offering can carry a mark that it is intended for sale outside the organization.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.10",
+      "text": "The mark does not make the Offering an external Offering or its owner an external Node.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "Kinds of Offering and their owners",
+      "link": "docs/08-offerings-and-composition.md#kinds-of-offering-and-their-owners"
+    },
+    {
+      "n": "8.11",
+      "text": "An Offering Taxonomy Type is an organization's classification of Offerings.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.12",
+      "text": "Every ordinary Offering has one Offering Taxonomy Type and one selected business equation.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.13",
+      "text": "An Offering Taxonomy Type lists the Unit Types whose Nodes can sell Offerings of that type. Root's Unit Type need not be listed.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.14",
+      "text": "An Offering Archetype is an optional O2A classification that defines the permitted business equations and may suggest commercial defaults.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.15",
+      "text": "An Offering Archetype limits the permitted equations; its suggested default equation, Offering Units and SLA metrics remain optional.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.16",
+      "text": "An Offering Taxonomy Type may name one standard Offering Archetype.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "8.17",
+      "text": "Without an Offering Archetype, all fourteen business equations are admissible.",
+      "page": "Offerings & Composition",
+      "section": "Offerings",
+      "block": "How Offerings are classified",
+      "link": "docs/08-offerings-and-composition.md#how-offerings-are-classified"
+    },
+    {
+      "n": "9.1",
+      "text": "A business equation defines how quantities, parameters and conditions determine the amount owed for an Offering.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.2",
+      "text": "A Billable Interface is a versioned commercial definition that configures one business equation and its terms for one Offering.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.3",
+      "text": "Interface terms are the structured commercial values used by the business equation, such as rates, fees and pricing bands.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.4",
+      "text": "A billing period is the recurring interval for which a Billable Interface defines its charge.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.5",
+      "text": "A billing period is a month, quarter, half-year or year.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.6",
+      "text": "A Billable Interface maps its configured terms and one billing period's inputs to an amount.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.7",
+      "text": "An ordinary Offering contains no price, fee, rate, tier or SLA.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Prices on a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#prices-on-a-billable-interface"
+    },
+    {
+      "n": "9.8",
+      "text": "A service level agreement (SLA) specifies service metrics, their levels and their measurement sources within a Billable Interface version.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Service levels and Measurements",
+      "link": "docs/08-offerings-and-composition.md#service-levels-and-measurements"
+    },
+    {
+      "n": "9.9",
+      "text": "Oracle denotes an external information source, distinct from a person’s human attestation, and is the named evidence source for current SLA and outcome Measurements.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Service levels and Measurements",
+      "link": "docs/08-offerings-and-composition.md#service-levels-and-measurements"
+    },
+    {
+      "n": "9.10",
+      "text": "A Measurement is a recorded value from an Oracle.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Service levels and Measurements",
+      "link": "docs/08-offerings-and-composition.md#service-levels-and-measurements"
+    },
+    {
+      "n": "9.11",
+      "text": "A published Billable Interface of an ordinary Offering requires at least one SLA metric.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Service levels and Measurements",
+      "link": "docs/08-offerings-and-composition.md#service-levels-and-measurements"
+    },
+    {
+      "n": "9.12",
+      "text": "A Billable Interface version publishes its equation, terms, billing period, validity and SLA.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Versions of a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#versions-of-a-billable-interface"
+    },
+    {
+      "n": "9.13",
+      "text": "A published Billable Interface version is immutable.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Versions of a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#versions-of-a-billable-interface"
+    },
+    {
+      "n": "9.14",
+      "text": "A change of equation, Offering Unit, terms, billing period or SLA requires a new version.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Versions of a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#versions-of-a-billable-interface"
+    },
+    {
+      "n": "9.15",
+      "text": "At most one Billable Interface version is effective for new Contracts at a time.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Versions of a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#versions-of-a-billable-interface"
+    },
+    {
+      "n": "9.16",
+      "text": "A second simultaneous pricing option requires a separate Offering.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Versions of a Billable Interface",
+      "link": "docs/08-offerings-and-composition.md#versions-of-a-billable-interface"
+    },
+    {
+      "n": "9.17",
+      "text": "O2A defines exactly fourteen business equations, in six families. A family says what the buyer pays for.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Fourteen equations in six families",
+      "link": "docs/08-offerings-and-composition.md#fourteen-equations-in-six-families"
+    },
+    {
+      "n": "9.18",
+      "text": "A family groups equations and does not replace their formulas.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Fourteen equations in six families",
+      "link": "docs/08-offerings-and-composition.md#fourteen-equations-in-six-families"
+    },
+    {
+      "n": "9.19",
+      "text": "In the Metered usage family the buyer pays for each unit; its equations are Unit based, Tiered usage and Volume usage.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Metered usage family",
+      "link": "docs/08-offerings-and-composition.md#the-metered-usage-family"
+    },
+    {
+      "n": "9.20",
+      "text": "Unit based multiplies the unit rate by the number of units.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Metered usage family",
+      "link": "docs/08-offerings-and-composition.md#the-metered-usage-family"
+    },
+    {
+      "n": "9.21",
+      "text": "Tiered usage applies each pricing band's rate to the units within that band, then applies the excess rate above the last band.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Metered usage family",
+      "link": "docs/08-offerings-and-composition.md#the-metered-usage-family"
+    },
+    {
+      "n": "9.22",
+      "text": "Volume usage selects the rate for the highest threshold reached by the total quantity and applies that rate to all units.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Metered usage family",
+      "link": "docs/08-offerings-and-composition.md#the-metered-usage-family"
+    },
+    {
+      "n": "9.23",
+      "text": "In the Access per period family the buyer pays for access over the period; its equations are Flat subscription, Per seat, Plan and Parametric subscription.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.24",
+      "text": "Flat subscription charges a fixed fee for a billing period, reduced in proportion to the active days for a partial period.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.25",
+      "text": "Per seat multiplies the seat rate by the seat count. The terms select the peak, average or end-of-period count.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.26",
+      "text": "Plan charges the fee of each selected plan in proportion to the days spent on that plan during the billing period.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.27",
+      "text": "Parametric subscription adds a base amount to the sum of named parameter values multiplied by their coefficients. Only the base uses the covered-day proportion.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.28",
+      "text": "In the Hybrid family the buyer pays for access plus each unit; its equation is Two part tariff.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.29",
+      "text": "Two part tariff adds a fixed fee to a unit rate multiplied by usage. Only the fixed fee uses the covered-day proportion.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Access per period and Hybrid families",
+      "link": "docs/08-offerings-and-composition.md#the-access-per-period-and-hybrid-families"
+    },
+    {
+      "n": "9.30",
+      "text": "In the Cost based family the buyer pays for the provider cost; its equation is Cost pass through.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Cost based family and markup",
+      "link": "docs/08-offerings-and-composition.md#the-cost-based-family-and-markup"
+    },
+    {
+      "n": "9.31",
+      "text": "A markup is a percentage of the cost it applies to: the marked-up cost is that cost plus that percentage of it.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Cost based family and markup",
+      "link": "docs/08-offerings-and-composition.md#the-cost-based-family-and-markup"
+    },
+    {
+      "n": "9.32",
+      "text": "Cost pass through charges the provider cost plus the agreed markup.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Cost based family and markup",
+      "link": "docs/08-offerings-and-composition.md#the-cost-based-family-and-markup"
+    },
+    {
+      "n": "9.33",
+      "text": "In the Work and delivery family the buyer pays for effort, a scope or an outcome; its equations are Time and materials, Fixed price per scope and Outcome based.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Work and delivery family",
+      "link": "docs/08-offerings-and-composition.md#the-work-and-delivery-family"
+    },
+    {
+      "n": "9.34",
+      "text": "Time and materials adds the amount for hours at each role's agreed rate to material costs with the agreed markup.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Work and delivery family",
+      "link": "docs/08-offerings-and-composition.md#the-work-and-delivery-family"
+    },
+    {
+      "n": "9.35",
+      "text": "Fixed price per scope multiplies each named scope price by the number of accepted scopes and adds the results.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Work and delivery family",
+      "link": "docs/08-offerings-and-composition.md#the-work-and-delivery-family"
+    },
+    {
+      "n": "9.36",
+      "text": "Outcome based multiplies the price per defined outcome by the number of achieved outcomes.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Work and delivery family",
+      "link": "docs/08-offerings-and-composition.md#the-work-and-delivery-family"
+    },
+    {
+      "n": "9.37",
+      "text": "For Outcome based, Measurements of the defined outcome are the evidence of the number of achieved outcomes.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Work and delivery family",
+      "link": "docs/08-offerings-and-composition.md#the-work-and-delivery-family"
+    },
+    {
+      "n": "9.38",
+      "text": "In the Intermediation family the buyer pays for the settlement of a flow; its equations are Transaction fee and Percentage take.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Intermediation family and referenced transactions",
+      "link": "docs/08-offerings-and-composition.md#the-intermediation-family-and-referenced-transactions"
+    },
+    {
+      "n": "9.39",
+      "text": "A take is the amount an intermediary keeps on transactions that it does not own.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Intermediation family and referenced transactions",
+      "link": "docs/08-offerings-and-composition.md#the-intermediation-family-and-referenced-transactions"
+    },
+    {
+      "n": "9.40",
+      "text": "Each referenced transaction names its buyer, the buyer's Purchase of the intermediary Offering, the seller Offering and the amount of the transaction.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Intermediation family and referenced transactions",
+      "link": "docs/08-offerings-and-composition.md#the-intermediation-family-and-referenced-transactions"
+    },
+    {
+      "n": "9.41",
+      "text": "A referenced transaction requires an Aggregates Relation from the seller Offering to the intermediary Offering that holds when the transaction occurs.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Intermediation family and referenced transactions",
+      "link": "docs/08-offerings-and-composition.md#the-intermediation-family-and-referenced-transactions"
+    },
+    {
+      "n": "9.42",
+      "text": "For Transaction fee and Percentage take, a referenced transaction is counted only once and belongs to the buyer's Purchase.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The Intermediation family and referenced transactions",
+      "link": "docs/08-offerings-and-composition.md#the-intermediation-family-and-referenced-transactions"
+    },
+    {
+      "n": "9.43",
+      "text": "Transaction fee multiplies the fee per transaction by the number of referenced transactions.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.44",
+      "text": "Percentage take applies an agreed percentage to the sum of referenced transaction amounts.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.45",
+      "text": "For Percentage take, the terms specify whether the take is added to the buyer amount or deducted from seller receipts.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.46",
+      "text": "For Percentage take, a take added to the buyer amount means the buyer pays the seller amounts plus the take; a take deducted from seller receipts reduces what the sellers receive.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.47",
+      "text": "For Transaction fee and Percentage take, only the take is revenue of the intermediary.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.48",
+      "text": "The seller amounts pass through into the buyer's cost and are never revenue of the intermediary.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.49",
+      "text": "A supplier invoice in bulk, without transaction data for each buyer, is a resale and computes no take: the reseller records the supplier cost and the sale of its own Offering.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "Transaction fee and Percentage take",
+      "link": "docs/08-offerings-and-composition.md#transaction-fee-and-percentage-take"
+    },
+    {
+      "n": "9.50",
+      "text": "The Offering Unit names what is counted, such as an hour, a seat or a call.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each equation counts",
+      "link": "docs/08-offerings-and-composition.md#what-each-equation-counts"
+    },
+    {
+      "n": "9.51",
+      "text": "Unit based, Tiered usage, Volume usage, Two part tariff, Per seat, Time and materials and Transaction fee require an explicit Offering Unit.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each equation counts",
+      "link": "docs/08-offerings-and-composition.md#what-each-equation-counts"
+    },
+    {
+      "n": "9.52",
+      "text": "Fixed price per scope names its scopes; Outcome based defines its outcome; Parametric subscription names its parameters.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each equation counts",
+      "link": "docs/08-offerings-and-composition.md#what-each-equation-counts"
+    },
+    {
+      "n": "9.53",
+      "text": "Flat subscription and Plan use days for partial periods; Percentage take and Cost pass through read monetary amounts.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each equation counts",
+      "link": "docs/08-offerings-and-composition.md#what-each-equation-counts"
+    },
+    {
+      "n": "9.54",
+      "text": "Offering Unit names what the equation counts and must remain distinct from Unit Type, which classifies Nodes.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each equation counts",
+      "link": "docs/08-offerings-and-composition.md#what-each-equation-counts"
+    },
+    {
+      "n": "9.55",
+      "text": "An Offering Taxonomy Type chooses one default business equation within its admissible set.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The equation of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-equation-of-an-offering"
+    },
+    {
+      "n": "9.56",
+      "text": "An ordinary Offering starts with its Offering Taxonomy Type's default equation.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The equation of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-equation-of-an-offering"
+    },
+    {
+      "n": "9.57",
+      "text": "An ordinary Offering can change its equation only within the permitted set; each change records the date, previous equation, new equation, reason and actor.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The equation of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-equation-of-an-offering"
+    },
+    {
+      "n": "9.58",
+      "text": "An Offering Taxonomy Type default change does not rewrite existing Offerings or existing Contracts.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "The equation of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-equation-of-an-offering"
+    },
+    {
+      "n": "9.59",
+      "text": "Professional service permits Time and materials, Fixed price per scope, Flat subscription and Outcome based. Its suggested default is Time and materials.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.60",
+      "text": "Managed service permits Flat subscription, Per seat, Outcome based, Two part tariff and Unit based. Its suggested default is Flat subscription.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.61",
+      "text": "Infrastructure capacity permits Unit based, Tiered usage, Volume usage, Cost pass through and Two part tariff. Its suggested default is Unit based.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.62",
+      "text": "Building block permits Unit based, Per seat and Tiered usage. Its suggested default is Unit based.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.63",
+      "text": "Enabling platform permits Per seat, Two part tariff, Parametric subscription, Plan and Unit based. Its suggested default is Per seat.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.64",
+      "text": "Application permits Per seat, Plan, Flat subscription and Cost pass through. Its suggested default is Per seat.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.65",
+      "text": "API token metered permits Unit based, Tiered usage, Volume usage and Two part tariff. Its suggested default is Unit based.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.66",
+      "text": "Data product permits Flat subscription, Per seat, Unit based and Plan. Its suggested default is Flat subscription.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "9.67",
+      "text": "Broker marketplace permits Percentage take and Transaction fee. Its suggested default is Percentage take.",
+      "page": "Offerings & Composition",
+      "section": "Billable Interfaces",
+      "block": "What each Offering Archetype permits",
+      "link": "docs/08-offerings-and-composition.md#what-each-offering-archetype-permits"
+    },
+    {
+      "n": "10.1",
+      "text": "A shared-service Offering is an Offering through which a Node provides a service shared within the organization.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.2",
+      "text": "A Shared Service Provider is a Node that provides one or more shared-service Offerings.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.3",
+      "text": "Each Unit Type explicitly states whether its Nodes may provide shared services.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.4",
+      "text": "A Shared Service Provider's Unit Type must permit shared-service provision.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.5",
+      "text": "An external Node provides no shared services.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.6",
+      "text": "The consuming Node is the Node that uses the shared-service Offering.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.7",
+      "text": "A shared-service Offering has no Offering Taxonomy Type, Offering Archetype, business equation or Billable Interface.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.8",
+      "text": "A shared-service Offering has no Purchase.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "What a shared-service Offering is",
+      "link": "docs/08-offerings-and-composition.md#what-a-shared-service-offering-is"
+    },
+    {
+      "n": "10.9",
+      "text": "Each shared-service Offering explicitly selects one payment model: Percentage of Revenue, Fixed per Employee or Fixed Allocation.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.10",
+      "text": "Percentage of Revenue applies the Offering's selected percentage to the consuming Node's revenue.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.11",
+      "text": "Fixed per Employee multiplies the Offering's amount per employee by the consuming Node's employee headcount.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.12",
+      "text": "Fixed Allocation charges the Offering's fixed amount.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.13",
+      "text": "Each shared-service Offering states the period that its charge covers.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.14",
+      "text": "The selected payment model uses its matching parameter; the other payment parameters do not apply.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.15",
+      "text": "CA-SHRSVC supplies optional parameter defaults; it never selects a payment model implicitly.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.16",
+      "text": "An explicit Offering parameter takes precedence over its matching CA-SHRSVC default; an omitted parameter requires that default or an explicit value.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "How a shared service is charged",
+      "link": "docs/08-offerings-and-composition.md#how-a-shared-service-is-charged"
+    },
+    {
+      "n": "10.17",
+      "text": "Each consuming Node has a configured payer, independent of the payment model: the same Node, its Parent or Root.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.18",
+      "text": "An external Node pays no shared services.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.19",
+      "text": "The consuming Node still supplies the revenue or headcount basis when its Parent or Root pays.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.20",
+      "text": "A shared-service charge preserves the identity of its consuming Node.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.21",
+      "text": "A shared-service charge is revenue on its Offering and Fixed Cost of its payer.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.22",
+      "text": "Ordinary Revenue Split rules apply to the shared-service Offering's collection point.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "Who pays a shared-service charge",
+      "link": "docs/08-offerings-and-composition.md#who-pays-a-shared-service-charge"
+    },
+    {
+      "n": "10.23",
+      "text": "Offering states are Draft, Active, Deprecated and Retired.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.24",
+      "text": "An Offering is created in Draft.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.25",
+      "text": "Only a Draft Offering can become Active.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.26",
+      "text": "An ordinary Offering can become Active only if it is still valid against its Offering Taxonomy Type, the Unit Type of its owner and its business equation.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.27",
+      "text": "An Offering other than a shared-service Offering can become Active only with a published Billable Interface version.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.28",
+      "text": "Only Active Offerings accept new Purchases, including Bundles.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.29",
+      "text": "Deprecation or retirement preserves existing Billable Interface versions and existing Contracts.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "The life of an Offering",
+      "link": "docs/08-offerings-and-composition.md#the-life-of-an-offering"
+    },
+    {
+      "n": "10.30",
+      "text": "The organization records the terms of an external Offering as its external Node offers them.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "External Offerings and their terms",
+      "link": "docs/08-offerings-and-composition.md#external-offerings-and-their-terms"
+    },
+    {
+      "n": "10.31",
+      "text": "An external Offering publishes its price on Billable Interface versions, like an ordinary Offering. An SLA is optional.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "External Offerings and their terms",
+      "link": "docs/08-offerings-and-composition.md#external-offerings-and-their-terms"
+    },
+    {
+      "n": "10.32",
+      "text": "An external Offering names one Offering Archetype and uses one business equation that the archetype permits.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "External Offerings and their terms",
+      "link": "docs/08-offerings-and-composition.md#external-offerings-and-their-terms"
+    },
+    {
+      "n": "10.33",
+      "text": "An external Offering has no Offering Taxonomy Type.",
+      "page": "Offerings & Composition",
+      "section": "Shared services, the life of an Offering and external Offerings",
+      "block": "External Offerings and their terms",
+      "link": "docs/08-offerings-and-composition.md#external-offerings-and-their-terms"
+    },
+    {
+      "n": "11.1",
+      "text": "Buying Offerings as inputs and reselling at an authored price is the base O2A dynamic, not composition.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Buying inputs and reselling",
+      "link": "docs/08-offerings-and-composition.md#buying-inputs-and-reselling"
+    },
+    {
+      "n": "11.2",
+      "text": "The base dynamic uses Purchase contracts, costs tagged as COGS and the reseller's own price.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Buying inputs and reselling",
+      "link": "docs/08-offerings-and-composition.md#buying-inputs-and-reselling"
+    },
+    {
+      "n": "11.3",
+      "text": "A Relation connects an Offering to an Offering in a specified direction and with a specified type, except Addresses, which connects an Offering to a Need category.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Relation is",
+      "link": "docs/08-offerings-and-composition.md#what-a-relation-is"
+    },
+    {
+      "n": "11.4",
+      "text": "O2A defines exactly eight Relation types: Depends On, Composes Into, Instance Of, Aggregates, Substitutable, Complements, Replaces and Addresses.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Relation is",
+      "link": "docs/08-offerings-and-composition.md#what-a-relation-is"
+    },
+    {
+      "n": "11.5",
+      "text": "A plane groups Relation types by purpose. Each Relation type belongs to one of five planes: structural, alternative, commercial, lifecycle or demand. The type determines the plane.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Relation is",
+      "link": "docs/08-offerings-and-composition.md#what-a-relation-is"
+    },
+    {
+      "n": "11.6",
+      "text": "Depends On, Composes Into, Instance Of and Aggregates belong to the structural plane.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.7",
+      "text": "A Depends On Relation points from an Offering to an Offering it depends on.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.8",
+      "text": "A Composes Into Relation points from a component Offering to the Bundle it belongs to.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.9",
+      "text": "An Instance Of Relation points from an Offering to the platform Offering of which it is one instance. Its multiplicity states among how many instances the cost of the platform is divided.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.10",
+      "text": "An Aggregates Relation points from a seller Offering to the Offering of an intermediary.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.11",
+      "text": "The Node that owns the Offering at the target end of an Aggregates Relation is an intermediary.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The structural plane",
+      "link": "docs/08-offerings-and-composition.md#the-structural-plane"
+    },
+    {
+      "n": "11.12",
+      "text": "A Depends On Relation has one of two senses: encapsulated or prerequisite.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.13",
+      "text": "An encapsulated dependency is invisible to the buyer and priced inside the dependent Offering: the price of the Offering it depends on is a cost of the dependent Offering.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.14",
+      "text": "In a prerequisite dependency, the buyer must already have the Offering depended on: the buyer buys both Offerings, each from its own seller, and the prices add up.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.15",
+      "text": "A prerequisite can be marked required. The mark affects only the activation of the dependent Offering.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.16",
+      "text": "An Offering cannot become Active while one of its required prerequisites is not Active.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.17",
+      "text": "Only a Depends On Relation has a sense, and only an Instance Of Relation has a multiplicity.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Two senses of Depends On",
+      "link": "docs/08-offerings-and-composition.md#two-senses-of-depends-on"
+    },
+    {
+      "n": "11.18",
+      "text": "Substitutable belongs to the alternative plane and is symmetric; it serves the de-duplication of Offerings.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations outside the structural plane",
+      "link": "docs/08-offerings-and-composition.md#relations-outside-the-structural-plane"
+    },
+    {
+      "n": "11.19",
+      "text": "Complements belongs to the commercial plane: it points from an Offering to another Offering that it makes more useful when a buyer has both. By itself it creates no Bundle.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations outside the structural plane",
+      "link": "docs/08-offerings-and-composition.md#relations-outside-the-structural-plane"
+    },
+    {
+      "n": "11.20",
+      "text": "Replaces belongs to the lifecycle plane: it records that one Offering is the successor of another. By itself it changes the state of no Offering.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations outside the structural plane",
+      "link": "docs/08-offerings-and-composition.md#relations-outside-the-structural-plane"
+    },
+    {
+      "n": "11.21",
+      "text": "Addresses belongs to the demand plane. It is the only link between an Offering and a Need.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations outside the structural plane",
+      "link": "docs/08-offerings-and-composition.md#relations-outside-the-structural-plane"
+    },
+    {
+      "n": "11.22",
+      "text": "An Offering Taxonomy Type can declare the connections its Offerings admit. Each declaration names a Relation type; it may also name the Offering Taxonomy Type at the other end, the sense of a Depends On Relation and whether the connection is required.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Connections in the Offering taxonomy",
+      "link": "docs/08-offerings-and-composition.md#connections-in-the-offering-taxonomy"
+    },
+    {
+      "n": "11.23",
+      "text": "The Offering taxonomy of an organization is its Offering Taxonomy Types with their admitted connections.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Connections in the Offering taxonomy",
+      "link": "docs/08-offerings-and-composition.md#connections-in-the-offering-taxonomy"
+    },
+    {
+      "n": "11.24",
+      "text": "The declarations are defaults and constraints for a kind of Offering; the Relations of each Offering state the facts.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Connections in the Offering taxonomy",
+      "link": "docs/08-offerings-and-composition.md#connections-in-the-offering-taxonomy"
+    },
+    {
+      "n": "11.25",
+      "text": "A Bundle is an Offering and inherits the general Offering model.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.26",
+      "text": "A Bundle is a flat composition of at least two Offerings sold together as one unit.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.27",
+      "text": "A Bundle can be a component of another Bundle.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.28",
+      "text": "A Bundle has one Offering Taxonomy Type and one business equation and publishes its own pricing and SLA on its Billable Interface.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.29",
+      "text": "A Bundle belongs to the organization.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.30",
+      "text": "Root sells a Bundle on the organization’s behalf.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.31",
+      "text": "Root may sell an organization-owned Bundle for the organization even when Root is a Container.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.32",
+      "text": "An external Offering cannot be a component of a Bundle.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "What a Bundle is",
+      "link": "docs/08-offerings-and-composition.md#what-a-bundle-is"
+    },
+    {
+      "n": "11.33",
+      "text": "O2A defines a tenth Offering Archetype, the bundle Offering Archetype. It limits no equation: it permits all fourteen business equations and suggests no default equation.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The bundle Offering Archetype",
+      "link": "docs/08-offerings-and-composition.md#the-bundle-offering-archetype"
+    },
+    {
+      "n": "11.34",
+      "text": "The bundle Offering Archetype can classify a Bundle, or an Offering that one Node assembles from Offerings it buys and prices itself, as in the base dynamic.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The bundle Offering Archetype",
+      "link": "docs/08-offerings-and-composition.md#the-bundle-offering-archetype"
+    },
+    {
+      "n": "11.35",
+      "text": "The bundle Offering Archetype creates no Bundle behavior. Bundle behavior comes only from composition.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The bundle Offering Archetype",
+      "link": "docs/08-offerings-and-composition.md#the-bundle-offering-archetype"
+    },
+    {
+      "n": "11.36",
+      "text": "The Offering Taxonomy Type of a Bundle need not name the bundle Offering Archetype.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "The bundle Offering Archetype",
+      "link": "docs/08-offerings-and-composition.md#the-bundle-offering-archetype"
+    },
+    {
+      "n": "11.37",
+      "text": "A Bundle sells its components together at one price and collects the revenue.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Selling a Bundle and dividing revenue",
+      "link": "docs/08-offerings-and-composition.md#selling-a-bundle-and-dividing-revenue"
+    },
+    {
+      "n": "11.38",
+      "text": "Every component of a Bundle is required and the components activate together, so the buyer buys all of them or none.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Selling a Bundle and dividing revenue",
+      "link": "docs/08-offerings-and-composition.md#selling-a-bundle-and-dividing-revenue"
+    },
+    {
+      "n": "11.39",
+      "text": "The revenue of a Bundle is divided among its components on the gross amount, through the Bundle’s Revenue Split.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Selling a Bundle and dividing revenue",
+      "link": "docs/08-offerings-and-composition.md#selling-a-bundle-and-dividing-revenue"
+    },
+    {
+      "n": "11.40",
+      "text": "The part of a Bundle's revenue that its Revenue Split leaves unallocated is revenue of Root, read on the Bundle's own line in Root's P&L.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Selling a Bundle and dividing revenue",
+      "link": "docs/08-offerings-and-composition.md#selling-a-bundle-and-dividing-revenue"
+    },
+    {
+      "n": "11.41",
+      "text": "A Relation holds from its start date, inclusive, until its end date, exclusive. Without an end date, it holds from its start date onward.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations over time",
+      "link": "docs/08-offerings-and-composition.md#relations-over-time"
+    },
+    {
+      "n": "11.42",
+      "text": "Retirement preserves a Relation as readable history rather than deleting it.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations over time",
+      "link": "docs/08-offerings-and-composition.md#relations-over-time"
+    },
+    {
+      "n": "11.43",
+      "text": "Structural Relations that hold at the same time must form no cycle.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Relations over time",
+      "link": "docs/08-offerings-and-composition.md#relations-over-time"
+    },
+    {
+      "n": "11.44",
+      "text": "A component leaves a Bundle when its Composes Into Relation to the Bundle ends. From that day the Bundle's Revenue Split stops routing to that component.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Changes in a Bundle's components",
+      "link": "docs/08-offerings-and-composition.md#changes-in-a-bundles-components"
+    },
+    {
+      "n": "11.45",
+      "text": "The share of a component that has left stays in the Bundle Wallet as revenue of Root until the allocation changes. The other components keep their shares.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Changes in a Bundle's components",
+      "link": "docs/08-offerings-and-composition.md#changes-in-a-bundles-components"
+    },
+    {
+      "n": "11.46",
+      "text": "A Bundle that is not Retired becomes Deprecated when one of its components becomes Deprecated or Retired.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Changes in a Bundle's components",
+      "link": "docs/08-offerings-and-composition.md#changes-in-a-bundles-components"
+    },
+    {
+      "n": "11.47",
+      "text": "Composed cost is calculated from the applicable Relations, published component Billable Interfaces and supplied inputs.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.48",
+      "text": "Composed cost counts three kinds of component of an Offering: an Offering it depends on in the encapsulated sense, an Offering that composes into it, and the platform of which it is an instance.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.49",
+      "text": "Each component contributes the amount that its own published Billable Interface gives for the period with the inputs supplied for it; a platform contributes that amount divided by the multiplicity.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.50",
+      "text": "Composed cost adds the direct components only: the published price of a component already includes its own dependencies.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.51",
+      "text": "A Depends On Relation in the prerequisite sense, an Aggregates Relation and every Relation outside the structural plane never enter composed cost.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.52",
+      "text": "An internal Offering can depend on an external Offering. When that dependency is encapsulated, the published price of the external Offering enters composed cost.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "How composed cost is calculated",
+      "link": "docs/08-offerings-and-composition.md#how-composed-cost-is-calculated"
+    },
+    {
+      "n": "11.53",
+      "text": "Composed cost reads published default terms.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Composed cost and realized cost",
+      "link": "docs/08-offerings-and-composition.md#composed-cost-and-realized-cost"
+    },
+    {
+      "n": "11.54",
+      "text": "Realized cost is the cost that an internal buyer reads from the payments under a Purchase.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Composed cost and realized cost",
+      "link": "docs/08-offerings-and-composition.md#composed-cost-and-realized-cost"
+    },
+    {
+      "n": "11.55",
+      "text": "Neither composed cost nor realized cost replaces the other.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Composed cost and realized cost",
+      "link": "docs/08-offerings-and-composition.md#composed-cost-and-realized-cost"
+    },
+    {
+      "n": "11.56",
+      "text": "Coverage is a derived reading of Addresses Relations and Need categories in CA-CUSNED.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "11.57",
+      "text": "Coverage requires the governing Need categories, historical Addresses Relations and the reading time t.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "11.58",
+      "text": "Coverage is binary for each Need: at least one addressing Offering at t, or none.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "11.59",
+      "text": "A coverage result lists every current organization Need, including all uncovered Needs.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "11.60",
+      "text": "A Retired Offering with a valid Addresses Relation still covers its Need, and the result shows Retired.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "11.61",
+      "text": "An external Offering does not count in Need coverage.",
+      "page": "Offerings & Composition",
+      "section": "Composition",
+      "block": "Need coverage",
+      "link": "docs/08-offerings-and-composition.md#need-coverage"
+    },
+    {
+      "n": "12.1",
+      "text": "A Contract is a formal agreement between at least two party Nodes.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "What a Contract is",
+      "link": "docs/09-contracts.md#what-a-contract-is"
+    },
+    {
+      "n": "12.2",
+      "text": "O2A recognizes exactly these Contract types: Purchase, Revenue Split and Investment.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "What a Contract is",
+      "link": "docs/09-contracts.md#what-a-contract-is"
+    },
+    {
+      "n": "12.3",
+      "text": "Contract terms contain the agreement itself and remain distinct from Interface terms.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "What a Contract is",
+      "link": "docs/09-contracts.md#what-a-contract-is"
+    },
+    {
+      "n": "12.4",
+      "text": "A Contract party may be an external Node.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "What a Contract is",
+      "link": "docs/09-contracts.md#what-a-contract-is"
+    },
+    {
+      "n": "12.5",
+      "text": "Contract parties identify at least two distinct Nodes; two roles held by one Node do not satisfy that requirement.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "What a Contract is",
+      "link": "docs/09-contracts.md#what-a-contract-is"
+    },
+    {
+      "n": "12.6",
+      "text": "O2A governs the lifecycle state of a Contract.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The states of a Contract",
+      "link": "docs/09-contracts.md#the-states-of-a-contract"
+    },
+    {
+      "n": "12.7",
+      "text": "Draft means the terms are being prepared and the Contract has no effect.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The states of a Contract",
+      "link": "docs/09-contracts.md#the-states-of-a-contract"
+    },
+    {
+      "n": "12.8",
+      "text": "Signed means that all the parties have agreed and the Contract is not yet Active.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The states of a Contract",
+      "link": "docs/09-contracts.md#the-states-of-a-contract"
+    },
+    {
+      "n": "12.9",
+      "text": "Active permits the concrete Contract’s applicable effects; Terminated records completion or cancellation.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The states of a Contract",
+      "link": "docs/09-contracts.md#the-states-of-a-contract"
+    },
+    {
+      "n": "12.10",
+      "text": "An incomplete Draft does not establish that signing or activation is permitted.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The states of a Contract",
+      "link": "docs/09-contracts.md#the-states-of-a-contract"
+    },
+    {
+      "n": "12.11",
+      "text": "A Purchase follows Draft → Active → Terminated.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.12",
+      "text": "A Purchase is never Signed: its agreement and its activation are one moment.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.13",
+      "text": "A Revenue Split follows Draft → Signed → Active → Terminated.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.14",
+      "text": "An Investment follows Draft → Signed → Active → Terminated.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.15",
+      "text": "Apart from the contract node of a Joint Venture and the Cap Table allocation of an Investment, the effects of a Revenue Split or an Investment start at activation: routing, disbursements and Milestone effects.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.16",
+      "text": "A Contract cannot skip a state, except for the cancellation of a Signed Revenue Split or Investment.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.17",
+      "text": "A Signed Revenue Split or Investment can be cancelled before it becomes Active: it goes from Signed to Terminated.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.18",
+      "text": "A cancellation before activation records when and why it happened, and that the Contract never became Active.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "The path of a Contract",
+      "link": "docs/09-contracts.md#the-path-of-a-contract"
+    },
+    {
+      "n": "12.19",
+      "text": "A Contract can have Milestones.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "12.20",
+      "text": "A Milestone describes the condition that guarantees its acceptance.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "12.21",
+      "text": "Every Milestone belongs to exactly one Contract and has an identifier unique within that Contract.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "12.22",
+      "text": "Milestone states are Pending and Reached; the only transition is Pending → Reached.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "12.23",
+      "text": "Pending means the Milestone has not been accepted; Reached means it has been accepted.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "12.24",
+      "text": "Accepting a Milestone records the time of acceptance and does not change the state of its Contract.",
+      "page": "Contracts",
+      "section": "Every Contract",
+      "block": "Milestones and their acceptance",
+      "link": "docs/09-contracts.md#milestones-and-their-acceptance"
+    },
+    {
+      "n": "13.1",
+      "text": "A Purchase is a Contract through which one Node buys exactly one Offering from another Node.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "What a Purchase is",
+      "link": "docs/09-contracts.md#what-a-purchase-is"
+    },
+    {
+      "n": "13.2",
+      "text": "A buyer is the Node that buys an Offering through a Purchase.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "What a Purchase is",
+      "link": "docs/09-contracts.md#what-a-purchase-is"
+    },
+    {
+      "n": "13.3",
+      "text": "A seller is the Node that sells through a Purchase or a manual sale.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "What a Purchase is",
+      "link": "docs/09-contracts.md#what-a-purchase-is"
+    },
+    {
+      "n": "13.4",
+      "text": "The Purchase seller must own the sold Offering, except when Root sells a Bundle.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "What a Purchase is",
+      "link": "docs/09-contracts.md#what-a-purchase-is"
+    },
+    {
+      "n": "13.5",
+      "text": "A Purchase never has two external Nodes as parties.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "What a Purchase is",
+      "link": "docs/09-contracts.md#what-a-purchase-is"
+    },
+    {
+      "n": "13.6",
+      "text": "A Purchase requires an Offering that is Active when the Purchase becomes Active.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Activating and ending a Purchase",
+      "link": "docs/09-contracts.md#activating-and-ending-a-purchase"
+    },
+    {
+      "n": "13.7",
+      "text": "A Purchase may agree its own values for Interface terms and SLA levels at activation.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Activating and ending a Purchase",
+      "link": "docs/09-contracts.md#activating-and-ending-a-purchase"
+    },
+    {
+      "n": "13.8",
+      "text": "Purchase termination records its exclusive coverage end and retains final covered obligations; it does not erase or zero debt.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Activating and ending a Purchase",
+      "link": "docs/09-contracts.md#activating-and-ending-a-purchase"
+    },
+    {
+      "n": "13.9",
+      "text": "A Purchase that uses Fixed price per scope has at least one Milestone when it becomes Active; each of its Milestones names one scope of its Interface terms.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Scopes as Purchase Milestones",
+      "link": "docs/09-contracts.md#scopes-as-purchase-milestones"
+    },
+    {
+      "n": "13.10",
+      "text": "For Fixed price per scope, an accepted scope is a Reached Milestone of the Purchase; that Milestone names the scope.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Scopes as Purchase Milestones",
+      "link": "docs/09-contracts.md#scopes-as-purchase-milestones"
+    },
+    {
+      "n": "13.11",
+      "text": "The acceptance of a scope moves no money by itself; it adds to the accepted scopes that the billing period counts.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Scopes as Purchase Milestones",
+      "link": "docs/09-contracts.md#scopes-as-purchase-milestones"
+    },
+    {
+      "n": "13.12",
+      "text": "A Purchase that uses another business equation has no Milestones.",
+      "page": "Contracts",
+      "section": "Purchases",
+      "block": "Scopes as Purchase Milestones",
+      "link": "docs/09-contracts.md#scopes-as-purchase-milestones"
+    },
+    {
+      "n": "14.1",
+      "text": "A collection point is a Wallet used as a revenue entry point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.2",
+      "text": "A Revenue Split routes inbound revenue from its source collection points to its destinations. Each destination is either an external Node or a collection point of an internal Node.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.3",
+      "text": "Collection points are a Node default Wallet or an Offering Wallet.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.4",
+      "text": "A Revenue Split allocates revenue through Fixed Percentage shares.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.5",
+      "text": "An allocation conserves the source amount.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.6",
+      "text": "An unallocated residual remains at the source collection point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.7",
+      "text": "A Revenue Split share routed to an external Node is a payment to an external Node.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "What a Revenue Split is",
+      "link": "docs/09-contracts.md#what-a-revenue-split-is"
+    },
+    {
+      "n": "14.8",
+      "text": "A Revenue Split has one of three variants: Standalone, Bundle Linked or Joint Venture.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "The three Revenue Split variants",
+      "link": "docs/09-contracts.md#the-three-revenue-split-variants"
+    },
+    {
+      "n": "14.9",
+      "text": "Standalone Revenue Split is created manually, may use default or Offering Wallet sources, may route to default or Offering Wallets or to external Nodes, and may be indefinite or time-bounded.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "The three Revenue Split variants",
+      "link": "docs/09-contracts.md#the-three-revenue-split-variants"
+    },
+    {
+      "n": "14.10",
+      "text": "Bundle Linked Revenue Split is created with its Bundle; its source is the organization-owned Bundle Wallet and its destinations are component Offering Wallets.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "The three Revenue Split variants",
+      "link": "docs/09-contracts.md#the-three-revenue-split-variants"
+    },
+    {
+      "n": "14.11",
+      "text": "The validity of a Bundle Linked Revenue Split follows its Bundle lifecycle and has no independent temporal validity.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "The three Revenue Split variants",
+      "link": "docs/09-contracts.md#the-three-revenue-split-variants"
+    },
+    {
+      "n": "14.12",
+      "text": "Only the Joint Venture variant of Revenue Split creates a Node at Contract signature; this Node is called a contract node.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "The three Revenue Split variants",
+      "link": "docs/09-contracts.md#the-three-revenue-split-variants"
+    },
+    {
+      "n": "14.13",
+      "text": "A tag is a label; a payment, an Offering or a Contract can carry zero or more tags.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Tags and where they come from",
+      "link": "docs/09-contracts.md#tags-and-where-they-come-from"
+    },
+    {
+      "n": "14.14",
+      "text": "An Offering can carry tags, and a Contract can carry tags.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Tags and where they come from",
+      "link": "docs/09-contracts.md#tags-and-where-they-come-from"
+    },
+    {
+      "n": "14.15",
+      "text": "A payment for an Offering carries the tags of the Offering and, when it is made under a Contract, the tags of that Contract.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Tags and where they come from",
+      "link": "docs/09-contracts.md#tags-and-where-they-come-from"
+    },
+    {
+      "n": "14.16",
+      "text": "A shared-service charge carries the tags of its Offering.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Tags and where they come from",
+      "link": "docs/09-contracts.md#tags-and-where-they-come-from"
+    },
+    {
+      "n": "14.17",
+      "text": "A manual sale carries its own tags.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Tags and where they come from",
+      "link": "docs/09-contracts.md#tags-and-where-they-come-from"
+    },
+    {
+      "n": "14.18",
+      "text": "A Revenue Split can select incoming revenue at its source collection point according to the presence of a tag or any other agreed rule systems.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.19",
+      "text": "Without a selection rule, the Revenue Split applies to all incoming revenue at its source collection point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.20",
+      "text": "A Revenue Split never routes a Direct Transfer.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.21",
+      "text": "A tag filter selects a payment when at least one payment tag exactly matches a tag listed in the filter.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.22",
+      "text": "An untagged payment does not pass a tag filter; several matching tags still produce only one allocation.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.23",
+      "text": "A payment that the selection rule excludes remains whole at the source collection point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.24",
+      "text": "For example, a Revenue Split that selects the tag Partner allocates a payment tagged Partner; an untagged payment stays whole at the source collection point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.25",
+      "text": "An excluded payment has not been allocated; an unallocated residual is the amount left after allocating a selected payment.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Selecting revenue for a split",
+      "link": "docs/09-contracts.md#selecting-revenue-for-a-split"
+    },
+    {
+      "n": "14.26",
+      "text": "Only one Revenue Split can claim a source collection point at a time.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Claims and downstream splits",
+      "link": "docs/09-contracts.md#claims-and-downstream-splits"
+    },
+    {
+      "n": "14.27",
+      "text": "A second Revenue Split cannot claim an excluded payment or an unallocated residual at that source collection point.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Claims and downstream splits",
+      "link": "docs/09-contracts.md#claims-and-downstream-splits"
+    },
+    {
+      "n": "14.28",
+      "text": "Revenue that reaches a destination collection point can enter its own Revenue Split; the resulting route must contain no cycle.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Claims and downstream splits",
+      "link": "docs/09-contracts.md#claims-and-downstream-splits"
+    },
+    {
+      "n": "14.29",
+      "text": "A destination may replace incoming payment tags with one specified tag; otherwise it preserves them. A downstream Revenue Split examines the received tags.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Claims and downstream splits",
+      "link": "docs/09-contracts.md#claims-and-downstream-splits"
+    },
+    {
+      "n": "14.30",
+      "text": "A Revenue Split covers one source collection point or, as an integral split, a whole Node.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Integral splits over a whole Node",
+      "link": "docs/09-contracts.md#integral-splits-over-a-whole-node"
+    },
+    {
+      "n": "14.31",
+      "text": "An integral split covers every collection point of its source Node, present and future, under one allocation.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Integral splits over a whole Node",
+      "link": "docs/09-contracts.md#integral-splits-over-a-whole-node"
+    },
+    {
+      "n": "14.32",
+      "text": "An integral split can be created only when no other Revenue Split claims a collection point of its source Node. While it exists, it claims all of them.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Integral splits over a whole Node",
+      "link": "docs/09-contracts.md#integral-splits-over-a-whole-node"
+    },
+    {
+      "n": "14.33",
+      "text": "In an integral split, an unallocated residual remains at the collection point where the revenue arrived.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Integral splits over a whole Node",
+      "link": "docs/09-contracts.md#integral-splits-over-a-whole-node"
+    },
+    {
+      "n": "14.34",
+      "text": "Only a Standalone or a Joint Venture Revenue Split can be integral.",
+      "page": "Contracts",
+      "section": "Revenue Splits",
+      "block": "Integral splits over a whole Node",
+      "link": "docs/09-contracts.md#integral-splits-over-a-whole-node"
+    },
+    {
+      "n": "15.1",
+      "text": "A contract node is an internal Node like any other, with its own identity, default Wallet and Cap Table.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.2",
+      "text": "An external Node cannot be a contract node.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.3",
+      "text": "No existing Node or Contract is later turned into a contract node.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.4",
+      "text": "Being a contract node is permanent.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.5",
+      "text": "Being a contract node is independent of the Node archetype and is not a Node Lifecycle Stage.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.6",
+      "text": "When a Joint Venture terminates, its contract node terminates in the same act.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.7",
+      "text": "A contract node terminates only together with its Joint Venture, in the same act.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "What a contract node is",
+      "link": "docs/09-contracts.md#what-a-contract-node-is"
+    },
+    {
+      "n": "15.8",
+      "text": "In one act, a Joint Venture creates its contract node, the default Wallet and the first Cap Table of that Node, and sets its revenue allocation.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Creating the contract node",
+      "link": "docs/09-contracts.md#creating-the-contract-node"
+    },
+    {
+      "n": "15.9",
+      "text": "A Joint Venture names the Unit Type of its contract node.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Creating the contract node",
+      "link": "docs/09-contracts.md#creating-the-contract-node"
+    },
+    {
+      "n": "15.10",
+      "text": "A Joint Venture may name the Parent of its contract node; without one, the contract node is a direct child of Root.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Creating the contract node",
+      "link": "docs/09-contracts.md#creating-the-contract-node"
+    },
+    {
+      "n": "15.11",
+      "text": "At creation a contract node has only its default Wallet, which is the source collection point of its Joint Venture. A Joint Venture that is an integral split also covers the Offering Wallets that its contract node gains later.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Creating the contract node",
+      "link": "docs/09-contracts.md#creating-the-contract-node"
+    },
+    {
+      "n": "15.12",
+      "text": "After its creation, a contract node can own Offerings when its Unit Type permits it.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Creating the contract node",
+      "link": "docs/09-contracts.md#creating-the-contract-node"
+    },
+    {
+      "n": "15.13",
+      "text": "Every constructor of a Joint Venture is one of its parties.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.14",
+      "text": "A Joint Venture carries two allocations among its constructors: a Cap Table allocation for its contract node and a revenue allocation.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.15",
+      "text": "The Joint Venture Cap Table allocation is independent from its revenue allocation.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.16",
+      "text": "The first Cap Table of a contract node is the Cap Table allocation of its Joint Venture. Every holder of that first Cap Table is a constructor.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.17",
+      "text": "A contract node never starts by owning itself.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.18",
+      "text": "After its creation, the equity of a contract node changes only through an Investment in that Node and the Milestones of that Investment.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Constructors and their two allocations",
+      "link": "docs/09-contracts.md#constructors-and-their-two-allocations"
+    },
+    {
+      "n": "15.19",
+      "text": "A Joint Venture routes revenue only to its constructors. Revenue routed to an internal constructor lands on the default Wallet of that constructor, never on an Offering Wallet of that constructor.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Routing or retaining Joint Venture revenue",
+      "link": "docs/09-contracts.md#routing-or-retaining-joint-venture-revenue"
+    },
+    {
+      "n": "15.20",
+      "text": "A Joint Venture states whether it routes its revenue on arrival or retains it. Without a statement it routes on arrival.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Routing or retaining Joint Venture revenue",
+      "link": "docs/09-contracts.md#routing-or-retaining-joint-venture-revenue"
+    },
+    {
+      "n": "15.21",
+      "text": "A Joint Venture that retains its revenue routes nothing and still claims its source: the revenue stays in the Wallets of its contract node, and the revenue allocation only records the agreed shares.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Routing or retaining Joint Venture revenue",
+      "link": "docs/09-contracts.md#routing-or-retaining-joint-venture-revenue"
+    },
+    {
+      "n": "15.22",
+      "text": "The revenue that a Joint Venture retains, and the costs of its contract node, are read in the P&L of that contract node, as for any other Node.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Routing or retaining Joint Venture revenue",
+      "link": "docs/09-contracts.md#routing-or-retaining-joint-venture-revenue"
+    },
+    {
+      "n": "15.23",
+      "text": "A payout of retained revenue to a constructor is recorded as a Direct Transfer from the contract node to that constructor. O2A defines no payout formula and guarantees neither a payout nor its time.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "Routing or retaining Joint Venture revenue",
+      "link": "docs/09-contracts.md#routing-or-retaining-joint-venture-revenue"
+    },
+    {
+      "n": "15.24",
+      "text": "A contribution is paid through a Purchase or a Revenue Split, never both for the same contribution.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "How contributions are paid",
+      "link": "docs/09-contracts.md#how-contributions-are-paid"
+    },
+    {
+      "n": "15.25",
+      "text": "The contract node of a Joint Venture can buy contributions from other Nodes through Purchases.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "How contributions are paid",
+      "link": "docs/09-contracts.md#how-contributions-are-paid"
+    },
+    {
+      "n": "15.26",
+      "text": "When a Joint Venture is not an integral split, its contract node can also pay contributors through a Standalone Revenue Split on the Offering Wallet of an Offering it sells, and keep the rest.",
+      "page": "Contracts",
+      "section": "Joint Ventures",
+      "block": "How contributions are paid",
+      "link": "docs/09-contracts.md#how-contributions-are-paid"
+    },
+    {
+      "n": "16.1",
+      "text": "An Investment is a Contract that sets an existing internal Node's Cap Table allocation and may schedule capital payments to that Node.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "What an Investment is",
+      "link": "docs/09-contracts.md#what-an-investment-is"
+    },
+    {
+      "n": "16.2",
+      "text": "An Investment has one or more investor Nodes.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "What an Investment is",
+      "link": "docs/09-contracts.md#what-an-investment-is"
+    },
+    {
+      "n": "16.3",
+      "text": "The investee must be an internal Node that exists before Contract creation.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "What an Investment is",
+      "link": "docs/09-contracts.md#what-an-investment-is"
+    },
+    {
+      "n": "16.4",
+      "text": "An Investment references no Offering.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "What an Investment is",
+      "link": "docs/09-contracts.md#what-an-investment-is"
+    },
+    {
+      "n": "16.5",
+      "text": "An Investment creates no Node.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "What an Investment is",
+      "link": "docs/09-contracts.md#what-an-investment-is"
+    },
+    {
+      "n": "16.6",
+      "text": "An Investment sets an explicit resulting Cap Table allocation when it becomes Signed.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Equity set by an Investment",
+      "link": "docs/09-contracts.md#equity-set-by-an-investment"
+    },
+    {
+      "n": "16.7",
+      "text": "The allocation may redistribute existing equity.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Equity set by an Investment",
+      "link": "docs/09-contracts.md#equity-set-by-an-investment"
+    },
+    {
+      "n": "16.8",
+      "text": "The resulting Cap Table allocation of an Investment is not a Milestone effect.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Equity set by an Investment",
+      "link": "docs/09-contracts.md#equity-set-by-an-investment"
+    },
+    {
+      "n": "16.9",
+      "text": "Cancelling a Signed Investment does not reverse the Cap Table allocation it set.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Equity set by an Investment",
+      "link": "docs/09-contracts.md#equity-set-by-an-investment"
+    },
+    {
+      "n": "16.10",
+      "text": "An Investment that becomes Terminated does not roll back equity.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Equity set by an Investment",
+      "link": "docs/09-contracts.md#equity-set-by-an-investment"
+    },
+    {
+      "n": "16.11",
+      "text": "A disbursement is a capital payment that an Investment schedules from one or more of its investors to the investee: a lump sum or a bounded recurring stream.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Disbursements and recurring streams",
+      "link": "docs/09-contracts.md#disbursements-and-recurring-streams"
+    },
+    {
+      "n": "16.12",
+      "text": "A bounded recurring stream has a total amount, a number of periods and a period type: month, quarter, half-year or year.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Disbursements and recurring streams",
+      "link": "docs/09-contracts.md#disbursements-and-recurring-streams"
+    },
+    {
+      "n": "16.13",
+      "text": "With several investors, each disbursement states how its amount is divided among them, in basis points that total exactly 10,000.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Disbursements and recurring streams",
+      "link": "docs/09-contracts.md#disbursements-and-recurring-streams"
+    },
+    {
+      "n": "16.14",
+      "text": "The investee never pays a part of a disbursement.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Disbursements and recurring streams",
+      "link": "docs/09-contracts.md#disbursements-and-recurring-streams"
+    },
+    {
+      "n": "16.15",
+      "text": "An Investment may have zero disbursements.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Disbursements and recurring streams",
+      "link": "docs/09-contracts.md#disbursements-and-recurring-streams"
+    },
+    {
+      "n": "16.16",
+      "text": "A disbursement is released once, on a fixed date or by acceptance of a Milestone of its Investment.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Releasing a disbursement",
+      "link": "docs/09-contracts.md#releasing-a-disbursement"
+    },
+    {
+      "n": "16.17",
+      "text": "Acceptance of a Milestone releases once each disbursement tied to it: a lump sum is paid and a stream starts. A Milestone releases only what its Investment schedules.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Releasing a disbursement",
+      "link": "docs/09-contracts.md#releasing-a-disbursement"
+    },
+    {
+      "n": "16.18",
+      "text": "A released stream pays, in each of its periods, the total amount divided by the number of periods, and ends after its last period.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Releasing a disbursement",
+      "link": "docs/09-contracts.md#releasing-a-disbursement"
+    },
+    {
+      "n": "16.19",
+      "text": "Each amount released is recorded as a Direct Transfer from each investor that pays it to the investee; the investor parts add up to that amount.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "Releasing a disbursement",
+      "link": "docs/09-contracts.md#releasing-a-disbursement"
+    },
+    {
+      "n": "16.20",
+      "text": "A Milestone can carry effects, which take place when it is accepted. O2A defines three effects: Move Cash, Change Parameters and Move Equity.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "The effects of a Milestone",
+      "link": "docs/09-contracts.md#the-effects-of-a-milestone"
+    },
+    {
+      "n": "16.21",
+      "text": "A Milestone of an Investment can release a scheduled lump sum (Move Cash), start a scheduled bounded recurring stream (Change Parameters) or move equity (Move Equity).",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "The effects of a Milestone",
+      "link": "docs/09-contracts.md#the-effects-of-a-milestone"
+    },
+    {
+      "n": "16.22",
+      "text": "Revenue Split Milestones may change future allocation parameters only; they never change Joint Venture equity or rewrite prior routing.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "The effects of a Milestone",
+      "link": "docs/09-contracts.md#the-effects-of-a-milestone"
+    },
+    {
+      "n": "16.23",
+      "text": "A Milestone of a Purchase carries no effect.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "The effects of a Milestone",
+      "link": "docs/09-contracts.md#the-effects-of-a-milestone"
+    },
+    {
+      "n": "16.24",
+      "text": "Milestone effects take place only while the Contract is Active.",
+      "page": "Contracts",
+      "section": "Investments",
+      "block": "The effects of a Milestone",
+      "link": "docs/09-contracts.md#the-effects-of-a-milestone"
+    },
+    {
+      "n": "17.1",
+      "text": "All amounts in an organization are expressed in one unit of account (for example, a currency).",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.2",
+      "text": "A Wallet is a balance container owned by an internal Node or, for a Bundle Wallet, the organization; it is a landing or source point for value flows.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.3",
+      "text": "A payment is a recorded amount that leaves a Wallet, lands on a Wallet, or both.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.4",
+      "text": "Every internal Node has exactly one default Wallet; every Offering except an external Offering has exactly one matching Offering Wallet.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.5",
+      "text": "An Offering Wallet belongs to the owner of its Offering.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.6",
+      "text": "A Bundle Wallet is the Offering Wallet of a Bundle.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.7",
+      "text": "O2A tracks no Wallet for an external Node.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.8",
+      "text": "A Wallet may have a negative balance; overdraft does not imply credit, interest or a P&L cost.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Wallets and the unit of account",
+      "link": "docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account"
+    },
+    {
+      "n": "17.9",
+      "text": "COGS means cost of goods sold. O2A distinguishes Offering COGS from General COGS.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.10",
+      "text": "Offering COGS is a cost recorded for one Offering and counts in that Offering’s P&L.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.11",
+      "text": "General COGS is a cost of goods sold that a Node records without a target Offering. It goes into the Node’s general pool.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.12",
+      "text": "Fixed Cost records a real fixed cost of a Node. It can be attributed to one of that Node's own Offerings.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.13",
+      "text": "General COGS is never also counted as a Fixed Cost.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.14",
+      "text": "A cost marked as CAPEX stays a Fixed Cost, Offering COGS or General COGS.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Three kinds of cost",
+      "link": "docs/10-payments-equity-and-results.md#three-kinds-of-cost"
+    },
+    {
+      "n": "17.15",
+      "text": "A Node can record a cost directly, without a Purchase, such as payroll, rent, tooling or overhead.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.16",
+      "text": "A recorded cost stays with the Node that recorded it.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.17",
+      "text": "A Node passes a cost to another Node only through a sale, which the seller reads as revenue and an internal buyer reads as a cost.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.18",
+      "text": "CAPEX means capital expenditure.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.19",
+      "text": "An internal Node can mark as CAPEX a cost it records directly or the cost it reads as the buyer of a Purchase.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.20",
+      "text": "A CAPEX mark can state the number of years over which the marked cost is depreciated.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.21",
+      "text": "O2A defines no way to depreciate a cost marked as CAPEX; an implementation can set one.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "17.22",
+      "text": "When an implementation depreciates a cost marked as CAPEX, a P&L reads only the parts that fall in its period, and the parts add up to the whole cost.",
+      "page": "Payments, equity and results",
+      "section": "Wallets and costs",
+      "block": "Recording and passing a cost",
+      "link": "docs/10-payments-equity-and-results.md#recording-and-passing-a-cost"
+    },
+    {
+      "n": "18.1",
+      "text": "A payment under a Purchase of an ordinary Offering lands on that Offering's Offering Wallet.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.2",
+      "text": "A payment under a Purchase is recorded once. An internal seller reads it as revenue and an internal buyer reads it as a cost.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.3",
+      "text": "A Purchase can state how its buyer reads the cost: as a Fixed Cost, as Offering COGS or as General COGS. Without a statement the cost is a Fixed Cost.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.4",
+      "text": "In a Purchase, a Fixed Cost reading may name one Offering of the buyer, an Offering COGS reading names exactly one and a General COGS reading names none.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.5",
+      "text": "The Offering that takes the cost belongs to the buyer and is distinct from the Offering sold.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.6",
+      "text": "Each payment under a Purchase records the cost reading that applies when it is made; a later change to the Purchase does not rewrite that reading.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.7",
+      "text": "Each payment under a Purchase records the CAPEX mark that applies when it is made; a later change to the Purchase does not rewrite it.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments under a Purchase",
+      "link": "docs/10-payments-equity-and-results.md#payments-under-a-purchase"
+    },
+    {
+      "n": "18.8",
+      "text": "A payment to an external Node leaves the tracked Wallets, and a payment from an external Node enters them.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.9",
+      "text": "An external Offering has no Wallet. A payment for it leaves a Wallet of the internal buyer.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.10",
+      "text": "A payment for an external Offering is a cost of the internal buyer. It is not revenue of the organization.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.11",
+      "text": "An external Offering has no P&L reading of its own; the buyer's P&L reads the payments made for it.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.12",
+      "text": "When a cost comes from an agreement with an external party, an internal Node can buy an external Offering through a Purchase. The cost then names its seller and its terms. A cost from an external party is recorded once: directly or through a Purchase.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.13",
+      "text": "A contribution of an external party is paid once: by a cost recorded directly, through a Purchase or through a Revenue Split.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Payments with external parties",
+      "link": "docs/10-payments-equity-and-results.md#payments-with-external-parties"
+    },
+    {
+      "n": "18.14",
+      "text": "A manual sale is a recorded fixed-amount payment that an internal Node receives from another Node, naming no sold Offering and no Contract.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "A manual sale",
+      "link": "docs/10-payments-equity-and-results.md#a-manual-sale"
+    },
+    {
+      "n": "18.15",
+      "text": "A manual sale lands on the default Wallet of the selling Node.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "A manual sale",
+      "link": "docs/10-payments-equity-and-results.md#a-manual-sale"
+    },
+    {
+      "n": "18.16",
+      "text": "Revenue from a manual sale belongs to the selling Node and to none of its Offerings.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "A manual sale",
+      "link": "docs/10-payments-equity-and-results.md#a-manual-sale"
+    },
+    {
+      "n": "18.17",
+      "text": "An external Node cannot be the seller in a manual sale.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "A manual sale",
+      "link": "docs/10-payments-equity-and-results.md#a-manual-sale"
+    },
+    {
+      "n": "18.18",
+      "text": "A manual sale paid by an internal Node records the payer's cost reading as a Fixed Cost, Offering COGS or General COGS; no default applies.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "A manual sale",
+      "link": "docs/10-payments-equity-and-results.md#a-manual-sale"
+    },
+    {
+      "n": "18.19",
+      "text": "Direct Transfer classifies capital or another Node transfer without P&L effect, including Investment disbursements and Joint Venture payouts of retained revenue.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.20",
+      "text": "A Direct Transfer changes Wallet balances and never appears in a P&L.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.21",
+      "text": "A Direct Transfer can be marked as a loan: the Node that receives it, the borrower, then owes its amount to the Node that makes it, the lender.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.22",
+      "text": "A Direct Transfer that records an amount released by an Investment, a payout of retained revenue, the repayment of a loan or the payment of its interest is never a loan.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.23",
+      "text": "A loan can state a repayment date, the date by which the borrower repays its amount and pays any interest.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.24",
+      "text": "A loan can state its interest: a fixed amount that the borrower pays to the lender on top of the amount of the loan.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.25",
+      "text": "The repayment of the amount of a loan is recorded as one or more Direct Transfers from the borrower to the lender; each names the loan it repays.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "18.26",
+      "text": "The payment of the interest of a loan is recorded as one or more Direct Transfers from the borrower to the lender; each names the loan whose interest it pays.",
+      "page": "Payments, equity and results",
+      "section": "Payments",
+      "block": "Direct Transfers outside the P&L",
+      "link": "docs/10-payments-equity-and-results.md#direct-transfers-outside-the-pl"
+    },
+    {
+      "n": "19.1",
+      "text": "P&L means profit and loss. It shows revenues, costs and margins for a selected period, calculated from recorded values.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "What a P&L shows",
+      "link": "docs/10-payments-equity-and-results.md#what-a-pl-shows"
+    },
+    {
+      "n": "19.2",
+      "text": "Revenue, cost totals, gross margin, net margin and margin percentages of a P&L are derived values.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "What a P&L shows",
+      "link": "docs/10-payments-equity-and-results.md#what-a-pl-shows"
+    },
+    {
+      "n": "19.3",
+      "text": "Organization-level readings exclude external Nodes.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "What a P&L shows",
+      "link": "docs/10-payments-equity-and-results.md#what-a-pl-shows"
+    },
+    {
+      "n": "19.4",
+      "text": "Revenue that a Revenue Split routes away reduces the revenue of the Offering or Node on whose Wallet it arrived; that Offering or Node reads its net revenue, after the routed amounts.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.5",
+      "text": "An internal Node reads an amount routed to its default Wallet as shared revenue, separate from the sales of its own Offerings.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.6",
+      "text": "An amount routed to an Offering Wallet is shared revenue of that Offering, read apart from its sales, and counts in that Offering's margin.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.7",
+      "text": "Shared revenue that another Revenue Split routes onward reduces the shared revenue of the Offering or Node that passes it on.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.8",
+      "text": "A routed amount keeps the reference to the Offering whose sale produced it; an amount routed from a manual sale names no Offering.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.9",
+      "text": "A P&L reads the routed amounts as they were recorded; it neither performs nor recalculates a Revenue Split.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Routed revenue in a P&L",
+      "link": "docs/10-payments-equity-and-results.md#routed-revenue-in-a-pl"
+    },
+    {
+      "n": "19.10",
+      "text": "When a P&L is read, the general pool is divided among the Node’s Offerings by the Node’s allocation method.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Dividing the general pool",
+      "link": "docs/10-payments-equity-and-results.md#dividing-the-general-pool"
+    },
+    {
+      "n": "19.11",
+      "text": "O2A defines four allocation methods: Proportional to revenue, Equal split, Proportional to headcount and Weighted.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Dividing the general pool",
+      "link": "docs/10-payments-equity-and-results.md#dividing-the-general-pool"
+    },
+    {
+      "n": "19.12",
+      "text": "A Node that states no allocation method uses Proportional to revenue.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Dividing the general pool",
+      "link": "docs/10-payments-equity-and-results.md#dividing-the-general-pool"
+    },
+    {
+      "n": "19.13",
+      "text": "The amounts allocated to the Offerings and the amount left unallocated always add up to the general pool.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Dividing the general pool",
+      "link": "docs/10-payments-equity-and-results.md#dividing-the-general-pool"
+    },
+    {
+      "n": "19.14",
+      "text": "General COGS that the allocation assigns to no Offering, for example because no Offering of the Node takes part, stays a separate line of the Node's P&L. It reduces no margin.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Dividing the general pool",
+      "link": "docs/10-payments-equity-and-results.md#dividing-the-general-pool"
+    },
+    {
+      "n": "19.15",
+      "text": "Proportional to revenue divides the general pool in proportion to the net revenue of each Offering that takes part in the allocation.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "The four allocation methods",
+      "link": "docs/10-payments-equity-and-results.md#the-four-allocation-methods"
+    },
+    {
+      "n": "19.16",
+      "text": "Equal split gives the same share of the general pool to each Offering that takes part in the allocation.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "The four allocation methods",
+      "link": "docs/10-payments-equity-and-results.md#the-four-allocation-methods"
+    },
+    {
+      "n": "19.17",
+      "text": "Proportional to headcount divides the general pool in proportion to the allocation headcount stated on each Offering that takes part.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "The four allocation methods",
+      "link": "docs/10-payments-equity-and-results.md#the-four-allocation-methods"
+    },
+    {
+      "n": "19.18",
+      "text": "The allocation headcount of an Offering serves only this method. It is distinct from the employee headcount of a Node.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "The four allocation methods",
+      "link": "docs/10-payments-equity-and-results.md#the-four-allocation-methods"
+    },
+    {
+      "n": "19.19",
+      "text": "Weighted divides the general pool by a weight in basis points stated for each Active Offering of the Node; the weights total exactly 10,000 basis points.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "The four allocation methods",
+      "link": "docs/10-payments-equity-and-results.md#the-four-allocation-methods"
+    },
+    {
+      "n": "19.20",
+      "text": "The revenue of an Offering is the revenue of its sales, less what Revenue Splits route away from its Offering Wallet, plus the shared revenue routed to its Offering Wallet.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of an Offering",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-an-offering"
+    },
+    {
+      "n": "19.21",
+      "text": "The total COGS of an Offering is its Offering COGS plus the General COGS allocated to it.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of an Offering",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-an-offering"
+    },
+    {
+      "n": "19.22",
+      "text": "The gross margin of an Offering is its revenue minus its total COGS.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of an Offering",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-an-offering"
+    },
+    {
+      "n": "19.23",
+      "text": "The net margin of an Offering is its gross margin minus the Fixed Costs attributed to it.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of an Offering",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-an-offering"
+    },
+    {
+      "n": "19.24",
+      "text": "The revenue of a Node is the revenue of its Offerings, plus its revenue that belongs to no Offering, plus the shared revenue routed to its default Wallet.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of a Node",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-a-node"
+    },
+    {
+      "n": "19.25",
+      "text": "The revenue of Root also includes the part of each Bundle's revenue that the Bundle's Revenue Split leaves unallocated.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of a Node",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-a-node"
+    },
+    {
+      "n": "19.26",
+      "text": "The gross margin of a Node is its revenue minus the Offering COGS of its Offerings and the General COGS allocated to them.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of a Node",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-a-node"
+    },
+    {
+      "n": "19.27",
+      "text": "The net margin of a Node is its gross margin minus its Fixed Costs, including those attributed to its Offerings.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of a Node",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-a-node"
+    },
+    {
+      "n": "19.28",
+      "text": "A margin is read as an amount and as a percentage of the corresponding revenue. With zero revenue the percentage is undefined.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "Revenue and margins of a Node",
+      "link": "docs/10-payments-equity-and-results.md#revenue-and-margins-of-a-node"
+    },
+    {
+      "n": "19.29",
+      "text": "A P&L objective is a target margin that CA-PLMGMT may set for one Unit Type at one Node Lifecycle Stage.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "19.30",
+      "text": "Each pair of Unit Type and Node Lifecycle Stage has at most one P&L objective.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "19.31",
+      "text": "A P&L objective names one margin, gross or net, and is a percentage of the corresponding revenue.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "19.32",
+      "text": "An objective of zero means break-even, a negative objective accepts a loss and a positive objective sets a profit target.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "19.33",
+      "text": "An absent P&L objective is not an objective of zero.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "19.34",
+      "text": "A P&L objective serves comparison only: it never changes how a P&L is calculated and it is never a recorded value.",
+      "page": "Payments, equity and results",
+      "section": "Reading a P&L",
+      "block": "P&L objectives",
+      "link": "docs/10-payments-equity-and-results.md#pl-objectives"
+    },
+    {
+      "n": "20.1",
+      "text": "A Cap Table records the equity structure of an internal Node.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "What a Cap Table records",
+      "link": "docs/10-payments-equity-and-results.md#what-a-cap-table-records"
+    },
+    {
+      "n": "20.2",
+      "text": "Every internal Node has exactly one Cap Table from creation; an external Node has no Cap Table of its own. Each Cap Table identifies the Node whose equity it records.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "What a Cap Table records",
+      "link": "docs/10-payments-equity-and-results.md#what-a-cap-table-records"
+    },
+    {
+      "n": "20.3",
+      "text": "Cap Table holders may be Nodes or individual persons; a Person holder is not a Node, while an outside legal entity uses an external Node.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "What a Cap Table records",
+      "link": "docs/10-payments-equity-and-results.md#what-a-cap-table-records"
+    },
+    {
+      "n": "20.4",
+      "text": "A basis point is one hundredth of a percentage point; 10,000 basis points equal 100 percent.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "What a Cap Table records",
+      "link": "docs/10-payments-equity-and-results.md#what-a-cap-table-records"
+    },
+    {
+      "n": "20.5",
+      "text": "A Cap Table totals exactly 10,000 basis points, while Revenue Split destinations total at most 10,000.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "What a Cap Table records",
+      "link": "docs/10-payments-equity-and-results.md#what-a-cap-table-records"
+    },
+    {
+      "n": "20.6",
+      "text": "A Cap Table changes in four ways only: its first allocation at the creation of its Node, a direct edit, an Investment, and a Milestone of an Investment that moves equity.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.7",
+      "text": "A new internal Node other than Root or a contract node holds all of its own equity, unless its first allocation states otherwise.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.8",
+      "text": "That first allocation can give the equity to the Parent of the Node or to Root, or divide it among several holders.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.9",
+      "text": "At its creation, Root holds all of its own equity.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.10",
+      "text": "Every equity change retains attributable history of what changed, when, between which holders and under which Contract or Milestone.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.11",
+      "text": "Equity is independent of revenue allocation and operating hierarchy; an equity change moves no cash and contributes no P&L revenue, cost or margin.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "How a Cap Table changes",
+      "link": "docs/10-payments-equity-and-results.md#how-a-cap-table-changes"
+    },
+    {
+      "n": "20.12",
+      "text": "While an Investment is Active on a Node, the equity of that Node changes only through that Investment and its Milestones.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "Equity under an Active Investment",
+      "link": "docs/10-payments-equity-and-results.md#equity-under-an-active-investment"
+    },
+    {
+      "n": "20.13",
+      "text": "A Milestone that moves equity moves it from holder to holder among the existing holders, the investors and the investee of its Investment.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "Equity under an Active Investment",
+      "link": "docs/10-payments-equity-and-results.md#equity-under-an-active-investment"
+    },
+    {
+      "n": "20.14",
+      "text": "A Cap Table can be edited directly only while no Investment is Active on its Node; the Cap Table of a contract node is never edited directly.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "Equity under an Active Investment",
+      "link": "docs/10-payments-equity-and-results.md#equity-under-an-active-investment"
+    },
+    {
+      "n": "20.15",
+      "text": "At most one Investment is Active on an investee at a time.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "Equity under an Active Investment",
+      "link": "docs/10-payments-equity-and-results.md#equity-under-an-active-investment"
+    },
+    {
+      "n": "20.16",
+      "text": "A new Investment on an investee cannot be signed while another Investment is Active on it.",
+      "page": "Payments, equity and results",
+      "section": "Equity",
+      "block": "Equity under an Active Investment",
+      "link": "docs/10-payments-equity-and-results.md#equity-under-an-active-investment"
+    }
+  ]
+}

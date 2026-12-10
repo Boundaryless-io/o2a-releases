@@ -1,0 +1,129 @@
+# A proposed O2A configuration, in the format of the formal model (model/o2a.yaml).
+# Replace the values of this small software house with those of the organization; keep the structure.
+# Every name and number here is the organization's choice. The comments name the statements that ask for each part.
+# The states are those the artifacts will have once the organization confirms them; check.py checks that target.
+# Check the file with:  python scripts/check.py <this file> --unchecked 3,4,5,6,7,8
+# A complete example of the same format: examples/acme.yaml.
+
+organizations:
+- id: org:northwind-software
+  root: org:holding
+  operational: true              # 3.35: only when CA-CUSNED, CA-UNITYP, CA-OFFTAX and CA-PLMGMT are Validated or Iterated
+  unit_of_account:
+    name: euro                   # 17.1: one unit of account for all amounts
+  configuration:
+    artifacts:                   # 3.1: seven kinds. States are those after the organization confirms them (3.9 to 3.13).
+    - id: org:northwind-software/ca-cusned
+      kind: CA_CUSNED            # 3.4, 3.29 to 3.33: segments and needs, never individual accounts
+      state: VALIDATED
+      customer_types:
+      - id: org:retailers
+        name: Retailers
+      needs:
+      - id: org:sell-online
+        name: Sell online
+        customer_type: org:retailers   # 3.31: a Need may name the Customer type that has it
+    - id: org:northwind-software/ca-unityp
+      kind: CA_UNITYP            # 3.2: Unit Types and hierarchy permissions (unit_types below)
+      state: VALIDATED
+    - id: org:northwind-software/ca-unilif
+      kind: CA_UNILIF            # 3.21 to 3.26: optional; if written, stages for every Unit Type (node_lifecycle_stages below)
+      state: VALIDATED
+    - id: org:northwind-software/ca-offtax
+      kind: CA_OFFTAX            # 3.5: Offering Taxonomy Types (offering_taxonomies below)
+      state: VALIDATED
+    - id: org:northwind-software/ca-plmgmt
+      kind: CA_PLMGMT            # 3.6: P&L objectives (p_and_l_objectives below)
+      state: VALIDATED
+    - id: org:northwind-software/ca-shrsvc
+      kind: CA_SHRSVC            # 3.7, 3.37: needed because there is a shared-service Offering
+      state: VALIDATED
+      shared_service_defaults:   # 3.7, 10.15: optional defaults; an Offering that omits a parameter takes them (10.16)
+        amount_per_employee: 12  # chosen: an example value
+    - id: org:northwind-software/ca-gtmacc
+      kind: CA_GTMACC            # 3.8, 3.38: needed only where access to external buyers needs governance
+      state: VALIDATED
+      external_offering_stages:  # the stages at which a Unit Type may offer to external Nodes. O2A does not say what holds
+                                 # for a Unit Type with none listed (3.8); mark an undecided one with "# to clarify:"
+      - org:product-teams/growth
+      - org:platform-teams/running
+
+unit_types:                      # 5.1 to 5.26: categories of Nodes with common rules
+- id: org:corporate
+  name: Corporate
+  node_archetype: CONTAINER      # 5.23 to 5.25: a Container Node owns no Offering
+  hierarchy_permission:
+    may_contain_children: true
+    may_have_parent: false       # chosen: Root has no parent (4.11); with no parent permitted, only Root can have this Unit Type (4.12, 5.9)
+  may_provide_shared_services: false
+- id: org:product-teams
+  name: Product teams
+  node_archetype: CORE
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: false
+- id: org:platform-teams
+  name: Platform teams
+  node_archetype: SUPPORTING
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: false
+- id: org:shared-services
+  name: Shared services
+  node_archetype: GENERIC
+  hierarchy_permission:
+    may_contain_children: false
+    may_have_parent: true
+  may_provide_shared_services: true   # 10.4
+
+node_lifecycle_stages:           # 3.22: with an explicit CA-UNILIF, at least one stage per Unit Type
+- {id: org:corporate/running, name: Running, unit_type: org:corporate}
+- {id: org:product-teams/pilot, name: Pilot, unit_type: org:product-teams}
+- {id: org:product-teams/growth, name: Growth, unit_type: org:product-teams}
+- {id: org:platform-teams/running, name: Running, unit_type: org:platform-teams}
+- {id: org:shared-services/running, name: Running, unit_type: org:shared-services}
+
+offering_taxonomies:
+- types:
+  - id: org:applications
+    name: Applications
+    default_equation: PER_SEAT   # 9.55: one default within the admissible set
+    selling_unit_types:          # 8.13: the Unit Types whose Nodes can sell this type
+    - org:product-teams
+  - id: org:platform-services
+    name: Platform services
+    default_equation: UNIT_BASED
+    selling_unit_types:
+    - org:platform-teams
+
+p_and_l_objectives:              # 19.29 to 19.34: at most one per Unit Type and stage; none is not zero
+- {unit_type: org:product-teams, stage: org:product-teams/growth, margin: NET_MARGIN, percentage: 10}
+
+roots:                           # 4.6 to 4.12
+- id: org:holding
+  name: Northwind Software
+  unit_type: org:corporate
+  lifecycle_stage: org:corporate/running
+
+internal_nodes:                  # 5.2, 7.5; without a parent a Node is a direct child of Root (4.12)
+- {id: org:checkout-team, name: Checkout team, unit_type: org:product-teams, lifecycle_stage: org:product-teams/growth}
+- {id: org:catalog-team, name: Catalog team, unit_type: org:product-teams, lifecycle_stage: org:product-teams/pilot}
+- {id: org:platform-team, name: Platform team, unit_type: org:platform-teams, lifecycle_stage: org:platform-teams/running}
+- {id: org:people-office, name: People office, unit_type: org:shared-services, lifecycle_stage: org:shared-services/running}
+
+external_buyers:                 # 6.4, 6.5: an external Node that buys names its Customer type
+- {id: org:example-retailer, name: a retailer, customer_type: org:retailers}
+
+shared_service_offerings:        # section 10; an Offering is created in Draft (10.24)
+- id: org:payroll
+  name: payroll
+  owner: org:people-office
+  state: DRAFT
+  payment_model: FIXED_PER_EMPLOYEE   # 10.9
+  # amount_per_employee omitted: the CA-SHRSVC default applies (10.16)
+  charge_period: one month
+  consuming_nodes:
+  - {node: org:checkout-team, payer: ROOT}   # 10.17: the same Node, its Parent or Root
+  - {node: org:catalog-team, payer: ROOT}

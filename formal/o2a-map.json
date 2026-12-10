@@ -1,0 +1,7237 @@
+{
+ "note": "Links the classes, fields and rules of the formal model of O2A to the statements they render, and says for each statement whether the model checks it. Non-normative: the statements are O2A.",
+ "root": "OrganizationData",
+ "classes": {
+  "OrganizationData": {
+   "identified": false,
+   "subclasses": [
+    "OrganizationData"
+   ],
+   "statements": [],
+   "rules": [],
+   "slots": {
+    "organizations": {
+     "range": "Organization",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "roots": {
+     "range": "Root",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "internal_nodes": {
+     "range": "InternalNode",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "external_nodes": {
+     "range": "ExternalNode",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "external_buyers": {
+     "range": "ExternalBuyer",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "unit_types": {
+     "range": "UnitType",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "node_lifecycle_stages": {
+     "range": "NodeLifecycleStage",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "offering_taxonomies": {
+     "range": "OfferingTaxonomy",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "ordinary_offerings": {
+     "range": "OrdinaryOffering",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "bundles": {
+     "range": "Bundle",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "shared_service_offerings": {
+     "range": "SharedServiceOffering",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "external_offerings": {
+     "range": "ExternalOffering",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "relations": {
+     "range": "Relation",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "oracles": {
+     "range": "Oracle",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "measurements": {
+     "range": "Measurement",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "referenced_transactions": {
+     "range": "ReferencedTransaction",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "shared_service_charges": {
+     "range": "SharedServiceCharge",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "composed_costs": {
+     "range": "ComposedCost",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "need_coverages": {
+     "range": "NeedCoverage",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "purchases": {
+     "range": "Purchase",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "revenue_splits": {
+     "range": "RevenueSplit",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "joint_ventures": {
+     "range": "JointVenture",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "investments": {
+     "range": "Investment",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "wallets": {
+     "range": "Wallet",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "direct_costs": {
+     "range": "DirectCost",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "purchase_payments": {
+     "range": "PurchasePayment",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "manual_sales": {
+     "range": "ManualSale",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "direct_transfers": {
+     "range": "DirectTransfer",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "loans": {
+     "range": "Loan",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "routed_amounts": {
+     "range": "RoutedAmount",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "person_holders": {
+     "range": "PersonHolder",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "cap_tables": {
+     "range": "CapTable",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    },
+    "p_and_l_objectives": {
+     "range": "PAndLObjective",
+     "multivalued": true,
+     "inlined": true,
+     "statements": []
+    }
+   }
+  },
+  "Configuration": {
+   "identified": false,
+   "subclasses": [
+    "Configuration"
+   ],
+   "statements": [
+    "2.1",
+    "2.2"
+   ],
+   "rules": [],
+   "slots": {
+    "artifacts": {
+     "range": "ConfigurationArtifact",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "2.2",
+      "3.1",
+      "3.23"
+     ]
+    }
+   }
+  },
+  "ConfigurationArtifact": {
+   "identified": true,
+   "subclasses": [
+    "ConfigurationArtifact"
+   ],
+   "statements": [
+    "2.2",
+    "3.1",
+    "3.9",
+    "3.7",
+    "3.8",
+    "3.29",
+    "3.30",
+    "3.32",
+    "10.15"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "3.29",
+      "3.32"
+     ],
+     "post_slots": [
+      "customer_types"
+     ]
+    },
+    {
+     "statements": [
+      "3.30",
+      "3.32"
+     ],
+     "post_slots": [
+      "needs"
+     ]
+    },
+    {
+     "statements": [
+      "3.8"
+     ],
+     "post_slots": [
+      "external_offering_stages"
+     ]
+    },
+    {
+     "statements": [
+      "3.7",
+      "10.15"
+     ],
+     "post_slots": [
+      "shared_service_defaults"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "kind": {
+     "range": "ConfigurationArtifactKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "3.1"
+     ]
+    },
+    "state": {
+     "range": "ConfigurationGovernanceState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "3.9"
+     ]
+    },
+    "customer_types": {
+     "range": "CustomerType",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "3.29",
+      "3.32"
+     ]
+    },
+    "needs": {
+     "range": "Need",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "3.30",
+      "3.32"
+     ]
+    },
+    "external_offering_stages": {
+     "range": "NodeLifecycleStage",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "3.8"
+     ]
+    },
+    "shared_service_defaults": {
+     "range": "SharedServiceDefaults",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "3.7",
+      "10.15",
+      "10.16"
+     ]
+    }
+   }
+  },
+  "SharedServiceDefaults": {
+   "identified": false,
+   "subclasses": [
+    "SharedServiceDefaults"
+   ],
+   "statements": [
+    "3.7",
+    "10.15"
+   ],
+   "rules": [],
+   "slots": {
+    "revenue_percent": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.10",
+      "10.15"
+     ]
+    },
+    "amount_per_employee": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.11",
+      "10.15"
+     ]
+    },
+    "fixed_amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.12",
+      "10.15"
+     ]
+    }
+   }
+  },
+  "CustomerType": {
+   "identified": true,
+   "subclasses": [
+    "CustomerType"
+   ],
+   "statements": [
+    "3.29",
+    "3.4",
+    "6.4",
+    "6.7",
+    "3.33"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "ExternalBuyer": {
+   "identified": true,
+   "subclasses": [
+    "ExternalBuyer"
+   ],
+   "statements": [
+    "6.1",
+    "6.5",
+    "13.2"
+   ],
+   "rules": [],
+   "slots": {
+    "customer_type": {
+     "range": "CustomerType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "6.5"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "employee_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.4"
+     ]
+    }
+   }
+  },
+  "ExternalNode": {
+   "identified": true,
+   "subclasses": [
+    "ExternalBuyer",
+    "ExternalNode"
+   ],
+   "statements": [
+    "4.13",
+    "4.14",
+    "4.15",
+    "5.4",
+    "6.1",
+    "6.2",
+    "6.3"
+   ],
+   "rules": [],
+   "slots": {
+    "customer_type": {
+     "range": "CustomerType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "6.4",
+      "6.7",
+      "6.6"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "employee_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.4"
+     ]
+    }
+   }
+  },
+  "HierarchyPermission": {
+   "identified": false,
+   "subclasses": [
+    "HierarchyPermission"
+   ],
+   "statements": [
+    "3.2",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5.10"
+   ],
+   "rules": [],
+   "slots": {
+    "may_contain_children": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "5.6"
+     ]
+    },
+    "may_have_parent": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "5.7"
+     ]
+    }
+   }
+  },
+  "InternalNode": {
+   "identified": true,
+   "subclasses": [
+    "InternalNode",
+    "Root"
+   ],
+   "statements": [
+    "4.13",
+    "5.2",
+    "7.4",
+    "5.13",
+    "4.9",
+    "4.10"
+   ],
+   "rules": [],
+   "slots": {
+    "unit_type": {
+     "range": "UnitType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "5.2",
+      "5.3"
+     ]
+    },
+    "parent": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "5.5",
+      "5.22",
+      "4.12",
+      "4.15",
+      "7.7",
+      "7.8",
+      "7.9"
+     ]
+    },
+    "lifecycle_stage": {
+     "range": "NodeLifecycleStage",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.4",
+      "7.5"
+     ]
+    },
+    "is_contract_node": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.12",
+      "15.4",
+      "15.2"
+     ]
+    },
+    "terminated": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.3",
+      "15.6",
+      "15.7"
+     ]
+    },
+    "allocation_method": {
+     "range": "AllocationMethod",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.10",
+      "19.12"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "employee_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.4"
+     ]
+    }
+   }
+  },
+  "Node": {
+   "identified": true,
+   "subclasses": [
+    "ExternalBuyer",
+    "ExternalNode",
+    "InternalNode",
+    "Node",
+    "Root"
+   ],
+   "statements": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.5",
+    "4.13"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "employee_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.4"
+     ]
+    }
+   }
+  },
+  "NodeLifecycleStage": {
+   "identified": true,
+   "subclasses": [
+    "NodeLifecycleStage"
+   ],
+   "statements": [
+    "3.3",
+    "3.21",
+    "7.5",
+    "7.6"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.6"
+     ]
+    },
+    "unit_type": {
+     "range": "UnitType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "3.21",
+      "7.5"
+     ]
+    }
+   }
+  },
+  "Organization": {
+   "identified": true,
+   "subclasses": [
+    "Organization"
+   ],
+   "statements": [
+    "4.6",
+    "4.7"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "root": {
+     "range": "Root",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.6",
+      "4.7",
+      "4.9"
+     ]
+    },
+    "configuration": {
+     "range": "Configuration",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "2.1",
+      "2.2"
+     ]
+    },
+    "operational": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "3.35"
+     ]
+    },
+    "unit_of_account": {
+     "range": "UnitOfAccount",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "17.1"
+     ]
+    }
+   }
+  },
+  "Root": {
+   "identified": true,
+   "subclasses": [
+    "Root"
+   ],
+   "statements": [
+    "4.6",
+    "4.8",
+    "4.16",
+    "4.9",
+    "4.11",
+    "7.2",
+    "7.3"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "4.11",
+      "4.9"
+     ],
+     "post_slots": [
+      "parent"
+     ]
+    },
+    {
+     "statements": [
+      "7.3"
+     ],
+     "post_slots": [
+      "terminated"
+     ]
+    }
+   ],
+   "slots": {
+    "unit_type": {
+     "range": "UnitType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.2"
+     ]
+    },
+    "parent": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.11",
+      "4.9"
+     ]
+    },
+    "lifecycle_stage": {
+     "range": "NodeLifecycleStage",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.4",
+      "7.5"
+     ]
+    },
+    "is_contract_node": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.12",
+      "15.4",
+      "15.2"
+     ]
+    },
+    "terminated": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "7.3"
+     ]
+    },
+    "allocation_method": {
+     "range": "AllocationMethod",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.10",
+      "19.12"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "employee_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "4.4"
+     ]
+    }
+   }
+  },
+  "UnitType": {
+   "identified": true,
+   "subclasses": [
+    "UnitType"
+   ],
+   "statements": [
+    "5.1",
+    "3.2",
+    "5.2",
+    "5.4"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "node_archetype": {
+     "range": "NodeArchetype",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "5.12",
+      "5.14",
+      "5.13",
+      "5.19"
+     ]
+    },
+    "hierarchy_permission": {
+     "range": "HierarchyPermission",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "5.6",
+      "5.7"
+     ]
+    },
+    "may_provide_shared_services": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.3"
+     ]
+    }
+   }
+  },
+  "BillableInterface": {
+   "identified": false,
+   "subclasses": [
+    "BillableInterface",
+    "OrdinaryBillableInterface"
+   ],
+   "statements": [
+    "9.2",
+    "9.6"
+   ],
+   "rules": [],
+   "slots": {
+    "versions": {
+     "range": "BillableInterfaceVersion",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.2",
+      "10.27"
+     ]
+    },
+    "effective_version": {
+     "range": "BillableInterfaceVersion",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.15"
+     ]
+    }
+   }
+  },
+  "BillableInterfaceVersion": {
+   "identified": true,
+   "subclasses": [
+    "BillableInterfaceVersion",
+    "OrdinaryBillableInterfaceVersion"
+   ],
+   "statements": [
+    "9.12",
+    "9.14"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "9.51"
+     ],
+     "post_slots": [
+      "offering_unit"
+     ]
+    },
+    {
+     "statements": [
+      "9.52"
+     ],
+     "post_slots": [
+      "terms"
+     ]
+    },
+    {
+     "statements": [
+      "9.52"
+     ],
+     "post_slots": [
+      "terms"
+     ]
+    },
+    {
+     "statements": [
+      "9.52"
+     ],
+     "post_slots": [
+      "terms"
+     ]
+    },
+    {
+     "statements": [
+      "9.25"
+     ],
+     "post_slots": [
+      "terms"
+     ]
+    },
+    {
+     "statements": [
+      "9.45"
+     ],
+     "post_slots": [
+      "terms"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.2",
+      "9.12"
+     ]
+    },
+    "offering_unit": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.50",
+      "9.54",
+      "9.51"
+     ]
+    },
+    "terms": {
+     "range": "InterfaceTerms",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.3",
+      "9.12"
+     ]
+    },
+    "billing_period": {
+     "range": "BillingPeriod",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.4",
+      "9.12"
+     ]
+    },
+    "valid_from": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.12"
+     ]
+    },
+    "valid_until": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.12"
+     ]
+    },
+    "sla": {
+     "range": "SLA",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.8",
+      "9.11",
+      "10.31"
+     ]
+    }
+   }
+  },
+  "Bundle": {
+   "identified": true,
+   "subclasses": [
+    "Bundle"
+   ],
+   "statements": [
+    "11.26",
+    "11.25",
+    "11.28",
+    "11.29",
+    "11.30"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "11.29"
+     ],
+     "post_slots": [
+      "owner"
+     ]
+    }
+   ],
+   "slots": {
+    "components": {
+     "range": "Offering",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "11.26",
+      "11.8",
+      "11.27",
+      "11.38"
+     ]
+    },
+    "taxonomy_type": {
+     "range": "OfferingTaxonomyType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.12"
+     ]
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.12",
+      "9.56",
+      "9.57"
+     ]
+    },
+    "equation_changes": {
+     "range": "EquationChange",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "billable_interface": {
+     "range": "OrdinaryBillableInterface",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.2",
+      "9.7",
+      "9.16",
+      "9.11"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "owner": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.5",
+      "8.8"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.23"
+     ]
+    },
+    "external_sale_mark": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.9",
+      "8.10"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "allocation_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.17",
+      "19.18"
+     ]
+    },
+    "allocation_weight": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.19"
+     ]
+    }
+   }
+  },
+  "ComposedCost": {
+   "identified": false,
+   "subclasses": [
+    "ComposedCost"
+   ],
+   "statements": [
+    "11.47",
+    "11.48",
+    "11.49"
+   ],
+   "rules": [],
+   "slots": {
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.47"
+     ]
+    },
+    "period": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.49"
+     ]
+    },
+    "inputs": {
+     "range": "SuppliedInput",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "11.47",
+      "11.49"
+     ]
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.47"
+     ]
+    }
+   }
+  },
+  "Connection": {
+   "identified": false,
+   "subclasses": [
+    "Connection"
+   ],
+   "statements": [
+    "11.22",
+    "11.24"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "11.22",
+      "11.17"
+     ],
+     "post_slots": [
+      "relation_type"
+     ]
+    }
+   ],
+   "slots": {
+    "relation_type": {
+     "range": "RelationType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.22"
+     ]
+    },
+    "other_end_type": {
+     "range": "OfferingTaxonomyType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.22"
+     ]
+    },
+    "sense": {
+     "range": "Sense",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.22"
+     ]
+    },
+    "marked_required": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.22"
+     ]
+    }
+   }
+  },
+  "ConsumingNode": {
+   "identified": false,
+   "subclasses": [
+    "ConsumingNode"
+   ],
+   "statements": [
+    "10.6",
+    "10.17"
+   ],
+   "rules": [],
+   "slots": {
+    "node": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.6",
+      "10.18"
+     ]
+    },
+    "payer": {
+     "range": "PayerKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.17"
+     ]
+    }
+   }
+  },
+  "CoveringOffering": {
+   "identified": false,
+   "subclasses": [
+    "CoveringOffering"
+   ],
+   "statements": [
+    "11.60"
+   ],
+   "rules": [],
+   "slots": {
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.58",
+      "11.60"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.60"
+     ]
+    }
+   }
+  },
+  "EquationChange": {
+   "identified": false,
+   "subclasses": [
+    "EquationChange"
+   ],
+   "statements": [
+    "9.57"
+   ],
+   "rules": [],
+   "slots": {
+    "date": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "previous_equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "new_equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "reason": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "actor": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.57"
+     ]
+    }
+   }
+  },
+  "ExternalOffering": {
+   "identified": true,
+   "subclasses": [
+    "ExternalOffering"
+   ],
+   "statements": [
+    "8.6",
+    "10.30",
+    "10.31",
+    "10.32",
+    "10.33"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "10.27"
+     ],
+     "post_slots": [
+      "billable_interface"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.59"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.60"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.61"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.62"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.63"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.64"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.65"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.66"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    },
+    {
+     "statements": [
+      "10.32",
+      "9.67"
+     ],
+     "post_slots": [
+      "equation"
+     ]
+    }
+   ],
+   "slots": {
+    "archetype": {
+     "range": "OfferingArchetype",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.32"
+     ]
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.32"
+     ]
+    },
+    "billable_interface": {
+     "range": "BillableInterface",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "10.31"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "owner": {
+     "range": "ExternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.6"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.23"
+     ]
+    },
+    "external_sale_mark": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.9",
+      "8.10"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "allocation_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.17",
+      "19.18"
+     ]
+    },
+    "allocation_weight": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.19"
+     ]
+    }
+   }
+  },
+  "InterfaceTerms": {
+   "identified": false,
+   "subclasses": [
+    "InterfaceTerms"
+   ],
+   "statements": [
+    "9.3"
+   ],
+   "rules": [],
+   "slots": {
+    "unit_rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.20",
+      "9.29"
+     ]
+    },
+    "pricing_bands": {
+     "range": "PricingBand",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.21"
+     ]
+    },
+    "excess_rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.21"
+     ]
+    },
+    "volume_thresholds": {
+     "range": "VolumeThreshold",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.22"
+     ]
+    },
+    "fixed_fee": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.24",
+      "9.29"
+     ]
+    },
+    "seat_rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.25"
+     ]
+    },
+    "seat_count_basis": {
+     "range": "SeatCountBasis",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.25"
+     ]
+    },
+    "plans": {
+     "range": "PlanFee",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.26"
+     ]
+    },
+    "base_amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.27"
+     ]
+    },
+    "parameters": {
+     "range": "ParameterCoefficient",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.27",
+      "9.52"
+     ]
+    },
+    "markup_percent": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.31",
+      "9.32",
+      "9.34"
+     ]
+    },
+    "role_rates": {
+     "range": "RoleRate",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.34"
+     ]
+    },
+    "scopes": {
+     "range": "ScopePrice",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.35",
+      "9.52"
+     ]
+    },
+    "outcome": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.36",
+      "9.52"
+     ]
+    },
+    "price_per_outcome": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.36"
+     ]
+    },
+    "fee_per_transaction": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.43"
+     ]
+    },
+    "take_percent": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.44",
+      "9.39"
+     ]
+    },
+    "take_application": {
+     "range": "TakeApplication",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.45"
+     ]
+    }
+   }
+  },
+  "Measurement": {
+   "identified": false,
+   "subclasses": [
+    "Measurement"
+   ],
+   "statements": [
+    "9.10",
+    "9.9",
+    "9.37"
+   ],
+   "rules": [],
+   "slots": {
+    "oracle": {
+     "range": "Oracle",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.10"
+     ]
+    },
+    "value": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.10"
+     ]
+    },
+    "measures": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.9",
+      "9.37"
+     ]
+    }
+   }
+  },
+  "Need": {
+   "identified": true,
+   "subclasses": [
+    "Need"
+   ],
+   "statements": [
+    "3.30",
+    "8.3",
+    "8.4",
+    "11.21"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "customer_type": {
+     "range": "CustomerType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "3.31"
+     ]
+    }
+   }
+  },
+  "NeedCoverage": {
+   "identified": false,
+   "subclasses": [
+    "NeedCoverage"
+   ],
+   "statements": [
+    "11.56",
+    "11.57"
+   ],
+   "rules": [],
+   "slots": {
+    "reading_time": {
+     "range": "datetime",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.57"
+     ]
+    },
+    "lines": {
+     "range": "NeedCoverageLine",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "11.59"
+     ]
+    }
+   }
+  },
+  "NeedCoverageLine": {
+   "identified": false,
+   "subclasses": [
+    "NeedCoverageLine"
+   ],
+   "statements": [
+    "11.58"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "11.58"
+     ],
+     "post_slots": [
+      "covering_offerings"
+     ]
+    },
+    {
+     "statements": [
+      "11.58"
+     ],
+     "post_slots": [
+      "result"
+     ]
+    }
+   ],
+   "slots": {
+    "need": {
+     "range": "Need",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.59"
+     ]
+    },
+    "result": {
+     "range": "CoverageResult",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.58"
+     ]
+    },
+    "covering_offerings": {
+     "range": "CoveringOffering",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "11.58",
+      "11.60"
+     ]
+    }
+   }
+  },
+  "Offering": {
+   "identified": true,
+   "subclasses": [
+    "Bundle",
+    "ExternalOffering",
+    "Offering",
+    "OrdinaryOffering",
+    "SharedServiceOffering"
+   ],
+   "statements": [
+    "8.1",
+    "8.7"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "owner": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.2",
+      "8.5",
+      "8.6",
+      "11.29"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.23"
+     ]
+    },
+    "external_sale_mark": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.9",
+      "8.10"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "allocation_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.17",
+      "19.18"
+     ]
+    },
+    "allocation_weight": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.19"
+     ]
+    }
+   }
+  },
+  "OfferingTaxonomy": {
+   "identified": false,
+   "subclasses": [
+    "OfferingTaxonomy"
+   ],
+   "statements": [
+    "11.23"
+   ],
+   "rules": [],
+   "slots": {
+    "types": {
+     "range": "OfferingTaxonomyType",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "11.23",
+      "8.11"
+     ]
+    }
+   }
+  },
+  "OfferingTaxonomyType": {
+   "identified": true,
+   "subclasses": [
+    "OfferingTaxonomyType"
+   ],
+   "statements": [
+    "8.11",
+    "8.13",
+    "8.16",
+    "9.55",
+    "11.22",
+    "8.17"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.59"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.60"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.61"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.62"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.63"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.64"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.65"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.66"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    },
+    {
+     "statements": [
+      "9.55",
+      "8.15",
+      "9.67"
+     ],
+     "post_slots": [
+      "default_equation"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "archetype": {
+     "range": "OfferingArchetype",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.16",
+      "8.14",
+      "11.36"
+     ]
+    },
+    "selling_unit_types": {
+     "range": "UnitType",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "8.13"
+     ]
+    },
+    "default_equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.55",
+      "9.58"
+     ]
+    },
+    "connections": {
+     "range": "Connection",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "11.22"
+     ]
+    }
+   }
+  },
+  "Oracle": {
+   "identified": true,
+   "subclasses": [
+    "Oracle"
+   ],
+   "statements": [
+    "9.9"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "OrdinaryBillableInterface": {
+   "identified": false,
+   "subclasses": [
+    "OrdinaryBillableInterface"
+   ],
+   "statements": [
+    "9.11"
+   ],
+   "rules": [],
+   "slots": {
+    "versions": {
+     "range": "OrdinaryBillableInterfaceVersion",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.11"
+     ]
+    },
+    "effective_version": {
+     "range": "OrdinaryBillableInterfaceVersion",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.15"
+     ]
+    }
+   }
+  },
+  "OrdinaryBillableInterfaceVersion": {
+   "identified": true,
+   "subclasses": [
+    "OrdinaryBillableInterfaceVersion"
+   ],
+   "statements": [
+    "9.11"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.2",
+      "9.12"
+     ]
+    },
+    "offering_unit": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.50",
+      "9.54",
+      "9.51"
+     ]
+    },
+    "terms": {
+     "range": "InterfaceTerms",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.3",
+      "9.12"
+     ]
+    },
+    "billing_period": {
+     "range": "BillingPeriod",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.4",
+      "9.12"
+     ]
+    },
+    "valid_from": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.12"
+     ]
+    },
+    "valid_until": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.12"
+     ]
+    },
+    "sla": {
+     "range": "SLA",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.11"
+     ]
+    }
+   }
+  },
+  "OrdinaryOffering": {
+   "identified": true,
+   "subclasses": [
+    "Bundle",
+    "OrdinaryOffering"
+   ],
+   "statements": [
+    "8.7",
+    "8.12",
+    "9.7"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "10.27"
+     ],
+     "post_slots": [
+      "billable_interface"
+     ]
+    },
+    {
+     "statements": [
+      "8.2",
+      "8.5"
+     ],
+     "post_slots": [
+      "owner"
+     ]
+    }
+   ],
+   "slots": {
+    "taxonomy_type": {
+     "range": "OfferingTaxonomyType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.12"
+     ]
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.12",
+      "9.56",
+      "9.57"
+     ]
+    },
+    "equation_changes": {
+     "range": "EquationChange",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.57"
+     ]
+    },
+    "billable_interface": {
+     "range": "OrdinaryBillableInterface",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "9.2",
+      "9.7",
+      "9.16",
+      "9.11"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "owner": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.5",
+      "8.8"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.23"
+     ]
+    },
+    "external_sale_mark": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.9",
+      "8.10"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "allocation_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.17",
+      "19.18"
+     ]
+    },
+    "allocation_weight": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.19"
+     ]
+    }
+   }
+  },
+  "ParameterCoefficient": {
+   "identified": false,
+   "subclasses": [
+    "ParameterCoefficient"
+   ],
+   "statements": [
+    "9.27",
+    "9.52"
+   ],
+   "rules": [],
+   "slots": {
+    "parameter": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.27",
+      "9.52"
+     ]
+    },
+    "coefficient": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.27"
+     ]
+    }
+   }
+  },
+  "PlanFee": {
+   "identified": false,
+   "subclasses": [
+    "PlanFee"
+   ],
+   "statements": [
+    "9.26"
+   ],
+   "rules": [],
+   "slots": {
+    "plan": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.26"
+     ]
+    },
+    "fee": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.26"
+     ]
+    }
+   }
+  },
+  "PricingBand": {
+   "identified": false,
+   "subclasses": [
+    "PricingBand"
+   ],
+   "statements": [
+    "9.3",
+    "9.21"
+   ],
+   "rules": [],
+   "slots": {
+    "up_to": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.21"
+     ]
+    },
+    "rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.21"
+     ]
+    }
+   }
+  },
+  "ReferencedTransaction": {
+   "identified": false,
+   "subclasses": [
+    "ReferencedTransaction"
+   ],
+   "statements": [
+    "9.40",
+    "9.42"
+   ],
+   "rules": [],
+   "slots": {
+    "buyer": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.40"
+     ]
+    },
+    "purchase": {
+     "range": "Purchase",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.40",
+      "9.42"
+     ]
+    },
+    "seller_offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.40",
+      "11.10"
+     ]
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.40"
+     ]
+    },
+    "occurred_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.41"
+     ]
+    }
+   }
+  },
+  "Relation": {
+   "identified": false,
+   "subclasses": [
+    "Relation"
+   ],
+   "statements": [
+    "11.3",
+    "11.41"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "11.15"
+     ],
+     "post_slots": [
+      "relation_type",
+      "sense"
+     ]
+    },
+    {
+     "statements": [
+      "11.3",
+      "11.21"
+     ],
+     "post_slots": [
+      "target_need"
+     ]
+    },
+    {
+     "statements": [
+      "11.3"
+     ],
+     "post_slots": [
+      "target_offering"
+     ]
+    },
+    {
+     "statements": [
+      "11.21"
+     ],
+     "post_slots": [
+      "relation_type"
+     ]
+    },
+    {
+     "statements": [
+      "11.3"
+     ],
+     "post_slots": [
+      "relation_type"
+     ]
+    },
+    {
+     "statements": [
+      "11.12"
+     ],
+     "post_slots": [
+      "sense"
+     ]
+    },
+    {
+     "statements": [
+      "11.17"
+     ],
+     "post_slots": [
+      "relation_type"
+     ]
+    },
+    {
+     "statements": [
+      "11.9"
+     ],
+     "post_slots": [
+      "multiplicity"
+     ]
+    },
+    {
+     "statements": [
+      "11.17"
+     ],
+     "post_slots": [
+      "relation_type"
+     ]
+    }
+   ],
+   "slots": {
+    "relation_type": {
+     "range": "RelationType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.4",
+      "11.5"
+     ]
+    },
+    "source": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.3",
+      "11.7",
+      "11.8",
+      "11.9",
+      "11.10",
+      "11.20"
+     ]
+    },
+    "target_offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.3",
+      "11.7",
+      "11.8",
+      "11.9",
+      "11.10",
+      "11.11"
+     ]
+    },
+    "target_need": {
+     "range": "Need",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.3",
+      "11.21"
+     ]
+    },
+    "sense": {
+     "range": "Sense",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.12",
+      "11.17"
+     ]
+    },
+    "marked_required": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.15"
+     ]
+    },
+    "multiplicity": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.9",
+      "11.17"
+     ]
+    },
+    "start_date": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.41"
+     ]
+    },
+    "end_date": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.41"
+     ]
+    }
+   }
+  },
+  "RoleRate": {
+   "identified": false,
+   "subclasses": [
+    "RoleRate"
+   ],
+   "statements": [
+    "9.34"
+   ],
+   "rules": [],
+   "slots": {
+    "role": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.34"
+     ]
+    },
+    "rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.34"
+     ]
+    }
+   }
+  },
+  "SLA": {
+   "identified": false,
+   "subclasses": [
+    "SLA"
+   ],
+   "statements": [
+    "9.8"
+   ],
+   "rules": [],
+   "slots": {
+    "metrics": {
+     "range": "SLAMetric",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "9.8",
+      "9.11"
+     ]
+    }
+   }
+  },
+  "SLAMetric": {
+   "identified": false,
+   "subclasses": [
+    "SLAMetric"
+   ],
+   "statements": [
+    "9.8",
+    "9.9"
+   ],
+   "rules": [],
+   "slots": {
+    "metric": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.8"
+     ]
+    },
+    "level": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.8"
+     ]
+    },
+    "measurement_source": {
+     "range": "Oracle",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.9"
+     ]
+    }
+   }
+  },
+  "ScopePrice": {
+   "identified": false,
+   "subclasses": [
+    "ScopePrice"
+   ],
+   "statements": [
+    "9.35",
+    "9.52"
+   ],
+   "rules": [],
+   "slots": {
+    "scope": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.35",
+      "9.52"
+     ]
+    },
+    "price": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.35"
+     ]
+    }
+   }
+  },
+  "SharedServiceCharge": {
+   "identified": false,
+   "subclasses": [
+    "SharedServiceCharge"
+   ],
+   "statements": [
+    "10.13",
+    "10.20",
+    "10.21"
+   ],
+   "rules": [],
+   "slots": {
+    "offering": {
+     "range": "SharedServiceOffering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.21"
+     ]
+    },
+    "consuming_node": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.20",
+      "10.19"
+     ]
+    },
+    "payer": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.17",
+      "10.21",
+      "10.18"
+     ]
+    },
+    "period": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.13"
+     ]
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.10",
+      "10.11",
+      "10.12"
+     ]
+    }
+   }
+  },
+  "SharedServiceOffering": {
+   "identified": true,
+   "subclasses": [
+    "SharedServiceOffering"
+   ],
+   "statements": [
+    "10.1",
+    "10.7",
+    "10.8",
+    "10.9",
+    "10.13"
+   ],
+   "rules": [],
+   "slots": {
+    "payment_model": {
+     "range": "PaymentModel",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.9",
+      "10.15"
+     ]
+    },
+    "revenue_percent": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.10",
+      "10.14",
+      "10.16"
+     ]
+    },
+    "amount_per_employee": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.11",
+      "10.14",
+      "10.16"
+     ]
+    },
+    "fixed_amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.12",
+      "10.14",
+      "10.16"
+     ]
+    },
+    "charge_period": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.13"
+     ]
+    },
+    "consuming_nodes": {
+     "range": "ConsumingNode",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "10.6",
+      "10.17"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "owner": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.2",
+      "8.5",
+      "10.5"
+     ]
+    },
+    "state": {
+     "range": "OfferingState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "10.23"
+     ]
+    },
+    "external_sale_mark": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "8.9",
+      "8.10"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "allocation_headcount": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.17",
+      "19.18"
+     ]
+    },
+    "allocation_weight": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.19"
+     ]
+    }
+   }
+  },
+  "SuppliedInput": {
+   "identified": false,
+   "subclasses": [
+    "SuppliedInput"
+   ],
+   "statements": [
+    "11.49"
+   ],
+   "rules": [],
+   "slots": {
+    "component": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.48"
+     ]
+    },
+    "quantity": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "11.49"
+     ]
+    }
+   }
+  },
+  "VolumeThreshold": {
+   "identified": false,
+   "subclasses": [
+    "VolumeThreshold"
+   ],
+   "statements": [
+    "9.22"
+   ],
+   "rules": [],
+   "slots": {
+    "threshold": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.22"
+     ]
+    },
+    "rate": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "9.22"
+     ]
+    }
+   }
+  },
+  "Cancellation": {
+   "identified": false,
+   "subclasses": [
+    "Cancellation"
+   ],
+   "statements": [
+    "12.17",
+    "12.18"
+   ],
+   "rules": [],
+   "slots": {
+    "at": {
+     "range": "datetime",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "reason": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "Contract": {
+   "identified": true,
+   "subclasses": [
+    "Contract",
+    "Investment",
+    "JointVenture",
+    "Purchase",
+    "RevenueSplit"
+   ],
+   "statements": [
+    "12.1",
+    "12.2"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "12.17",
+      "12.18"
+     ],
+     "post_slots": [
+      "state"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "parties": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "12.1",
+      "12.5",
+      "12.4"
+     ]
+    },
+    "state": {
+     "range": "ContractState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.6"
+     ]
+    },
+    "terms": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.3"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "milestones": {
+     "range": "Milestone",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "12.19"
+     ]
+    },
+    "cancellation": {
+     "range": "Cancellation",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "12.17",
+      "12.18"
+     ]
+    }
+   }
+  },
+  "Disbursement": {
+   "identified": true,
+   "subclasses": [
+    "Disbursement"
+   ],
+   "statements": [
+    "16.11",
+    "16.16"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "16.12"
+     ],
+     "post_slots": [
+      "periods",
+      "period_type"
+     ]
+    },
+    {
+     "statements": [
+      "16.16",
+      "16.17"
+     ],
+     "post_slots": [
+      "release_milestone"
+     ]
+    },
+    {
+     "statements": [
+      "16.16",
+      "16.17"
+     ],
+     "post_slots": [
+      "release_milestone"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "kind": {
+     "range": "DisbursementKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "periods": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "16.12"
+     ]
+    },
+    "period_type": {
+     "range": "PeriodType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "16.12"
+     ]
+    },
+    "investor_parts": {
+     "range": "InvestorPart",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "16.13"
+     ]
+    },
+    "release_date": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "16.16"
+     ]
+    },
+    "release_milestone": {
+     "range": "Milestone",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "16.16",
+      "16.17"
+     ]
+    }
+   }
+  },
+  "Investment": {
+   "identified": true,
+   "subclasses": [
+    "Investment"
+   ],
+   "statements": [
+    "16.1"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "16.6"
+     ],
+     "post_slots": [
+      "resulting_cap_table"
+     ]
+    }
+   ],
+   "slots": {
+    "investors": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "16.2"
+     ]
+    },
+    "investee": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "16.1",
+      "16.3"
+     ]
+    },
+    "resulting_cap_table": {
+     "range": "CapTableLine",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "16.6"
+     ]
+    },
+    "disbursements": {
+     "range": "Disbursement",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "16.11",
+      "16.15"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "parties": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "12.1",
+      "12.5",
+      "12.4"
+     ]
+    },
+    "state": {
+     "range": "ContractState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.14"
+     ]
+    },
+    "terms": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.3"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "milestones": {
+     "range": "Milestone",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "12.19"
+     ]
+    },
+    "cancellation": {
+     "range": "Cancellation",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "12.17",
+      "12.18"
+     ]
+    }
+   }
+  },
+  "InvestorPart": {
+   "identified": false,
+   "subclasses": [
+    "InvestorPart"
+   ],
+   "statements": [
+    "16.13"
+   ],
+   "rules": [],
+   "slots": {
+    "investor": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "basis_points": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "JointVenture": {
+   "identified": true,
+   "subclasses": [
+    "JointVenture"
+   ],
+   "statements": [
+    "14.12",
+    "15.8"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "14.12"
+     ],
+     "post_slots": [
+      "contract_node"
+     ]
+    },
+    {
+     "statements": [
+      "14.12",
+      "12.7"
+     ],
+     "post_slots": [
+      "contract_node"
+     ]
+    }
+   ],
+   "slots": {
+    "contract_node": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.12",
+      "15.1",
+      "15.2"
+     ]
+    },
+    "constructors": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "15.13"
+     ]
+    },
+    "unit_type": {
+     "range": "UnitType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "15.9"
+     ]
+    },
+    "parent": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "15.10"
+     ]
+    },
+    "cap_table_allocation": {
+     "range": "CapTableLine",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "15.14",
+      "15.15",
+      "15.16"
+     ]
+    },
+    "retains_revenue": {
+     "range": "boolean",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "15.20",
+      "15.21"
+     ]
+    },
+    "variant": {
+     "range": "JointVentureVariant",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.8"
+     ]
+    },
+    "sources": {
+     "range": "Wallet",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.2",
+      "14.30"
+     ]
+    },
+    "integral_source": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.30",
+      "14.31"
+     ]
+    },
+    "shares": {
+     "range": "Share",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "14.4"
+     ]
+    },
+    "tag_filter": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.18",
+      "14.21"
+     ]
+    },
+    "ends_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.9"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "parties": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "12.1",
+      "12.5",
+      "12.4"
+     ]
+    },
+    "state": {
+     "range": "ContractState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.13"
+     ]
+    },
+    "terms": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.3"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "milestones": {
+     "range": "Milestone",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "12.19"
+     ]
+    },
+    "cancellation": {
+     "range": "Cancellation",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "12.17",
+      "12.18"
+     ]
+    }
+   }
+  },
+  "Milestone": {
+   "identified": true,
+   "subclasses": [
+    "Milestone"
+   ],
+   "statements": [
+    "12.19",
+    "12.20",
+    "12.21"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "12.23",
+      "12.24"
+     ],
+     "post_slots": [
+      "accepted_at"
+     ]
+    },
+    {
+     "statements": [
+      "12.23",
+      "12.24"
+     ],
+     "post_slots": [
+      "accepted_at"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "condition": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.20"
+     ]
+    },
+    "state": {
+     "range": "MilestoneState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.22",
+      "12.23"
+     ]
+    },
+    "accepted_at": {
+     "range": "datetime",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.24"
+     ]
+    },
+    "effects": {
+     "range": "MilestoneEffect",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "16.20",
+      "16.21"
+     ]
+    },
+    "scope": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "13.9",
+      "13.10"
+     ]
+    }
+   }
+  },
+  "Purchase": {
+   "identified": true,
+   "subclasses": [
+    "Purchase"
+   ],
+   "statements": [
+    "13.1"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "13.9"
+     ],
+     "post_slots": [
+      "milestones"
+     ]
+    },
+    {
+     "statements": [
+      "13.9",
+      "13.10"
+     ],
+     "post_slots": [
+      "milestones"
+     ]
+    },
+    {
+     "statements": [
+      "13.12"
+     ],
+     "post_slots": [
+      "milestones"
+     ]
+    },
+    {
+     "statements": [
+      "16.23"
+     ],
+     "post_slots": [
+      "milestones"
+     ]
+    },
+    {
+     "statements": [
+      "12.12",
+      "12.17"
+     ],
+     "post_slots": [
+      "cancellation"
+     ]
+    }
+   ],
+   "slots": {
+    "buyer": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "13.2"
+     ]
+    },
+    "seller": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "13.3"
+     ]
+    },
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "13.1"
+     ]
+    },
+    "equation": {
+     "range": "BusinessEquation",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "13.9",
+      "13.12"
+     ]
+    },
+    "cost_reading": {
+     "range": "CostReading",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "18.3",
+      "18.4"
+     ]
+    },
+    "capex_mark": {
+     "range": "CapexMark",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "17.19"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "parties": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "12.1",
+      "12.5",
+      "12.4"
+     ]
+    },
+    "state": {
+     "range": "PurchaseState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.11",
+      "12.12"
+     ]
+    },
+    "terms": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.3"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "milestones": {
+     "range": "Milestone",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "12.19"
+     ]
+    },
+    "cancellation": {
+     "range": "Cancellation",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "12.17",
+      "12.18"
+     ]
+    }
+   }
+  },
+  "RevenueSplit": {
+   "identified": true,
+   "subclasses": [
+    "JointVenture",
+    "RevenueSplit"
+   ],
+   "statements": [
+    "14.2",
+    "14.4",
+    "14.8"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "14.34"
+     ],
+     "post_slots": [
+      "sources"
+     ]
+    },
+    {
+     "statements": [
+      "14.11"
+     ],
+     "post_slots": [
+      "ends_on"
+     ]
+    },
+    {
+     "statements": [
+      "14.8",
+      "15.13"
+     ],
+     "post_slots": [
+      "constructors"
+     ]
+    },
+    {
+     "statements": [
+      "16.22"
+     ],
+     "post_slots": [
+      "milestones"
+     ]
+    },
+    {
+     "statements": [
+      "14.2",
+      "14.30",
+      "14.31"
+     ],
+     "post_slots": [
+      "integral_source"
+     ]
+    },
+    {
+     "statements": [
+      "14.2",
+      "14.30",
+      "14.31"
+     ],
+     "post_slots": [
+      "integral_source"
+     ]
+    }
+   ],
+   "slots": {
+    "variant": {
+     "range": "RevenueSplitVariant",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.8"
+     ]
+    },
+    "sources": {
+     "range": "Wallet",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.2",
+      "14.30"
+     ]
+    },
+    "integral_source": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.30",
+      "14.31"
+     ]
+    },
+    "shares": {
+     "range": "Share",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "14.4"
+     ]
+    },
+    "tag_filter": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.18",
+      "14.21"
+     ]
+    },
+    "ends_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.9"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "parties": {
+     "range": "Node",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "12.1",
+      "12.5",
+      "12.4"
+     ]
+    },
+    "state": {
+     "range": "ContractState",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.13"
+     ]
+    },
+    "terms": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "12.3"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.14"
+     ]
+    },
+    "milestones": {
+     "range": "Milestone",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "12.19"
+     ]
+    },
+    "cancellation": {
+     "range": "Cancellation",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "12.17",
+      "12.18"
+     ]
+    }
+   }
+  },
+  "Share": {
+   "identified": false,
+   "subclasses": [
+    "Share"
+   ],
+   "statements": [
+    "14.4",
+    "14.2"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "14.2",
+      "14.7"
+     ],
+     "post_slots": [
+      "destination_node"
+     ]
+    },
+    {
+     "statements": [
+      "14.2",
+      "14.7"
+     ],
+     "post_slots": [
+      "destination_node"
+     ]
+    }
+   ],
+   "slots": {
+    "destination_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "destination_node": {
+     "range": "ExternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.2",
+      "14.7"
+     ]
+    },
+    "basis_points": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "CapTable": {
+   "identified": true,
+   "subclasses": [
+    "CapTable"
+   ],
+   "statements": [
+    "20.1",
+    "20.2",
+    "20.11"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "node": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "20.1",
+      "20.2"
+     ]
+    },
+    "lines": {
+     "range": "CapTableLine",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "20.3",
+      "20.5"
+     ]
+    },
+    "first_allocation": {
+     "range": "CapTableLine",
+     "multivalued": true,
+     "inlined": true,
+     "statements": [
+      "20.7",
+      "20.8",
+      "15.16"
+     ]
+    }
+   }
+  },
+  "CapTableLine": {
+   "identified": false,
+   "subclasses": [
+    "CapTableLine"
+   ],
+   "statements": [
+    "20.3",
+    "20.4"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "20.3",
+      "6.1"
+     ],
+     "post_slots": [
+      "holder_person"
+     ]
+    },
+    {
+     "statements": [
+      "20.3",
+      "6.1"
+     ],
+     "post_slots": [
+      "holder_person"
+     ]
+    }
+   ],
+   "slots": {
+    "holder_node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "20.3",
+      "6.1"
+     ]
+    },
+    "holder_person": {
+     "range": "PersonHolder",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "20.3"
+     ]
+    },
+    "basis_points": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "20.4"
+     ]
+    }
+   }
+  },
+  "CapexMark": {
+   "identified": false,
+   "subclasses": [
+    "CapexMark"
+   ],
+   "statements": [
+    "17.18",
+    "17.19",
+    "17.14",
+    "17.21"
+   ],
+   "rules": [],
+   "slots": {
+    "depreciation_years": {
+     "range": "integer",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.20"
+     ]
+    }
+   }
+  },
+  "CostReading": {
+   "identified": false,
+   "subclasses": [
+    "CostReading"
+   ],
+   "statements": [
+    "18.3",
+    "18.4",
+    "18.18"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "18.4"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    },
+    {
+     "statements": [
+      "18.4"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    }
+   ],
+   "slots": {
+    "kind": {
+     "range": "CostKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.3",
+      "18.18"
+     ]
+    },
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.4",
+      "18.5"
+     ]
+    }
+   }
+  },
+  "DirectCost": {
+   "identified": true,
+   "subclasses": [
+    "DirectCost"
+   ],
+   "statements": [
+    "17.15",
+    "17.16"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "17.10"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    },
+    {
+     "statements": [
+      "17.11"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.15",
+      "17.16"
+     ]
+    },
+    "kind": {
+     "range": "CostKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.9",
+      "17.10",
+      "17.11",
+      "17.12",
+      "17.13",
+      "17.14"
+     ]
+    },
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.10",
+      "17.12",
+      "17.11"
+     ]
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.1"
+     ]
+    },
+    "recorded_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "capex_mark": {
+     "range": "CapexMark",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "17.19"
+     ]
+    }
+   }
+  },
+  "DirectTransfer": {
+   "identified": true,
+   "subclasses": [
+    "DirectTransfer",
+    "Loan"
+   ],
+   "statements": [
+    "18.19",
+    "18.20",
+    "16.19",
+    "15.23",
+    "18.21"
+   ],
+   "rules": [],
+   "slots": {
+    "from_node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.19",
+      "18.21"
+     ]
+    },
+    "to_node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.19",
+      "18.21"
+     ]
+    },
+    "repays": {
+     "range": "Loan",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.25"
+     ]
+    },
+    "pays_interest_of": {
+     "range": "Loan",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.26"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "Loan": {
+   "identified": true,
+   "subclasses": [
+    "Loan"
+   ],
+   "statements": [
+    "18.21",
+    "18.23",
+    "18.24"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "18.22"
+     ],
+     "post_slots": [
+      "repays",
+      "pays_interest_of"
+     ]
+    }
+   ],
+   "slots": {
+    "repayment_date": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.23"
+     ]
+    },
+    "interest": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.24"
+     ]
+    },
+    "from_node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.21"
+     ]
+    },
+    "to_node": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.21"
+     ]
+    },
+    "repays": {
+     "range": "Loan",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.25"
+     ]
+    },
+    "pays_interest_of": {
+     "range": "Loan",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.26"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "ManualSale": {
+   "identified": true,
+   "subclasses": [
+    "ManualSale"
+   ],
+   "statements": [
+    "18.14",
+    "18.15",
+    "18.16"
+   ],
+   "rules": [],
+   "slots": {
+    "seller": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.14",
+      "18.17",
+      "13.3",
+      "18.16"
+     ]
+    },
+    "payer": {
+     "range": "Node",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.14"
+     ]
+    },
+    "cost_reading": {
+     "range": "CostReading",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "18.18"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.15"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "PAndL": {
+   "identified": false,
+   "subclasses": [
+    "PAndL"
+   ],
+   "statements": [
+    "19.1",
+    "19.2"
+   ],
+   "rules": [],
+   "slots": {}
+  },
+  "PAndLObjective": {
+   "identified": false,
+   "subclasses": [
+    "PAndLObjective"
+   ],
+   "statements": [
+    "19.29",
+    "19.31",
+    "19.32",
+    "19.33",
+    "3.6"
+   ],
+   "rules": [],
+   "slots": {
+    "unit_type": {
+     "range": "UnitType",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.29"
+     ]
+    },
+    "stage": {
+     "range": "NodeLifecycleStage",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.29"
+     ]
+    },
+    "margin": {
+     "range": "Margin",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.31"
+     ]
+    },
+    "percentage": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.31",
+      "19.32",
+      "19.33"
+     ]
+    }
+   }
+  },
+  "Payment": {
+   "identified": true,
+   "subclasses": [
+    "DirectTransfer",
+    "Loan",
+    "ManualSale",
+    "Payment",
+    "PurchasePayment",
+    "RoutedAmount"
+   ],
+   "statements": [
+    "17.3",
+    "18.8",
+    "14.13"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "PersonHolder": {
+   "identified": true,
+   "subclasses": [
+    "PersonHolder"
+   ],
+   "statements": [
+    "20.3"
+   ],
+   "rules": [],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    }
+   }
+  },
+  "PurchasePayment": {
+   "identified": true,
+   "subclasses": [
+    "PurchasePayment"
+   ],
+   "statements": [
+    "18.2",
+    "18.1",
+    "11.54"
+   ],
+   "rules": [],
+   "slots": {
+    "purchase": {
+     "range": "Purchase",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "18.1",
+      "18.2"
+     ]
+    },
+    "cost_reading": {
+     "range": "CostReading",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "18.6"
+     ]
+    },
+    "capex_mark": {
+     "range": "CapexMark",
+     "multivalued": false,
+     "inlined": true,
+     "statements": [
+      "18.7"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "18.8"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "RoutedAmount": {
+   "identified": true,
+   "subclasses": [
+    "RoutedAmount"
+   ],
+   "statements": [
+    "19.8",
+    "19.9",
+    "14.2",
+    "14.7"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "14.2",
+      "14.7",
+      "18.8"
+     ],
+     "post_slots": [
+      "to_node"
+     ]
+    },
+    {
+     "statements": [
+      "14.2",
+      "14.7",
+      "18.8"
+     ],
+     "post_slots": [
+      "to_node"
+     ]
+    }
+   ],
+   "slots": {
+    "revenue_split": {
+     "range": "RevenueSplit",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.2"
+     ]
+    },
+    "origin_offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.8"
+     ]
+    },
+    "to_node": {
+     "range": "ExternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.2",
+      "14.7",
+      "18.8"
+     ]
+    },
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "amount": {
+     "range": "decimal",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.3",
+      "17.1"
+     ]
+    },
+    "made_on": {
+     "range": "date",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "19.1"
+     ]
+    },
+    "from_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.2"
+     ]
+    },
+    "to_wallet": {
+     "range": "Wallet",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "14.2"
+     ]
+    },
+    "tags": {
+     "range": "string",
+     "multivalued": true,
+     "inlined": false,
+     "statements": [
+      "14.13",
+      "14.17"
+     ]
+    }
+   }
+  },
+  "UnitOfAccount": {
+   "identified": false,
+   "subclasses": [
+    "UnitOfAccount"
+   ],
+   "statements": [
+    "17.1"
+   ],
+   "rules": [],
+   "slots": {
+    "name": {
+     "range": "string",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.1"
+     ]
+    }
+   }
+  },
+  "Wallet": {
+   "identified": true,
+   "subclasses": [
+    "Wallet"
+   ],
+   "statements": [
+    "17.2",
+    "17.8"
+   ],
+   "rules": [
+    {
+     "statements": [
+      "17.2",
+      "17.5"
+     ],
+     "post_slots": [
+      "owner"
+     ]
+    },
+    {
+     "statements": [
+      "17.4",
+      "17.6"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    },
+    {
+     "statements": [
+      "17.2"
+     ],
+     "post_slots": [
+      "owner"
+     ]
+    },
+    {
+     "statements": [
+      "17.4",
+      "17.6"
+     ],
+     "post_slots": [
+      "offering"
+     ]
+    }
+   ],
+   "slots": {
+    "id": {
+     "range": "uriorcurie",
+     "multivalued": false,
+     "inlined": false,
+     "statements": []
+    },
+    "kind": {
+     "range": "WalletKind",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.4",
+      "17.6"
+     ]
+    },
+    "owner": {
+     "range": "InternalNode",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.2",
+      "17.5",
+      "17.7"
+     ]
+    },
+    "offering": {
+     "range": "Offering",
+     "multivalued": false,
+     "inlined": false,
+     "statements": [
+      "17.4",
+      "17.6"
+     ]
+    }
+   }
+  }
+ },
+ "coverage": {
+  "1.1": {
+   "status": "outside the model",
+   "note": "about O2A itself (schema description and `see_also`)"
+  },
+  "1.2": {
+   "status": "outside the model",
+   "note": "about O2A itself (schema description and `see_also`)"
+  },
+  "1.3": {
+   "status": "outside the model",
+   "note": "about O2A itself: software architecture, API, storage engine and user interface are left to the implementation, and the model has no slot for them"
+  },
+  "2.1": {
+   "status": "checked",
+   "note": "class `Configuration`, held by `Organization.configuration`: what the process decides; the process itself is an act over time"
+  },
+  "2.2": {
+   "status": "checked",
+   "note": "class `ConfigurationArtifact`: `kind` is the defined area, `state` the governance rules; `Configuration.artifacts`"
+  },
+  "2.3": {
+   "status": "outside the model",
+   "note": "about O2A itself: the schema holds rules and no organization's values, which sit in the example file"
+  },
+  "2.4": {
+   "status": "checked",
+   "note": "enum `ValueKind`, a closed list of three kinds (not attached to any slot yet)"
+  },
+  "2.5": {
+   "status": "outside the model",
+   "note": "definition (description of `AUTHORED`)"
+  },
+  "2.6": {
+   "status": "outside the model",
+   "note": "definition (description of `RECORDED`)"
+  },
+  "2.7": {
+   "status": "outside the model",
+   "note": "definition (description of `DERIVED`)"
+  },
+  "3.1": {
+   "status": "checked",
+   "note": "enum `ConfigurationArtifactKind`, a closed list of seven values; `ConfigurationArtifact.kind` (required, single-valued)"
+  },
+  "3.2": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_UNITYP`; its content, Unit Types and hierarchy permissions, is in class `UnitType`"
+  },
+  "3.3": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_UNILIF`; its content, Node Lifecycle Stages per Unit Type, is in class `NodeLifecycleStage`"
+  },
+  "3.4": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_CUSNED`; `ConfigurationArtifact.customer_types` and `ConfigurationArtifact.needs`"
+  },
+  "3.5": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_OFFTAX`; its content, Offering Taxonomy Types, is in class `OfferingTaxonomyType`"
+  },
+  "3.6": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_PLMGMT`; its content, P&L objectives, is in class `PAndLObjective`"
+  },
+  "3.7": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_SHRSVC` and its content, `ConfigurationArtifact.shared_service_defaults` (class `SharedServiceDefaults`: the optional defaults of the three payment parameters, 10.15), with a rule that no other kind of artifact holds it"
+  },
+  "3.8": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_GTMACC` and its content, `ConfigurationArtifact.external_offering_stages` (the stages at which Nodes may offer to external Nodes; each stage belongs to one Unit Type), with a rule that no other kind of artifact holds it"
+  },
+  "3.9": {
+   "status": "checked",
+   "note": "enum `ConfigurationGovernanceState`, a closed list of three values; `ConfigurationArtifact.state` (required, single-valued)"
+  },
+  "3.10": {
+   "status": "outside the model",
+   "note": "definition (description of `DRAFT`)"
+  },
+  "3.11": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`: what a Draft does not unlock lies in other artifacts"
+  },
+  "3.12": {
+   "status": "outside the model",
+   "note": "definition (description of `VALIDATED`)"
+  },
+  "3.13": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`: needs the history of states"
+  },
+  "3.14": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`: ties the states of different artifacts"
+  },
+  "3.15": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; the dependency is also in the descriptions of `CA_CUSNED` and `CA_UNITYP`"
+  },
+  "3.16": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; also in the description of `CA_OFFTAX`"
+  },
+  "3.17": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; also in the description of `CA_UNILIF`"
+  },
+  "3.18": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; also in the description of `CA_PLMGMT`; enum `EffectiveCAUNILIFBasis` names the two forms of the basis"
+  },
+  "3.19": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; also in the description of `CA_SHRSVC`"
+  },
+  "3.20": {
+   "status": "rendered, not checked",
+   "note": "comment in `ConfigurationArtifact`; also in the description of `CA_GTMACC` and in enum `EffectiveCAUNILIFBasis`"
+  },
+  "3.21": {
+   "status": "checked",
+   "note": "`ConfigurationArtifactKind.CA_UNILIF`; the stages and their Unit Type are in `NodeLifecycleStage.unit_type`"
+  },
+  "3.22": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: ties the Unit Types of CA-UNITYP to the stages of CA-UNILIF"
+  },
+  "3.23": {
+   "status": "outside the model",
+   "note": "permission: no rule requires a CA-UNILIF (`EffectiveCAUNILIFBasis.EXPLICIT`)"
+  },
+  "3.24": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: the implicit stage depends on the state of CA-UNITYP, and which stage it is stays open (`EffectiveCAUNILIFBasis.IMPLICIT`)"
+  },
+  "3.25": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: unlocking ties artifacts together"
+  },
+  "3.26": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: an explicit CA-UNILIF in Draft is an artifact in the list and an omitted one is absent, but what follows for unlocking ties artifacts together"
+  },
+  "3.27": {
+   "status": "outside the model",
+   "note": "about O2A itself: the premise behind Customer types and Needs"
+  },
+  "3.28": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "3.29": {
+   "status": "checked",
+   "note": "`ConfigurationArtifact.customer_types`, with a rule that no other kind of artifact holds them; class `CustomerType`"
+  },
+  "3.30": {
+   "status": "checked",
+   "note": "`ConfigurationArtifact.needs`, with a rule that no other kind of artifact holds them; class `Need`"
+  },
+  "3.31": {
+   "status": "checked",
+   "note": "`Need.customer_type` (optional, single-valued)"
+  },
+  "3.32": {
+   "status": "checked",
+   "note": "the slots and rules of 3.29 and 3.30; the reference from the Offering graph is with the classes of the page Offerings & Composition"
+  },
+  "3.33": {
+   "status": "outside the model",
+   "note": "about O2A itself: no slot holds an individual account, which is an external Node (class `ExternalNode`)"
+  },
+  "3.34": {
+   "status": "checked",
+   "note": "enum `MinimallyRequiredConfigurationBasis`, a closed list of four values (in OWL their kinds become its subclasses)"
+  },
+  "3.35": {
+   "status": "rendered, not checked",
+   "note": "`Organization.operational`; comment in `Configuration`: ties the states of four artifacts"
+  },
+  "3.36": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: ties objects of several pages and the order of events"
+  },
+  "3.37": {
+   "status": "rendered, not checked",
+   "note": "comment in `Configuration`: ties the artifact to shared-service Offerings"
+  },
+  "3.38": {
+   "status": "outside the model",
+   "note": "left to the implementation: whether access to external buyers needs governance is the organization's call"
+  },
+  "4.1": {
+   "status": "checked",
+   "note": "class `Node` (abstract: every Node is an `InternalNode` or an `ExternalNode`)"
+  },
+  "4.2": {
+   "status": "outside the model",
+   "note": "definition: an open list of what a Node can represent"
+  },
+  "4.3": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "4.4": {
+   "status": "checked",
+   "note": "`Node.employee_headcount` (optional, at least 0)"
+  },
+  "4.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `Node`: no attribute tells a natural person from an organizational group"
+  },
+  "4.6": {
+   "status": "checked",
+   "note": "`Organization.root` (required)"
+  },
+  "4.7": {
+   "status": "checked",
+   "note": "`Organization.root` (required, single-valued)"
+  },
+  "4.8": {
+   "status": "checked",
+   "note": "`Root` is_a `InternalNode`, which is_a `Node`"
+  },
+  "4.9": {
+   "status": "checked",
+   "note": "`Root`: `none_of` forbids `parent`; a Node without an explicit parent is a direct child of Root (`InternalNode.parent`)"
+  },
+  "4.10": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: `parent` is single-valued (a tree), but a cycle shows only in the whole tree"
+  },
+  "4.11": {
+   "status": "checked",
+   "note": "`Root`: `none_of` forbids `parent`"
+  },
+  "4.12": {
+   "status": "checked",
+   "note": "`InternalNode.parent` (optional; the default, a direct child of Root, is in its description)"
+  },
+  "4.13": {
+   "status": "checked",
+   "note": "classes `InternalNode` and `ExternalNode`, both is_a `Node`: the class of a Node says whether it is internal or external, with no separate flag"
+  },
+  "4.14": {
+   "status": "checked",
+   "note": "`ExternalNode` has no `parent` slot (closed class)"
+  },
+  "4.15": {
+   "status": "checked",
+   "note": "the range of `InternalNode.parent` is `InternalNode`"
+  },
+  "4.16": {
+   "status": "checked",
+   "note": "`Root` is_a `InternalNode`: Root is internal by its class"
+  },
+  "5.1": {
+   "status": "checked",
+   "note": "class `UnitType`"
+  },
+  "5.2": {
+   "status": "checked",
+   "note": "`InternalNode.unit_type` (required, single-valued)"
+  },
+  "5.3": {
+   "status": "checked",
+   "note": "`InternalNode.unit_type` (range `UnitType`, the Unit Types configured in CA-UNITYP)"
+  },
+  "5.4": {
+   "status": "checked",
+   "note": "`ExternalNode` has no `unit_type` slot (closed class)"
+  },
+  "5.5": {
+   "status": "checked",
+   "note": "`InternalNode.parent` (optional)"
+  },
+  "5.6": {
+   "status": "checked",
+   "note": "`HierarchyPermission.may_contain_children` (required)"
+  },
+  "5.7": {
+   "status": "checked",
+   "note": "`HierarchyPermission.may_have_parent` (required)"
+  },
+  "5.8": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: ties a parent link to the Parent's Unit Type"
+  },
+  "5.9": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: ties a parent link to the Node's own Unit Type"
+  },
+  "5.10": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: the same ties when Root is the Parent by default"
+  },
+  "5.11": {
+   "status": "checked",
+   "note": "enum `NodeArchetype`"
+  },
+  "5.12": {
+   "status": "checked",
+   "note": "`UnitType.node_archetype` (required, single-valued)"
+  },
+  "5.13": {
+   "status": "checked",
+   "note": "the archetype is read through `InternalNode.unit_type`; a Node has no archetype slot of its own"
+  },
+  "5.14": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "5.15": {
+   "status": "checked",
+   "note": "enum `NodeArchetype`, a closed list of five values"
+  },
+  "5.16": {
+   "status": "outside the model",
+   "note": "definition (description of `CORE`)"
+  },
+  "5.17": {
+   "status": "outside the model",
+   "note": "definition (description of `SUPPORTING`)"
+  },
+  "5.18": {
+   "status": "outside the model",
+   "note": "definition (description of `GENERIC`)"
+  },
+  "5.19": {
+   "status": "checked",
+   "note": "`NodeArchetype.UNSPECIFIED`; `UnitType.node_archetype` is required, so the fallback is explicit"
+  },
+  "5.20": {
+   "status": "outside the model",
+   "note": "definition: no rule depends on these four values"
+  },
+  "5.21": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "5.22": {
+   "status": "checked",
+   "note": "`CONTAINER` is a value of `NodeArchetype`; Parent is the relation `InternalNode.parent`"
+  },
+  "5.23": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: the limit itself is 5.24 and 5.25"
+  },
+  "5.24": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: ties the owner of an Offering to the archetype of its Unit Type"
+  },
+  "5.25": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: ties a Purchase role to the archetype of the seller's Unit Type"
+  },
+  "5.26": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "6.1": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "6.2": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "6.3": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "6.4": {
+   "status": "checked",
+   "note": "`ExternalNode.customer_type` (optional, single-valued)"
+  },
+  "6.5": {
+   "status": "checked",
+   "note": "`ExternalBuyer.customer_type` (required); that the external buyer of a Purchase is recorded as an `ExternalBuyer` is a comment in `ExternalBuyer`"
+  },
+  "6.6": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "6.7": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "6.8": {
+   "status": "rendered, not checked",
+   "note": "comment in `CustomerType`: removal is an act over time"
+  },
+  "7.1": {
+   "status": "rendered, not checked",
+   "note": "comment in `Root`: needs the history of the organization"
+  },
+  "7.2": {
+   "status": "checked",
+   "note": "`Root.unit_type` (required, from `InternalNode`)"
+  },
+  "7.3": {
+   "status": "checked",
+   "note": "`Root`: `none_of` forbids `terminated`, which is written only when true (a rule in the merged model)"
+  },
+  "7.4": {
+   "status": "checked",
+   "note": "`InternalNode.lifecycle_stage` (required, single-valued)"
+  },
+  "7.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `InternalNode`: ties two references of the Node"
+  },
+  "7.6": {
+   "status": "checked",
+   "note": "`NodeLifecycleStage`: a free `name` and its `unit_type`, with no enum, no order and no transitions"
+  },
+  "7.7": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "7.8": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "7.9": {
+   "status": "outside the model",
+   "note": "permission: ownership and investment do not depend on the hierarchy"
+  },
+  "8.1": {
+   "status": "checked",
+   "note": "`Offering` (abstract; every Offering is an `OrdinaryOffering`, a `SharedServiceOffering` or an `ExternalOffering`)"
+  },
+  "8.2": {
+   "status": "checked",
+   "note": "`Offering.owner`; required on `SharedServiceOffering` and `ExternalOffering`; a `Bundle` names none (11.29)"
+  },
+  "8.3": {
+   "status": "outside the model",
+   "note": "permission (the link is an Addresses `Relation`, 11.21)"
+  },
+  "8.4": {
+   "status": "outside the model",
+   "note": "permission (no Addresses `Relation` is required)"
+  },
+  "8.5": {
+   "status": "checked",
+   "note": "`OrdinaryOffering.owner` has range `InternalNode`, with `Bundle` excepted by its own rule (11.29); that the owner is eligible (its Unit Type listed in the taxonomy, 8.13; Container Unit Types, 5.24): `OrdinaryOffering` comments, checked by the kit's check.py"
+  },
+  "8.6": {
+   "status": "checked",
+   "note": "`ExternalOffering`, `owner` required; that the owner is external: comments"
+  },
+  "8.7": {
+   "status": "checked",
+   "note": "`OrdinaryOffering`, sibling of `SharedServiceOffering` and `ExternalOffering` under the abstract `Offering`"
+  },
+  "8.8": {
+   "status": "checked",
+   "note": "`OrdinaryOffering.owner` has range `InternalNode`, so an external Node owns no ordinary Offering"
+  },
+  "8.9": {
+   "status": "checked",
+   "note": "`Offering.external_sale_mark`"
+  },
+  "8.10": {
+   "status": "checked",
+   "note": "`Offering.external_sale_mark` is a flag apart from the class of the Offering and of its owner"
+  },
+  "8.11": {
+   "status": "checked",
+   "note": "`OfferingTaxonomyType`"
+  },
+  "8.12": {
+   "status": "checked",
+   "note": "`OrdinaryOffering.taxonomy_type`, `OrdinaryOffering.equation` (both required)"
+  },
+  "8.13": {
+   "status": "checked",
+   "note": "`OfferingTaxonomyType.selling_unit_types` (optional: Root's Unit Type need not be listed); that an owner's Unit Type is listed: comments"
+  },
+  "8.14": {
+   "status": "checked",
+   "note": "enum `OfferingArchetype`; `OfferingTaxonomyType.archetype` optional"
+  },
+  "8.15": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` (default_equation) and `ExternalOffering` (equation); suggested defaults only in the descriptions of `OfferingArchetype`"
+  },
+  "8.16": {
+   "status": "checked",
+   "note": "`OfferingTaxonomyType.archetype` (optional, one value)"
+  },
+  "8.17": {
+   "status": "checked",
+   "note": "no rule applies without an archetype (`OfferingTaxonomyType`)"
+  },
+  "9.1": {
+   "status": "checked",
+   "note": "enum `BusinessEquation`"
+  },
+  "9.2": {
+   "status": "checked",
+   "note": "`BillableInterface`, held by its Offering; `BillableInterfaceVersion.equation` (one), `.terms`"
+  },
+  "9.3": {
+   "status": "checked",
+   "note": "`InterfaceTerms`"
+  },
+  "9.4": {
+   "status": "checked",
+   "note": "`BillableInterfaceVersion.billing_period` (required)"
+  },
+  "9.5": {
+   "status": "checked",
+   "note": "enum `BillingPeriod`"
+  },
+  "9.6": {
+   "status": "rendered, not checked",
+   "note": "`BillableInterface` comments (a computed amount)"
+  },
+  "9.7": {
+   "status": "checked",
+   "note": "`OrdinaryOffering` has no price, fee, rate, tier or SLA slot (closed class); they are on `BillableInterfaceVersion`"
+  },
+  "9.8": {
+   "status": "checked",
+   "note": "`SLA` (at least one metric), `SLAMetric` (metric, level, measurement_source), `BillableInterfaceVersion.sla`"
+  },
+  "9.9": {
+   "status": "checked",
+   "note": "`Oracle`; `SLAMetric.measurement_source`; `Measurement.oracle`"
+  },
+  "9.10": {
+   "status": "checked",
+   "note": "`Measurement` (oracle and value required)"
+  },
+  "9.11": {
+   "status": "checked",
+   "note": "class `OrdinaryBillableInterface`, whose versions are `OrdinaryBillableInterfaceVersion` with `sla` required; `OrdinaryOffering.billable_interface` uses it"
+  },
+  "9.12": {
+   "status": "checked",
+   "note": "`BillableInterfaceVersion`: equation, terms, billing_period, valid_from required; valid_until, sla"
+  },
+  "9.13": {
+   "status": "rendered, not checked",
+   "note": "`BillableInterfaceVersion` comments (history of versions)"
+  },
+  "9.14": {
+   "status": "checked",
+   "note": "equation, offering_unit, terms, billing_period and sla are slots of `BillableInterfaceVersion` only"
+  },
+  "9.15": {
+   "status": "checked",
+   "note": "`BillableInterface.effective_version` (one value); that it is one of the versions: comments"
+  },
+  "9.16": {
+   "status": "checked",
+   "note": "`OrdinaryOffering.billable_interface` (one value)"
+  },
+  "9.17": {
+   "status": "checked",
+   "note": "enum `BusinessEquation` (fourteen values, closed), enum `Family` (six)"
+  },
+  "9.18": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "9.19": {
+   "status": "checked",
+   "note": "`Family.METERED_USAGE`; its three equations name the family"
+  },
+  "9.20": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `unit_rate`"
+  },
+  "9.21": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameters `pricing_bands` (`PricingBand`), `excess_rate`"
+  },
+  "9.22": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `volume_thresholds` (`VolumeThreshold`)"
+  },
+  "9.23": {
+   "status": "checked",
+   "note": "`Family.ACCESS_PER_PERIOD`; its four equations name the family"
+  },
+  "9.24": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `fixed_fee`"
+  },
+  "9.25": {
+   "status": "checked",
+   "note": "rule of `BillableInterfaceVersion` (Per seat: terms.seat_count_basis), enum `SeatCountBasis`; parameter `seat_rate`; the formula: `InterfaceTerms` comments"
+  },
+  "9.26": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `plans` (`PlanFee`)"
+  },
+  "9.27": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameters `base_amount`, `parameters` (`ParameterCoefficient`)"
+  },
+  "9.28": {
+   "status": "checked",
+   "note": "`Family.HYBRID`; Two part tariff names the family"
+  },
+  "9.29": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameters `fixed_fee`, `unit_rate`"
+  },
+  "9.30": {
+   "status": "checked",
+   "note": "`Family.COST_BASED`; Cost pass through names the family"
+  },
+  "9.31": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `markup_percent`"
+  },
+  "9.32": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `markup_percent`"
+  },
+  "9.33": {
+   "status": "checked",
+   "note": "`Family.WORK_AND_DELIVERY`; its three equations name the family"
+  },
+  "9.34": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameters `role_rates` (`RoleRate`), `markup_percent`"
+  },
+  "9.35": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `scopes` (`ScopePrice`)"
+  },
+  "9.36": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameters `outcome`, `price_per_outcome`"
+  },
+  "9.37": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; `Measurement.measures` names the outcome"
+  },
+  "9.38": {
+   "status": "checked",
+   "note": "`Family.INTERMEDIATION`; its two equations name the family"
+  },
+  "9.39": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "9.40": {
+   "status": "checked",
+   "note": "`ReferencedTransaction` (buyer, purchase, seller_offering, amount required)"
+  },
+  "9.41": {
+   "status": "rendered, not checked",
+   "note": "`ReferencedTransaction` comments (`occurred_on` holds the time)"
+  },
+  "9.42": {
+   "status": "checked",
+   "note": "`ReferencedTransaction.purchase` (one, required); counted only once: comments"
+  },
+  "9.43": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `fee_per_transaction`"
+  },
+  "9.44": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; parameter `take_percent`"
+  },
+  "9.45": {
+   "status": "checked",
+   "note": "rule of `BillableInterfaceVersion` (Percentage take: terms.take_application), enum `TakeApplication`"
+  },
+  "9.46": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments; the two options in enum `TakeApplication`"
+  },
+  "9.47": {
+   "status": "rendered, not checked",
+   "note": "`ReferencedTransaction` comments"
+  },
+  "9.48": {
+   "status": "rendered, not checked",
+   "note": "`ReferencedTransaction` comments"
+  },
+  "9.49": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "9.50": {
+   "status": "checked",
+   "note": "`BillableInterfaceVersion.offering_unit`"
+  },
+  "9.51": {
+   "status": "checked",
+   "note": "rule of `BillableInterfaceVersion`"
+  },
+  "9.52": {
+   "status": "checked",
+   "note": "three rules of `BillableInterfaceVersion` (terms.scopes, terms.outcome, terms.parameters)"
+  },
+  "9.53": {
+   "status": "rendered, not checked",
+   "note": "`InterfaceTerms` comments"
+  },
+  "9.54": {
+   "status": "checked",
+   "note": "`offering_unit` is a string of `BillableInterfaceVersion`, apart from the class `UnitType`"
+  },
+  "9.55": {
+   "status": "checked",
+   "note": "`OfferingTaxonomyType.default_equation` (required) and the nine rules on it"
+  },
+  "9.56": {
+   "status": "rendered, not checked",
+   "note": "`OrdinaryOffering` comments"
+  },
+  "9.57": {
+   "status": "checked",
+   "note": "`EquationChange` (five required slots), `OrdinaryOffering.equation_changes`; within the permitted set: comments"
+  },
+  "9.58": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "9.59": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.PROFESSIONAL_SERVICE`"
+  },
+  "9.60": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.MANAGED_SERVICE`"
+  },
+  "9.61": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.INFRASTRUCTURE_CAPACITY`"
+  },
+  "9.62": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.BUILDING_BLOCK`"
+  },
+  "9.63": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.ENABLING_PLATFORM`"
+  },
+  "9.64": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.APPLICATION`"
+  },
+  "9.65": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.API_TOKEN_METERED`"
+  },
+  "9.66": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.DATA_PRODUCT`"
+  },
+  "9.67": {
+   "status": "checked",
+   "note": "rules of `OfferingTaxonomyType` and `ExternalOffering`; `OfferingArchetype.BROKER_MARKETPLACE`"
+  },
+  "10.1": {
+   "status": "checked",
+   "note": "`SharedServiceOffering`"
+  },
+  "10.2": {
+   "status": "checked",
+   "note": "`SharedServiceOffering.owner` (required)"
+  },
+  "10.3": {
+   "status": "checked",
+   "note": "`UnitType.may_provide_shared_services` (required)"
+  },
+  "10.4": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments"
+  },
+  "10.5": {
+   "status": "checked",
+   "note": "`SharedServiceOffering.owner` has range `InternalNode`"
+  },
+  "10.6": {
+   "status": "checked",
+   "note": "`ConsumingNode`, `SharedServiceOffering.consuming_nodes`"
+  },
+  "10.7": {
+   "status": "checked",
+   "note": "`SharedServiceOffering` has no taxonomy_type, archetype, equation or billable_interface (closed class)"
+  },
+  "10.8": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments"
+  },
+  "10.9": {
+   "status": "checked",
+   "note": "`SharedServiceOffering.payment_model` (required), enum `PaymentModel`"
+  },
+  "10.10": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments; parameter `revenue_percent`"
+  },
+  "10.11": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments; parameter `amount_per_employee`"
+  },
+  "10.12": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments; parameter `fixed_amount`"
+  },
+  "10.13": {
+   "status": "checked",
+   "note": "`SharedServiceOffering.charge_period` (required); `SharedServiceCharge.period`"
+  },
+  "10.14": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments"
+  },
+  "10.15": {
+   "status": "checked",
+   "note": "`SharedServiceOffering.payment_model` required, with no default; the defaults are `ConfigurationArtifact.shared_service_defaults`, which names no payment model"
+  },
+  "10.16": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceOffering` comments"
+  },
+  "10.17": {
+   "status": "checked",
+   "note": "`ConsumingNode.payer` (required), enum `PayerKind`"
+  },
+  "10.18": {
+   "status": "checked",
+   "note": "`ConsumingNode.node`, `SharedServiceCharge.consuming_node` and `SharedServiceCharge.payer` have range `InternalNode`"
+  },
+  "10.19": {
+   "status": "rendered, not checked",
+   "note": "`ConsumingNode` comments"
+  },
+  "10.20": {
+   "status": "checked",
+   "note": "`SharedServiceCharge.consuming_node` (required)"
+  },
+  "10.21": {
+   "status": "rendered, not checked",
+   "note": "`SharedServiceCharge` comments"
+  },
+  "10.22": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "10.23": {
+   "status": "checked",
+   "note": "enum `OfferingState`, `Offering.state` (required)"
+  },
+  "10.24": {
+   "status": "rendered, not checked",
+   "note": "`Offering` comments (history of states)"
+  },
+  "10.25": {
+   "status": "rendered, not checked",
+   "note": "`Offering` comments (history of states)"
+  },
+  "10.26": {
+   "status": "rendered, not checked",
+   "note": "`OrdinaryOffering` comments"
+  },
+  "10.27": {
+   "status": "checked",
+   "note": "rules of `OrdinaryOffering` and `ExternalOffering` (Active: billable_interface), `BillableInterface.versions` (at least one)"
+  },
+  "10.28": {
+   "status": "rendered, not checked",
+   "note": "`Offering` comments"
+  },
+  "10.29": {
+   "status": "rendered, not checked",
+   "note": "`Offering` comments (history)"
+  },
+  "10.30": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "10.31": {
+   "status": "checked",
+   "note": "`ExternalOffering.billable_interface`; `BillableInterfaceVersion.sla` optional"
+  },
+  "10.32": {
+   "status": "checked",
+   "note": "`ExternalOffering.archetype`, `.equation` (required) and nine rules"
+  },
+  "10.33": {
+   "status": "checked",
+   "note": "`ExternalOffering` has no taxonomy_type (closed class)"
+  },
+  "11.1": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "11.2": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "11.3": {
+   "status": "checked",
+   "note": "`Relation` (relation_type, source, target_offering, target_need) and four rules"
+  },
+  "11.4": {
+   "status": "checked",
+   "note": "enum `RelationType` (eight values, closed)"
+  },
+  "11.5": {
+   "status": "checked",
+   "note": "enum `Plane` (five values); each `RelationType` value names its plane"
+  },
+  "11.6": {
+   "status": "checked",
+   "note": "`RelationType` values DEPENDS_ON, COMPOSES_INTO, INSTANCE_OF, AGGREGATES"
+  },
+  "11.7": {
+   "status": "checked",
+   "note": "`Relation.source`, `.target_offering`; `RelationType.DEPENDS_ON`"
+  },
+  "11.8": {
+   "status": "checked",
+   "note": "`RelationType.COMPOSES_INTO`, `Bundle.components`; that the target is a Bundle: `Relation` comments"
+  },
+  "11.9": {
+   "status": "checked",
+   "note": "`Relation.multiplicity` (at least 1) and the rule of Instance Of"
+  },
+  "11.10": {
+   "status": "checked",
+   "note": "`RelationType.AGGREGATES`; `Relation.source`, `.target_offering`"
+  },
+  "11.11": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "11.12": {
+   "status": "checked",
+   "note": "rule of `Relation` (Depends On: sense), enum `Sense`"
+  },
+  "11.13": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "11.14": {
+   "status": "rendered, not checked",
+   "note": "`Relation` comments"
+  },
+  "11.15": {
+   "status": "checked",
+   "note": "`Relation.marked_required`, written only when true; rule in `Relation`: only a prerequisite can be marked required"
+  },
+  "11.16": {
+   "status": "rendered, not checked",
+   "note": "`Offering` comments"
+  },
+  "11.17": {
+   "status": "checked",
+   "note": "two rules of `Relation` (a sense only with Depends On, a multiplicity only with Instance Of)"
+  },
+  "11.18": {
+   "status": "checked",
+   "note": "`RelationType.SUBSTITUTABLE`, `Plane.ALTERNATIVE`"
+  },
+  "11.19": {
+   "status": "checked",
+   "note": "`RelationType.COMPLEMENTS`, `Plane.COMMERCIAL`"
+  },
+  "11.20": {
+   "status": "checked",
+   "note": "`RelationType.REPLACES`, `Plane.LIFECYCLE`"
+  },
+  "11.21": {
+   "status": "checked",
+   "note": "`RelationType.ADDRESSES`, `Plane.DEMAND`; rules: only Addresses has a target_need"
+  },
+  "11.22": {
+   "status": "checked",
+   "note": "`Connection` (relation_type required; other_end_type, sense, marked_required) and its rule"
+  },
+  "11.23": {
+   "status": "checked",
+   "note": "`OfferingTaxonomy.types`"
+  },
+  "11.24": {
+   "status": "rendered, not checked",
+   "note": "`OfferingTaxonomyType` comments"
+  },
+  "11.25": {
+   "status": "checked",
+   "note": "`Bundle` is_a `OrdinaryOffering` is_a `Offering`"
+  },
+  "11.26": {
+   "status": "checked",
+   "note": "`Bundle.components` (at least two)"
+  },
+  "11.27": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "11.28": {
+   "status": "checked",
+   "note": "`Bundle` inherits taxonomy_type and equation (required) and billable_interface"
+  },
+  "11.29": {
+   "status": "checked",
+   "note": "rule in `Bundle`: with its components, a Bundle names no `owner` (JSON Schema; SHACL and OWL do not run rules)"
+  },
+  "11.30": {
+   "status": "rendered, not checked",
+   "note": "`Bundle` comments"
+  },
+  "11.31": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "11.32": {
+   "status": "rendered, not checked",
+   "note": "`Bundle` comments"
+  },
+  "11.33": {
+   "status": "checked",
+   "note": "`OfferingArchetype.BUNDLE`, which no rule limits"
+  },
+  "11.34": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "11.35": {
+   "status": "checked",
+   "note": "`OfferingArchetype.BUNDLE` is a value only; components exist only on `Bundle`"
+  },
+  "11.36": {
+   "status": "outside the model",
+   "note": "permission"
+  },
+  "11.37": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "11.38": {
+   "status": "rendered, not checked",
+   "note": "`Bundle` comments"
+  },
+  "11.39": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "11.40": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "11.41": {
+   "status": "checked",
+   "note": "`Relation.start_date` (required), `.end_date`"
+  },
+  "11.42": {
+   "status": "rendered, not checked",
+   "note": "`Relation` comments (history)"
+  },
+  "11.43": {
+   "status": "rendered, not checked",
+   "note": "`Relation` comments"
+  },
+  "11.44": {
+   "status": "rendered, not checked",
+   "note": "`Bundle` comments"
+  },
+  "11.45": {
+   "status": "outside the model",
+   "note": "event over time"
+  },
+  "11.46": {
+   "status": "rendered, not checked",
+   "note": "`Bundle` comments"
+  },
+  "11.47": {
+   "status": "checked",
+   "note": "`ComposedCost` (offering, period, inputs as `SuppliedInput`); the calculation: comments"
+  },
+  "11.48": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.49": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.50": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.51": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.52": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.53": {
+   "status": "rendered, not checked",
+   "note": "`ComposedCost` comments"
+  },
+  "11.54": {
+   "status": "outside the model",
+   "note": "definition (realized cost is on the page Payments, equity and results)"
+  },
+  "11.55": {
+   "status": "outside the model",
+   "note": "definition"
+  },
+  "11.56": {
+   "status": "checked",
+   "note": "`NeedCoverage`"
+  },
+  "11.57": {
+   "status": "checked",
+   "note": "`NeedCoverage.reading_time` (required); its inputs are `Need` and the dated Addresses `Relation`"
+  },
+  "11.58": {
+   "status": "checked",
+   "note": "`NeedCoverageLine.result` (enum `CoverageResult`) and its two rules; `NeedCoverageLine.covering_offerings`, when written, names at least one Offering; whether an Addresses Relation holds at t: `NeedCoverage` comments"
+  },
+  "11.59": {
+   "status": "rendered, not checked",
+   "note": "`NeedCoverage` comments"
+  },
+  "11.60": {
+   "status": "checked",
+   "note": "`CoveringOffering.state`; that a Retired Offering still covers: `NeedCoverage` comments"
+  },
+  "11.61": {
+   "status": "rendered, not checked",
+   "note": "`NeedCoverage` and `ExternalOffering` comments"
+  },
+  "12.1": {
+   "status": "checked",
+   "note": "Contract, Contract.parties"
+  },
+  "12.2": {
+   "status": "checked",
+   "note": "Contract"
+  },
+  "12.3": {
+   "status": "checked",
+   "note": "Contract.terms"
+  },
+  "12.4": {
+   "status": "checked",
+   "note": "Contract.parties"
+  },
+  "12.5": {
+   "status": "checked",
+   "note": "Contract.parties"
+  },
+  "12.6": {
+   "status": "checked",
+   "note": "Contract.state"
+  },
+  "12.7": {
+   "status": "checked",
+   "note": "JointVenture (rule), ContractState"
+  },
+  "12.8": {
+   "status": "checked",
+   "note": "ContractState"
+  },
+  "12.9": {
+   "status": "checked",
+   "note": "ContractState"
+  },
+  "12.10": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "12.11": {
+   "status": "checked",
+   "note": "Purchase.state"
+  },
+  "12.12": {
+   "status": "checked",
+   "note": "Purchase.state, Purchase (rule)"
+  },
+  "12.13": {
+   "status": "checked",
+   "note": "RevenueSplit.state"
+  },
+  "12.14": {
+   "status": "checked",
+   "note": "Investment.state"
+  },
+  "12.15": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "12.16": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "12.17": {
+   "status": "checked",
+   "note": "Contract.cancellation, Contract (rule), Purchase (rule), Cancellation"
+  },
+  "12.18": {
+   "status": "checked",
+   "note": "Contract.cancellation, Contract (rule), Cancellation"
+  },
+  "12.19": {
+   "status": "checked",
+   "note": "Contract.milestones, Milestone"
+  },
+  "12.20": {
+   "status": "checked",
+   "note": "Milestone, Milestone.condition"
+  },
+  "12.21": {
+   "status": "checked",
+   "note": "Milestone"
+  },
+  "12.22": {
+   "status": "checked",
+   "note": "Milestone.state"
+  },
+  "12.23": {
+   "status": "checked",
+   "note": "Milestone.state, Milestone (rule)"
+  },
+  "12.24": {
+   "status": "checked",
+   "note": "Milestone.accepted_at, Milestone (rule)"
+  },
+  "13.1": {
+   "status": "checked",
+   "note": "Purchase, Purchase.offering"
+  },
+  "13.2": {
+   "status": "checked",
+   "note": "Purchase.buyer"
+  },
+  "13.3": {
+   "status": "checked",
+   "note": "Purchase.seller"
+  },
+  "13.4": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "13.5": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "13.6": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "13.7": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "13.8": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "13.9": {
+   "status": "checked",
+   "note": "Purchase.equation, Purchase (rule), Milestone.scope"
+  },
+  "13.10": {
+   "status": "checked",
+   "note": "Purchase (rule), Milestone.scope"
+  },
+  "13.11": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "13.12": {
+   "status": "checked",
+   "note": "Purchase.equation, Purchase (rule)"
+  },
+  "14.1": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.2": {
+   "status": "checked",
+   "note": "Share, Share.destination_node, RevenueSplit, RevenueSplit.sources"
+  },
+  "14.3": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.4": {
+   "status": "checked",
+   "note": "Share, RevenueSplit, RevenueSplit.shares"
+  },
+  "14.5": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.6": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.7": {
+   "status": "checked",
+   "note": "Share.destination_node"
+  },
+  "14.8": {
+   "status": "checked",
+   "note": "RevenueSplit, RevenueSplit.variant, RevenueSplit (rule)"
+  },
+  "14.9": {
+   "status": "checked",
+   "note": "RevenueSplit.ends_on"
+  },
+  "14.10": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.11": {
+   "status": "checked",
+   "note": "RevenueSplit (rule)"
+  },
+  "14.12": {
+   "status": "checked",
+   "note": "JointVenture, JointVenture.contract_node, JointVenture (rule)"
+  },
+  "14.13": {
+   "status": "checked",
+   "note": "Contract.tags"
+  },
+  "14.14": {
+   "status": "checked",
+   "note": "Contract.tags"
+  },
+  "14.15": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.16": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.17": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.18": {
+   "status": "checked",
+   "note": "RevenueSplit.tag_filter"
+  },
+  "14.19": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.20": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.21": {
+   "status": "checked",
+   "note": "RevenueSplit.tag_filter"
+  },
+  "14.22": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.23": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.24": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.25": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.26": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.27": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.28": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.29": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.30": {
+   "status": "checked",
+   "note": "RevenueSplit.sources, RevenueSplit.integral_source"
+  },
+  "14.31": {
+   "status": "checked",
+   "note": "RevenueSplit.integral_source"
+  },
+  "14.32": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "14.33": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "14.34": {
+   "status": "checked",
+   "note": "RevenueSplit (rule)"
+  },
+  "15.1": {
+   "status": "checked",
+   "note": "JointVenture.contract_node"
+  },
+  "15.2": {
+   "status": "checked",
+   "note": "JointVenture.contract_node"
+  },
+  "15.3": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.4": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.5": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.6": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.7": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.8": {
+   "status": "checked",
+   "note": "JointVenture"
+  },
+  "15.9": {
+   "status": "checked",
+   "note": "JointVenture.unit_type"
+  },
+  "15.10": {
+   "status": "checked",
+   "note": "JointVenture.parent"
+  },
+  "15.11": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.12": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.13": {
+   "status": "checked",
+   "note": "RevenueSplit (rule), JointVenture.constructors"
+  },
+  "15.14": {
+   "status": "checked",
+   "note": "JointVenture.cap_table_allocation"
+  },
+  "15.15": {
+   "status": "checked",
+   "note": "JointVenture.cap_table_allocation"
+  },
+  "15.16": {
+   "status": "checked",
+   "note": "JointVenture.cap_table_allocation"
+  },
+  "15.17": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.18": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.19": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.20": {
+   "status": "checked",
+   "note": "JointVenture.retains_revenue"
+  },
+  "15.21": {
+   "status": "checked",
+   "note": "JointVenture.retains_revenue"
+  },
+  "15.22": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.23": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.24": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "15.25": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "15.26": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.1": {
+   "status": "checked",
+   "note": "Investment, Investment.investee"
+  },
+  "16.2": {
+   "status": "checked",
+   "note": "Investment.investors"
+  },
+  "16.3": {
+   "status": "checked",
+   "note": "Investment.investee"
+  },
+  "16.4": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "16.5": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "16.6": {
+   "status": "checked",
+   "note": "Investment.resulting_cap_table, Investment (rule)"
+  },
+  "16.7": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.8": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.9": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.10": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.11": {
+   "status": "checked",
+   "note": "Investment.disbursements, Disbursement"
+  },
+  "16.12": {
+   "status": "checked",
+   "note": "Disbursement.periods, Disbursement.period_type, Disbursement (rule)"
+  },
+  "16.13": {
+   "status": "checked",
+   "note": "Disbursement.investor_parts, InvestorPart"
+  },
+  "16.14": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "16.15": {
+   "status": "checked",
+   "note": "Investment.disbursements"
+  },
+  "16.16": {
+   "status": "checked",
+   "note": "Disbursement, Disbursement.release_date, Disbursement.release_milestone"
+  },
+  "16.17": {
+   "status": "checked",
+   "note": "Disbursement.release_milestone"
+  },
+  "16.18": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.19": {
+   "status": "outside the model",
+   "note": "event over time, definition or permission"
+  },
+  "16.20": {
+   "status": "checked",
+   "note": "Milestone.effects"
+  },
+  "16.21": {
+   "status": "checked",
+   "note": "Milestone.effects"
+  },
+  "16.22": {
+   "status": "checked",
+   "note": "RevenueSplit (rule)"
+  },
+  "16.23": {
+   "status": "checked",
+   "note": "Purchase (rule)"
+  },
+  "16.24": {
+   "status": "rendered, not checked",
+   "note": "comments of the class"
+  },
+  "17.1": {
+   "status": "checked",
+   "note": "`Organization.unit_of_account` (required, single-valued); class `UnitOfAccount`"
+  },
+  "17.2": {
+   "status": "checked",
+   "note": "class `Wallet`; `Wallet.owner` has range `InternalNode`; rules in `Wallet`: a default or Offering Wallet names its `owner`, a Bundle Wallet names none"
+  },
+  "17.3": {
+   "status": "checked",
+   "note": "class `Payment` (`amount`, `from_wallet`, `to_wallet`); `any_of` on `PurchasePayment`, `DirectTransfer` and `Loan`; `to_wallet` required on `ManualSale`, `from_wallet` required on `RoutedAmount`"
+  },
+  "17.4": {
+   "status": "rendered, not checked",
+   "note": "comment in `Wallet`: one default Wallet per internal Node and one Offering Wallet per Offering tie different objects; a rule in `Wallet` makes an Offering Wallet name its `offering`"
+  },
+  "17.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `Wallet`: ties the owner of the Wallet to the owner of its Offering"
+  },
+  "17.6": {
+   "status": "checked",
+   "note": "`WalletKind.BUNDLE_WALLET`; rule in `Wallet`: a Bundle Wallet names its `offering`; that it is a Bundle is a comment in `Wallet`"
+  },
+  "17.7": {
+   "status": "checked",
+   "note": "`Wallet.owner` has range `InternalNode`, so no Wallet belongs to an external Node"
+  },
+  "17.8": {
+   "status": "outside the model",
+   "note": "permission (description of `Wallet`: the model records payments, not balances)"
+  },
+  "17.9": {
+   "status": "checked",
+   "note": "enum `CostKind` (`OFFERING_COGS`, `GENERAL_COGS`)"
+  },
+  "17.10": {
+   "status": "checked",
+   "note": "`CostKind.OFFERING_COGS`; rule in `DirectCost`: Offering COGS names its `offering`"
+  },
+  "17.11": {
+   "status": "checked",
+   "note": "`CostKind.GENERAL_COGS`; rule in `DirectCost`: General COGS names no `offering`; the general pool is a comment in `PAndL` (19.10)"
+  },
+  "17.12": {
+   "status": "checked",
+   "note": "`CostKind.FIXED_COST`; `DirectCost.offering` (optional); that the Offering is the Node's own is a comment in `DirectCost`"
+  },
+  "17.13": {
+   "status": "checked",
+   "note": "`DirectCost.kind` and `CostReading.kind` are single-valued"
+  },
+  "17.14": {
+   "status": "checked",
+   "note": "`CapexMark` is a mark apart from `kind`, which stays required"
+  },
+  "17.15": {
+   "status": "checked",
+   "note": "class `DirectCost`"
+  },
+  "17.16": {
+   "status": "checked",
+   "note": "`DirectCost.node` (required, single-valued)"
+  },
+  "17.17": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading of sales"
+  },
+  "17.18": {
+   "status": "outside the model",
+   "note": "definition (description of `CapexMark`)"
+  },
+  "17.19": {
+   "status": "checked",
+   "note": "`DirectCost.capex_mark`; `Purchase.capex_mark`; that only an internal Node marks is a comment in `CapexMark`"
+  },
+  "17.20": {
+   "status": "checked",
+   "note": "`CapexMark.depreciation_years` (optional, at least 1)"
+  },
+  "17.21": {
+   "status": "outside the model",
+   "note": "left to the implementation"
+  },
+  "17.22": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapexMark`: the parts in a period and their sum"
+  },
+  "18.1": {
+   "status": "rendered, not checked",
+   "note": "comment in `PurchasePayment`: ties `to_wallet` to the Offering of the Purchase"
+  },
+  "18.2": {
+   "status": "rendered, not checked",
+   "note": "comment in `PurchasePayment`: recorded once ties different records; the two readings are the comment 17.17 in `PAndL`"
+  },
+  "18.3": {
+   "status": "checked",
+   "note": "`Purchase.cost_reading` (optional, without it the cost is a Fixed Cost); class `CostReading`"
+  },
+  "18.4": {
+   "status": "checked",
+   "note": "`CostReading.offering` (optional, single-valued); rules in `CostReading`: an Offering COGS reading names one, a General COGS reading names none"
+  },
+  "18.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `CostReading`: ties the Offering to the buyer and to the Offering sold"
+  },
+  "18.6": {
+   "status": "checked",
+   "note": "`PurchasePayment.cost_reading`; that each payment records one and keeps it is a comment in `PurchasePayment`"
+  },
+  "18.7": {
+   "status": "checked",
+   "note": "`PurchasePayment.capex_mark`; that a later change does not rewrite it is a comment in `PurchasePayment`"
+  },
+  "18.8": {
+   "status": "checked",
+   "note": "`Payment.from_wallet` and `Payment.to_wallet`: the side of an external Node has none; `RoutedAmount.to_node`; the tie to the external Node is a comment in `Payment`"
+  },
+  "18.9": {
+   "status": "rendered, not checked",
+   "note": "comment in `Wallet`: ties Wallets and payments to an external Offering"
+  },
+  "18.10": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "18.11": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "18.12": {
+   "status": "rendered, not checked",
+   "note": "comment in `DirectCost`: recorded once ties different records"
+  },
+  "18.13": {
+   "status": "rendered, not checked",
+   "note": "comment in `DirectCost`: paid once ties different records"
+  },
+  "18.14": {
+   "status": "checked",
+   "note": "class `ManualSale`: `seller` and `payer` required, no slot for an Offering or a Contract (closed class); that the payer is another Node is a comment in `ManualSale`"
+  },
+  "18.15": {
+   "status": "checked",
+   "note": "`ManualSale.to_wallet` (required); that it is the seller's default Wallet is a comment in `ManualSale`"
+  },
+  "18.16": {
+   "status": "checked",
+   "note": "`ManualSale.seller`; a manual sale names no Offering"
+  },
+  "18.17": {
+   "status": "checked",
+   "note": "`ManualSale.seller` has range `InternalNode`"
+  },
+  "18.18": {
+   "status": "checked",
+   "note": "`ManualSale.cost_reading`, with no default; that an internal payer records it is a comment in `ManualSale`"
+  },
+  "18.19": {
+   "status": "checked",
+   "note": "class `DirectTransfer` (`from_node` and `to_node` required)"
+  },
+  "18.20": {
+   "status": "rendered, not checked",
+   "note": "comment in `DirectTransfer`: a reading rule"
+  },
+  "18.21": {
+   "status": "checked",
+   "note": "class `Loan`, is_a `DirectTransfer`: `from_node` is the lender, `to_node` the borrower"
+  },
+  "18.22": {
+   "status": "checked",
+   "note": "rule in `Loan`: a loan names no `repays` and no `pays_interest_of`; that a released disbursement or a payout is never a loan is a comment in `DirectTransfer`"
+  },
+  "18.23": {
+   "status": "checked",
+   "note": "`Loan.repayment_date` (optional)"
+  },
+  "18.24": {
+   "status": "checked",
+   "note": "`Loan.interest` (optional, at least 0)"
+  },
+  "18.25": {
+   "status": "checked",
+   "note": "`DirectTransfer.repays`; that it goes from the borrower to the lender is a comment in `DirectTransfer`"
+  },
+  "18.26": {
+   "status": "checked",
+   "note": "`DirectTransfer.pays_interest_of`; that it goes from the borrower to the lender is a comment in `DirectTransfer`"
+  },
+  "19.1": {
+   "status": "checked",
+   "note": "class `PAndL` (abstract); `Payment.made_on` and `DirectCost.recorded_on` (required) place every recorded value in a period"
+  },
+  "19.2": {
+   "status": "checked",
+   "note": "`PAndL` is abstract and no class records revenue, cost totals or margins"
+  },
+  "19.3": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "19.4": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "19.6": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "19.7": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.8": {
+   "status": "checked",
+   "note": "`RoutedAmount.origin_offering`; that it is present unless the amount comes from a manual sale is a comment in `RoutedAmount`"
+  },
+  "19.9": {
+   "status": "checked",
+   "note": "class `RoutedAmount`: routed amounts are recorded values"
+  },
+  "19.10": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: the division; the method is `InternalNode.allocation_method`"
+  },
+  "19.11": {
+   "status": "checked",
+   "note": "enum `AllocationMethod`, a closed list of four values"
+  },
+  "19.12": {
+   "status": "checked",
+   "note": "`InternalNode.allocation_method`, `ifabsent` Proportional to revenue"
+  },
+  "19.13": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a sum"
+  },
+  "19.14": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a reading rule"
+  },
+  "19.15": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.16": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.17": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula; the headcount is `Offering.allocation_headcount`"
+  },
+  "19.18": {
+   "status": "checked",
+   "note": "`Offering.allocation_headcount`, apart from the employee headcount of a Node (`Node.employee_headcount`)"
+  },
+  "19.19": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula and a sum; the weight is `Offering.allocation_weight` (0 to 10,000)"
+  },
+  "19.20": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.21": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.22": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.23": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.24": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.25": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.26": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.27": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.28": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndL`: a formula"
+  },
+  "19.29": {
+   "status": "checked",
+   "note": "class `PAndLObjective`: `unit_type` and `stage` required"
+  },
+  "19.30": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndLObjective`: at most one per pair ties different objects"
+  },
+  "19.31": {
+   "status": "checked",
+   "note": "`PAndLObjective.margin` (enum `Margin`, required) and `PAndLObjective.percentage` (required)"
+  },
+  "19.32": {
+   "status": "checked",
+   "note": "`PAndLObjective.percentage` has no bounds: zero, negative or positive"
+  },
+  "19.33": {
+   "status": "checked",
+   "note": "`PAndLObjective.percentage` has no default"
+  },
+  "19.34": {
+   "status": "rendered, not checked",
+   "note": "comment in `PAndLObjective`: a rule about the calculation"
+  },
+  "20.1": {
+   "status": "checked",
+   "note": "class `CapTable`, `CapTable.node` (required, range `InternalNode`)"
+  },
+  "20.2": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: one Cap Table per internal Node ties different objects; `CapTable.node` identifies the Node"
+  },
+  "20.3": {
+   "status": "checked",
+   "note": "`CapTableLine`: exactly one of `holder_node` and `holder_person`; class `PersonHolder`"
+  },
+  "20.4": {
+   "status": "checked",
+   "note": "`CapTableLine.basis_points` (0 to 10,000)"
+  },
+  "20.5": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: a sum"
+  },
+  "20.6": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: needs the history of the Cap Table"
+  },
+  "20.7": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: the state at creation is history; a first allocation that states otherwise is `CapTable.first_allocation`"
+  },
+  "20.8": {
+   "status": "checked",
+   "note": "`CapTable.first_allocation` (optional), with any holders"
+  },
+  "20.9": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: the state at creation is history"
+  },
+  "20.10": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: the model holds no history of equity changes"
+  },
+  "20.11": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: equity changes are not recorded"
+  },
+  "20.12": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: history, and ties a Cap Table to the Investments on its Node"
+  },
+  "20.13": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: an event, and ties holders to the parties of an Investment"
+  },
+  "20.14": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: history"
+  },
+  "20.15": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: ties Investments together"
+  },
+  "20.16": {
+   "status": "rendered, not checked",
+   "note": "comment in `CapTable`: history"
+  }
+ }
+}

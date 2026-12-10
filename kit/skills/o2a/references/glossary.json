@@ -1,0 +1,3605 @@
+{
+  "standard": "O2A, Open Organization Alliance",
+  "version": "1.0",
+  "released": "2026-12-10",
+  "license": "MIT, see LICENSE",
+  "note": "A reading aid: the ratified statements are O2A; the glossary helps to read them and adds no rules.",
+  "count": 215,
+  "terms": [
+    {
+      "term": "acceptance",
+      "also": [],
+      "definition": "The step that makes a Milestone Reached. Accepting a Milestone records the time of acceptance and does not change the state of its Contract.",
+      "statements": [
+        "12.24",
+        "12.23",
+        "12.22"
+      ],
+      "see_also": [
+        "Milestone",
+        "Reached",
+        "Pending",
+        "Contract"
+      ],
+      "link": "docs/14-glossary.md#g-acceptance"
+    },
+    {
+      "term": "accepted scope",
+      "also": [],
+      "definition": "For Fixed price per scope, a Reached Milestone of the Purchase. That Milestone names the scope.",
+      "statements": [
+        "13.10"
+      ],
+      "see_also": [
+        "Fixed price per scope",
+        "Reached",
+        "Milestone",
+        "Purchase"
+      ],
+      "link": "docs/14-glossary.md#g-accepted-scope"
+    },
+    {
+      "term": "Access per period",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for access over the period. Its equations are Flat subscription, Per seat, Plan and Parametric subscription.",
+      "statements": [
+        "9.23"
+      ],
+      "see_also": [
+        "family",
+        "Flat subscription",
+        "Per seat",
+        "Plan"
+      ],
+      "link": "docs/14-glossary.md#g-access-per-period"
+    },
+    {
+      "term": "Active",
+      "also": [],
+      "definition": "A Contract state that permits the concrete Contract's applicable effects. Active is also one of the four Offering states, and only Active Offerings accept new Purchases.",
+      "statements": [
+        "12.9",
+        "10.23",
+        "10.28"
+      ],
+      "see_also": [
+        "Contract",
+        "lifecycle state",
+        "Offering state",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-active"
+    },
+    {
+      "term": "Addresses",
+      "also": [],
+      "definition": "The Relation type that connects an Offering to a Need category. It belongs to the demand plane and is the only link between an Offering and a Need.",
+      "statements": [
+        "11.3",
+        "11.21"
+      ],
+      "see_also": [
+        "Relation type",
+        "Offering",
+        "Need",
+        "plane"
+      ],
+      "link": "docs/14-glossary.md#g-addresses"
+    },
+    {
+      "term": "Aggregates",
+      "also": [],
+      "definition": "A structural-plane Relation type. Each such Relation points from a seller Offering to the Offering of an intermediary.",
+      "statements": [
+        "11.10",
+        "11.6",
+        "11.4"
+      ],
+      "see_also": [
+        "Relation type",
+        "seller Offering",
+        "intermediary Offering",
+        "intermediary",
+        "plane"
+      ],
+      "link": "docs/14-glossary.md#g-aggregates"
+    },
+    {
+      "term": "allocation headcount",
+      "also": [],
+      "definition": "A headcount stated on an Offering and used only by the Proportional to headcount method. It is distinct from the employee headcount of a Node.",
+      "statements": [
+        "19.18",
+        "19.17"
+      ],
+      "see_also": [
+        "Offering",
+        "Proportional to headcount",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-allocation-headcount"
+    },
+    {
+      "term": "allocation method",
+      "also": [],
+      "definition": "The method by which a Node's general pool is divided among its Offerings when a P&L is read. O2A defines four: Proportional to revenue, Equal split, Proportional to headcount and Weighted.",
+      "statements": [
+        "19.10",
+        "19.11"
+      ],
+      "see_also": [
+        "general pool",
+        "Proportional to revenue",
+        "Equal split",
+        "Proportional to headcount",
+        "Weighted",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-allocation-method"
+    },
+    {
+      "term": "API token metered",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Unit based, Tiered usage, Volume usage and Two part tariff. Its suggested default is Unit based.",
+      "statements": [
+        "9.65",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Unit based",
+        "Tiered usage",
+        "Volume usage"
+      ],
+      "link": "docs/14-glossary.md#g-api-token-metered"
+    },
+    {
+      "term": "Application",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Per seat, Plan, Flat subscription and Cost pass through. Its suggested default is Per seat.",
+      "statements": [
+        "9.64",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Per seat",
+        "Plan",
+        "Flat subscription"
+      ],
+      "link": "docs/14-glossary.md#g-application"
+    },
+    {
+      "term": "authored value",
+      "also": [],
+      "definition": "A value that someone decides. Every value is authored, recorded or derived.",
+      "statements": [
+        "2.5",
+        "2.4"
+      ],
+      "see_also": [
+        "recorded value",
+        "derived value"
+      ],
+      "link": "docs/14-glossary.md#g-authored-value"
+    },
+    {
+      "term": "base dynamic",
+      "also": [
+        "base O2A dynamic"
+      ],
+      "definition": "Buying Offerings as inputs and reselling at an authored price. It uses Purchase contracts, costs tagged as COGS and the reseller's own price, and is not composition.",
+      "statements": [
+        "11.1",
+        "11.2"
+      ],
+      "see_also": [
+        "Offering",
+        "Purchase",
+        "COGS",
+        "authored value"
+      ],
+      "link": "docs/14-glossary.md#g-base-dynamic"
+    },
+    {
+      "term": "basis point",
+      "also": [],
+      "definition": "A basis point is one hundredth of a percentage point; 10,000 basis points equal 100 percent.",
+      "statements": [
+        "20.4"
+      ],
+      "see_also": [],
+      "link": "docs/14-glossary.md#g-basis-point"
+    },
+    {
+      "term": "Billable Interface",
+      "also": [],
+      "definition": "A versioned commercial definition that configures one business equation and its terms for one Offering. It maps its configured terms and one billing period's inputs to an amount.",
+      "statements": [
+        "9.2",
+        "9.6"
+      ],
+      "see_also": [
+        "business equation",
+        "Interface terms",
+        "Offering",
+        "billing period",
+        "SLA"
+      ],
+      "link": "docs/14-glossary.md#g-billable-interface"
+    },
+    {
+      "term": "billing period",
+      "also": [],
+      "definition": "The recurring interval for which a Billable Interface defines its charge: a month, quarter, half-year or year.",
+      "statements": [
+        "9.4",
+        "9.5"
+      ],
+      "see_also": [
+        "Billable Interface"
+      ],
+      "link": "docs/14-glossary.md#g-billing-period"
+    },
+    {
+      "term": "borrower",
+      "also": [],
+      "definition": "The Node that receives a Direct Transfer marked as a loan. It owes the amount of the loan to the lender, repays it and pays any interest. An external Node may act as a borrower.",
+      "statements": [
+        "18.21",
+        "18.23",
+        "18.24",
+        "6.1"
+      ],
+      "see_also": [
+        "loan",
+        "lender",
+        "repayment",
+        "interest",
+        "Direct Transfer",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-borrower"
+    },
+    {
+      "term": "bounded recurring stream",
+      "also": [
+        "stream"
+      ],
+      "definition": "A disbursement with a total amount, a number of periods and a period type: month, quarter, half-year or year. Released, it pays the total divided by the number of periods in each period, then ends.",
+      "statements": [
+        "16.12",
+        "16.18",
+        "16.11"
+      ],
+      "see_also": [
+        "disbursement",
+        "Investment"
+      ],
+      "link": "docs/14-glossary.md#g-bounded-recurring-stream"
+    },
+    {
+      "term": "Broker marketplace",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Percentage take and Transaction fee. Its suggested default is Percentage take.",
+      "statements": [
+        "9.67",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Percentage take",
+        "Transaction fee"
+      ],
+      "link": "docs/14-glossary.md#g-broker-marketplace"
+    },
+    {
+      "term": "Building block",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Unit based, Per seat and Tiered usage. Its suggested default is Unit based.",
+      "statements": [
+        "9.62",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Unit based",
+        "Per seat",
+        "Tiered usage"
+      ],
+      "link": "docs/14-glossary.md#g-building-block"
+    },
+    {
+      "term": "Bundle",
+      "also": [],
+      "definition": "An Offering that is a flat composition of at least two Offerings sold together as one unit. Flat means that its components are sold together, in one sale. A Bundle can be a component of another Bundle. It inherits the general Offering model and belongs to the organization.",
+      "statements": [
+        "11.26",
+        "11.27",
+        "11.25",
+        "11.29"
+      ],
+      "see_also": [
+        "Offering",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-bundle"
+    },
+    {
+      "term": "Bundle Linked Revenue Split",
+      "also": [
+        "Bundle Linked"
+      ],
+      "definition": "The variant of Revenue Split created with its Bundle. Its source is the organization-owned Bundle Wallet, its destinations are component Offering Wallets, and its validity follows its Bundle lifecycle.",
+      "statements": [
+        "14.10",
+        "14.8",
+        "14.11"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "Bundle",
+        "Bundle Wallet",
+        "Offering Wallet"
+      ],
+      "link": "docs/14-glossary.md#g-bundle-linked-revenue-split"
+    },
+    {
+      "term": "bundle Offering Archetype",
+      "also": [],
+      "definition": "The tenth Offering Archetype that O2A defines. It permits all fourteen business equations, suggests no default equation and creates no Bundle behavior.",
+      "statements": [
+        "11.33",
+        "11.35"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "default equation",
+        "Bundle"
+      ],
+      "link": "docs/14-glossary.md#g-bundle-offering-archetype"
+    },
+    {
+      "term": "Bundle Wallet",
+      "also": [],
+      "definition": "A Bundle Wallet is the Offering Wallet of a Bundle. The organization owns it.",
+      "statements": [
+        "17.6",
+        "17.2",
+        "14.10"
+      ],
+      "see_also": [
+        "Offering Wallet",
+        "Bundle",
+        "Wallet",
+        "Bundle Linked Revenue Split",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-bundle-wallet"
+    },
+    {
+      "term": "business equation",
+      "also": [
+        "equation"
+      ],
+      "definition": "A definition of how quantities, parameters and conditions determine the amount owed for an Offering. O2A defines exactly fourteen, grouped in six families.",
+      "statements": [
+        "9.1",
+        "9.17"
+      ],
+      "see_also": [
+        "Offering",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-business-equation"
+    },
+    {
+      "term": "buyer",
+      "also": [
+        "Purchase buyer"
+      ],
+      "definition": "The Node that buys an Offering through a Purchase.",
+      "statements": [
+        "13.2"
+      ],
+      "see_also": [
+        "Node",
+        "Offering",
+        "Purchase"
+      ],
+      "link": "docs/14-glossary.md#g-buyer"
+    },
+    {
+      "term": "CA-CUSNED",
+      "also": [
+        "Customers and Needs"
+      ],
+      "definition": "The Configuration Artifact, also called Customers and Needs, that defines an organization's customer-segment types and need categories: its Customer types and Needs.",
+      "statements": [
+        "3.4",
+        "3.29",
+        "3.30",
+        "3.32"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Customer type",
+        "Need"
+      ],
+      "link": "docs/14-glossary.md#g-ca-cusned"
+    },
+    {
+      "term": "CA-GTMACC",
+      "also": [
+        "Go-to-Market Access"
+      ],
+      "definition": "The Configuration Artifact, also called Go-to-Market Access, that governs which Unit Types may offer to external Nodes and at which Node Lifecycle Stages.",
+      "statements": [
+        "3.8",
+        "3.1",
+        "3.38"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Unit Type",
+        "external Node",
+        "Node Lifecycle Stage"
+      ],
+      "link": "docs/14-glossary.md#g-ca-gtmacc"
+    },
+    {
+      "term": "CA-OFFTAX",
+      "also": [
+        "Offering Taxonomy Types"
+      ],
+      "definition": "The Configuration Artifact, also called Offering Taxonomy Types, that configures the organization's classifications of Offerings: its Offering Taxonomy Types.",
+      "statements": [
+        "3.5",
+        "8.11",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Offering",
+        "Offering Taxonomy Type"
+      ],
+      "link": "docs/14-glossary.md#g-ca-offtax"
+    },
+    {
+      "term": "CA-PLMGMT",
+      "also": [
+        "P&L Management"
+      ],
+      "definition": "The Configuration Artifact, also called P&L Management, that configures how the organization governs profit and loss by Unit Type and Node Lifecycle Stage.",
+      "statements": [
+        "3.6",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Unit Type",
+        "Node Lifecycle Stage",
+        "P&L objective"
+      ],
+      "link": "docs/14-glossary.md#g-ca-plmgmt"
+    },
+    {
+      "term": "CA-SHRSVC",
+      "also": [
+        "Shared Services"
+      ],
+      "definition": "The Configuration Artifact, also called Shared Services, that configures payment parameter defaults for services shared within the organization. Its defaults are optional, and it never selects a payment model implicitly.",
+      "statements": [
+        "3.7",
+        "10.15",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "shared-service Offering",
+        "payment model"
+      ],
+      "link": "docs/14-glossary.md#g-ca-shrsvc"
+    },
+    {
+      "term": "CA-UNILIF",
+      "also": [
+        "Unit Lifecycle"
+      ],
+      "definition": "The Configuration Artifact, also called Unit Lifecycle, that configures Node Lifecycle Stages for each Unit Type.",
+      "statements": [
+        "3.3",
+        "3.21",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Node Lifecycle Stage",
+        "Unit Type",
+        "effective CA-UNILIF basis"
+      ],
+      "link": "docs/14-glossary.md#g-ca-unilif"
+    },
+    {
+      "term": "CA-UNITYP",
+      "also": [
+        "Unit Types and Hierarchy"
+      ],
+      "definition": "The Configuration Artifact, also called Unit Types and Hierarchy, that configures the Unit Types and their hierarchy permissions.",
+      "statements": [
+        "3.2",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Unit Type",
+        "hierarchy permission"
+      ],
+      "link": "docs/14-glossary.md#g-ca-unityp"
+    },
+    {
+      "term": "Cap Table",
+      "also": [],
+      "definition": "A Cap Table records the equity structure of an internal Node. Every internal Node has exactly one Cap Table from creation; an external Node has no Cap Table of its own.",
+      "statements": [
+        "20.1",
+        "20.2"
+      ],
+      "see_also": [
+        "internal Node",
+        "external Node",
+        "equity",
+        "Cap Table holder"
+      ],
+      "link": "docs/14-glossary.md#g-cap-table"
+    },
+    {
+      "term": "Cap Table allocation",
+      "also": [],
+      "definition": "The allocation of an internal Node's equity that a Contract sets. An Investment sets one for an existing internal Node when it becomes Signed. A Joint Venture sets one among its constructors for its contract node, as that Node's first Cap Table.",
+      "statements": [
+        "16.1",
+        "16.6",
+        "15.14",
+        "15.16",
+        "20.1"
+      ],
+      "see_also": [
+        "Cap Table",
+        "Investment",
+        "investee",
+        "Joint Venture",
+        "contract node",
+        "constructor"
+      ],
+      "link": "docs/14-glossary.md#g-cap-table-allocation"
+    },
+    {
+      "term": "Cap Table holder",
+      "also": [
+        "holder",
+        "equity holder"
+      ],
+      "definition": "A Node or an individual person that holds equity recorded on a Cap Table. An outside legal entity uses an external Node.",
+      "statements": [
+        "20.3",
+        "20.1",
+        "6.1"
+      ],
+      "see_also": [
+        "Cap Table",
+        "Node",
+        "Person holder",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-cap-table-holder"
+    },
+    {
+      "term": "CAPEX",
+      "also": [
+        "capital expenditure"
+      ],
+      "definition": "Capital expenditure. An internal Node can mark as CAPEX a cost it records directly or reads as the buyer of a Purchase; the cost stays a Fixed Cost, Offering COGS or General COGS.",
+      "statements": [
+        "17.18",
+        "17.19",
+        "17.14"
+      ],
+      "see_also": [
+        "depreciation",
+        "implementation",
+        "Fixed Cost",
+        "Offering COGS",
+        "General COGS",
+        "cost reading",
+        "Purchase",
+        "internal Node"
+      ],
+      "link": "docs/14-glossary.md#g-capex"
+    },
+    {
+      "term": "Change Parameters",
+      "also": [],
+      "definition": "The Milestone effect by which a Milestone of an Investment starts a scheduled bounded recurring stream, or a Milestone of a Revenue Split changes future allocation parameters.",
+      "statements": [
+        "16.21",
+        "16.20",
+        "16.22",
+        "16.17"
+      ],
+      "see_also": [
+        "Milestone effect",
+        "Milestone",
+        "Investment",
+        "Revenue Split",
+        "bounded recurring stream"
+      ],
+      "link": "docs/14-glossary.md#g-change-parameters"
+    },
+    {
+      "term": "COGS",
+      "also": [
+        "cost of goods sold"
+      ],
+      "definition": "Cost of goods sold. O2A distinguishes Offering COGS from General COGS.",
+      "statements": [
+        "17.9"
+      ],
+      "see_also": [
+        "Offering COGS",
+        "General COGS",
+        "total COGS"
+      ],
+      "link": "docs/14-glossary.md#g-cogs"
+    },
+    {
+      "term": "collection point",
+      "also": [],
+      "definition": "A Wallet used as a revenue entry point. A collection point is a Node default Wallet or an Offering Wallet.",
+      "statements": [
+        "14.1",
+        "14.3"
+      ],
+      "see_also": [
+        "Wallet",
+        "default Wallet",
+        "Offering Wallet",
+        "Revenue Split"
+      ],
+      "link": "docs/14-glossary.md#g-collection-point"
+    },
+    {
+      "term": "Complements",
+      "also": [],
+      "definition": "A Relation type of the commercial plane. It points from an Offering to another Offering that it makes more useful when a buyer has both. By itself it creates no Bundle, and it never enters composed cost.",
+      "statements": [
+        "11.19",
+        "11.4",
+        "11.51"
+      ],
+      "see_also": [
+        "Relation type",
+        "plane",
+        "Offering",
+        "Bundle",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-complements"
+    },
+    {
+      "term": "component",
+      "also": [
+        "component Offering"
+      ],
+      "definition": "In composed cost, the components of an Offering are the Offerings it depends on in the encapsulated sense, Offerings that compose into it and its platform. A Bundle's components are the Offerings composing into it.",
+      "statements": [
+        "11.48",
+        "11.8",
+        "11.37",
+        "11.44"
+      ],
+      "see_also": [
+        "composed cost",
+        "Composes Into",
+        "Bundle",
+        "encapsulated dependency",
+        "platform"
+      ],
+      "link": "docs/14-glossary.md#g-component"
+    },
+    {
+      "term": "composed cost",
+      "also": [],
+      "definition": "The cost of an Offering calculated from applicable Relations, published component Billable Interfaces and supplied inputs. It adds direct components only: Offerings it depends on in the encapsulated sense, Offerings composing into it, its platform.",
+      "statements": [
+        "11.47",
+        "11.48",
+        "11.50"
+      ],
+      "see_also": [
+        "Offering",
+        "Relation",
+        "Billable Interface",
+        "encapsulated dependency",
+        "Composes Into",
+        "Instance Of",
+        "platform",
+        "multiplicity",
+        "realized cost",
+        "component"
+      ],
+      "link": "docs/14-glossary.md#g-composed-cost"
+    },
+    {
+      "term": "Composes Into",
+      "also": [],
+      "definition": "A structural-plane Relation type. Each such Relation points from a component Offering to the Bundle it belongs to.",
+      "statements": [
+        "11.8",
+        "11.6",
+        "11.4"
+      ],
+      "see_also": [
+        "Relation type",
+        "component",
+        "Bundle",
+        "plane",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-composes-into"
+    },
+    {
+      "term": "Configuration",
+      "also": [],
+      "definition": "Configuration is the process by which an organization tailors O2A to its structure.",
+      "statements": [
+        "2.1"
+      ],
+      "see_also": [
+        "O2A",
+        "organization",
+        "Configuration Artifact"
+      ],
+      "link": "docs/14-glossary.md#g-configuration"
+    },
+    {
+      "term": "Configuration Artifact",
+      "also": [],
+      "definition": "A Configuration Artifact holds an organization's configuration for a defined area, under the configuration governance rules. O2A defines seven kinds of Configuration Artifact.",
+      "statements": [
+        "2.2",
+        "3.1"
+      ],
+      "see_also": [
+        "Configuration",
+        "organization",
+        "O2A",
+        "configuration governance state"
+      ],
+      "link": "docs/14-glossary.md#g-configuration-artifact"
+    },
+    {
+      "term": "configuration governance state",
+      "also": [],
+      "definition": "The state of a Configuration Artifact. The set is exactly Draft, Validated and Iterated.",
+      "statements": [
+        "3.9",
+        "3.11",
+        "3.12",
+        "3.13"
+      ],
+      "see_also": [
+        "Configuration Artifact",
+        "Draft",
+        "Validated",
+        "Iterated"
+      ],
+      "link": "docs/14-glossary.md#g-configuration-governance-state"
+    },
+    {
+      "term": "connection",
+      "also": [
+        "admitted connection"
+      ],
+      "definition": "What an Offering Taxonomy Type declares its Offerings admit: a Relation type, and optionally the Offering Taxonomy Type at the other end, the sense of a Depends On Relation and whether it is required.",
+      "statements": [
+        "11.22",
+        "11.24"
+      ],
+      "see_also": [
+        "Offering Taxonomy Type",
+        "Relation type",
+        "Depends On",
+        "sense"
+      ],
+      "link": "docs/14-glossary.md#g-connection"
+    },
+    {
+      "term": "constructor",
+      "also": [],
+      "definition": "One of the parties of a Joint Venture among whom it carries its Cap Table allocation and its revenue allocation. Every holder of the first Cap Table of its contract node is a constructor.",
+      "statements": [
+        "15.13",
+        "15.14",
+        "15.16"
+      ],
+      "see_also": [
+        "Joint Venture",
+        "Contract party",
+        "Cap Table allocation",
+        "contract node"
+      ],
+      "link": "docs/14-glossary.md#g-constructor"
+    },
+    {
+      "term": "consuming Node",
+      "also": [],
+      "definition": "The Node that uses the shared-service Offering.",
+      "statements": [
+        "10.6"
+      ],
+      "see_also": [
+        "Node",
+        "shared-service Offering"
+      ],
+      "link": "docs/14-glossary.md#g-consuming-node"
+    },
+    {
+      "term": "Container",
+      "also": [],
+      "definition": "A Node archetype whose Nodes can contain child Nodes in the operating hierarchy; a child is not required at creation. It is the only archetype that limits its Nodes: they cannot own an Offering.",
+      "statements": [
+        "5.21",
+        "5.22",
+        "5.23",
+        "5.24",
+        "5.15"
+      ],
+      "see_also": [
+        "Node archetype",
+        "operating hierarchy",
+        "Offering",
+        "Parent",
+        "Unit Type"
+      ],
+      "link": "docs/14-glossary.md#g-container"
+    },
+    {
+      "term": "Contract",
+      "also": [],
+      "definition": "A Contract is a formal agreement between at least two distinct party Nodes. O2A recognizes exactly these Contract types: Purchase, Revenue Split and Investment.",
+      "statements": [
+        "12.1",
+        "12.2",
+        "12.5"
+      ],
+      "see_also": [
+        "Contract party",
+        "Contract type",
+        "Purchase",
+        "Revenue Split",
+        "Investment",
+        "lifecycle state"
+      ],
+      "link": "docs/14-glossary.md#g-contract"
+    },
+    {
+      "term": "contract node",
+      "also": [],
+      "definition": "The Node that a Joint Venture creates at Contract signature. It is an internal Node like any other, with its own identity, default Wallet and Cap Table.",
+      "statements": [
+        "14.12",
+        "15.1"
+      ],
+      "see_also": [
+        "Joint Venture",
+        "internal Node",
+        "default Wallet",
+        "Cap Table"
+      ],
+      "link": "docs/14-glossary.md#g-contract-node"
+    },
+    {
+      "term": "Contract party",
+      "also": [
+        "party Node",
+        "party"
+      ],
+      "definition": "A Node that is a party to a Contract. A Contract has at least two distinct party Nodes, and a party may be an external Node.",
+      "statements": [
+        "12.1",
+        "12.5",
+        "12.4"
+      ],
+      "see_also": [
+        "Contract",
+        "Node",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-contract-party"
+    },
+    {
+      "term": "Contract terms",
+      "also": [],
+      "definition": "The terms of a Contract, which contain the agreement itself. They remain distinct from Interface terms.",
+      "statements": [
+        "12.3"
+      ],
+      "see_also": [
+        "Contract",
+        "Interface terms"
+      ],
+      "link": "docs/14-glossary.md#g-contract-terms"
+    },
+    {
+      "term": "Contract type",
+      "also": [],
+      "definition": "A kind of Contract. O2A recognizes exactly three Contract types: Purchase, Revenue Split and Investment.",
+      "statements": [
+        "12.2"
+      ],
+      "see_also": [
+        "Contract",
+        "Purchase",
+        "Revenue Split",
+        "Investment"
+      ],
+      "link": "docs/14-glossary.md#g-contract-type"
+    },
+    {
+      "term": "Core",
+      "also": [],
+      "definition": "A Node archetype that describes revenue-generating Unit Types with differentiated value and P&L responsibility.",
+      "statements": [
+        "5.16",
+        "5.15"
+      ],
+      "see_also": [
+        "Node archetype",
+        "Unit Type",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-core"
+    },
+    {
+      "term": "Cost based",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for the provider cost. Its equation is Cost pass through.",
+      "statements": [
+        "9.30",
+        "9.17"
+      ],
+      "see_also": [
+        "family",
+        "business equation",
+        "buyer",
+        "Cost pass through"
+      ],
+      "link": "docs/14-glossary.md#g-cost-based"
+    },
+    {
+      "term": "Cost pass through",
+      "also": [],
+      "definition": "The business equation of the Cost based family. It charges the provider cost plus the agreed markup.",
+      "statements": [
+        "9.32",
+        "9.30"
+      ],
+      "see_also": [
+        "Cost based",
+        "markup",
+        "business equation"
+      ],
+      "link": "docs/14-glossary.md#g-cost-pass-through"
+    },
+    {
+      "term": "cost reading",
+      "also": [],
+      "definition": "How a buyer reads the cost of a payment under a Purchase, or how the internal payer of a manual sale reads it: as a Fixed Cost, as Offering COGS or as General COGS.",
+      "statements": [
+        "18.3",
+        "18.18",
+        "18.6"
+      ],
+      "see_also": [
+        "Purchase",
+        "Fixed Cost",
+        "Offering COGS",
+        "General COGS",
+        "manual sale"
+      ],
+      "link": "docs/14-glossary.md#g-cost-reading"
+    },
+    {
+      "term": "Customer type",
+      "also": [
+        "customer-segment type",
+        "customer segment"
+      ],
+      "definition": "A customer segment configured in CA-CUSNED. A Customer type classifies an external Node by saying which customer segment it belongs to.",
+      "statements": [
+        "3.29",
+        "3.4",
+        "6.4",
+        "6.7"
+      ],
+      "see_also": [
+        "CA-CUSNED",
+        "external Node",
+        "Need"
+      ],
+      "link": "docs/14-glossary.md#g-customer-type"
+    },
+    {
+      "term": "Data product",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Flat subscription, Per seat, Unit based and Plan. Its suggested default is Flat subscription.",
+      "statements": [
+        "9.66",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Flat subscription",
+        "Per seat",
+        "Unit based"
+      ],
+      "link": "docs/14-glossary.md#g-data-product"
+    },
+    {
+      "term": "default equation",
+      "also": [
+        "default business equation",
+        "Offering Taxonomy Type default"
+      ],
+      "definition": "The one business equation an Offering Taxonomy Type chooses within its admissible set. An ordinary Offering starts with the default equation of its Offering Taxonomy Type.",
+      "statements": [
+        "9.55",
+        "9.56"
+      ],
+      "see_also": [
+        "Offering Taxonomy Type",
+        "business equation",
+        "ordinary Offering"
+      ],
+      "link": "docs/14-glossary.md#g-default-equation"
+    },
+    {
+      "term": "default Wallet",
+      "also": [
+        "Node default Wallet"
+      ],
+      "definition": "The Wallet every internal Node has, exactly one per Node. It is one of the two kinds of collection point.",
+      "statements": [
+        "17.4",
+        "14.3"
+      ],
+      "see_also": [
+        "Wallet",
+        "internal Node",
+        "collection point",
+        "Offering Wallet"
+      ],
+      "link": "docs/14-glossary.md#g-default-wallet"
+    },
+    {
+      "term": "Depends On",
+      "also": [
+        "dependency"
+      ],
+      "definition": "The Relation type that points from an Offering to an Offering it depends on. It belongs to the structural plane and has one of two senses: encapsulated or prerequisite.",
+      "statements": [
+        "11.7",
+        "11.12",
+        "11.6"
+      ],
+      "see_also": [
+        "Relation type",
+        "sense",
+        "encapsulated dependency",
+        "prerequisite dependency"
+      ],
+      "link": "docs/14-glossary.md#g-depends-on"
+    },
+    {
+      "term": "depreciation",
+      "also": [],
+      "definition": "When an implementation depreciates a cost marked as CAPEX, a P&L reads only the parts that fall in its period; the parts add up to the whole cost. O2A defines no way to depreciate it.",
+      "statements": [
+        "17.22",
+        "17.20",
+        "17.21"
+      ],
+      "see_also": [
+        "CAPEX",
+        "implementation",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-depreciation"
+    },
+    {
+      "term": "derived value",
+      "also": [],
+      "definition": "A value that a formula computes from source data. Every value is authored, recorded or derived.",
+      "statements": [
+        "2.7",
+        "2.4"
+      ],
+      "see_also": [
+        "authored value",
+        "recorded value",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-derived-value"
+    },
+    {
+      "term": "destination",
+      "also": [
+        "Revenue Split destination"
+      ],
+      "definition": "Where a Revenue Split routes inbound revenue. Each destination is either an external Node or a collection point of an internal Node.",
+      "statements": [
+        "14.2"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "external Node",
+        "collection point",
+        "internal Node"
+      ],
+      "link": "docs/14-glossary.md#g-destination"
+    },
+    {
+      "term": "Direct Transfer",
+      "also": [],
+      "definition": "Classifies capital or another Node transfer without P&L effect, including Investment disbursements and Joint Venture payouts of retained revenue. It changes Wallet balances and never appears in a P&L.",
+      "statements": [
+        "18.19",
+        "18.20"
+      ],
+      "see_also": [
+        "P&L",
+        "Investment",
+        "Joint Venture",
+        "Wallet",
+        "loan",
+        "Revenue Split"
+      ],
+      "link": "docs/14-glossary.md#g-direct-transfer"
+    },
+    {
+      "term": "disbursement",
+      "also": [
+        "capital payment"
+      ],
+      "definition": "A capital payment that an Investment schedules from one or more of its investors to the investee: a lump sum or a bounded recurring stream.",
+      "statements": [
+        "16.11",
+        "16.1"
+      ],
+      "see_also": [
+        "Investment",
+        "investor",
+        "investee",
+        "bounded recurring stream"
+      ],
+      "link": "docs/14-glossary.md#g-disbursement"
+    },
+    {
+      "term": "Draft",
+      "also": [],
+      "definition": "A state of Configuration Artifacts, Offerings and Contracts. Draft configuration is being defined and unlocks no dependent area. Offerings are created in Draft. A Draft Contract has its terms in preparation and no effect.",
+      "statements": [
+        "3.10",
+        "3.11",
+        "10.24",
+        "12.7",
+        "3.9",
+        "10.23"
+      ],
+      "see_also": [
+        "configuration governance state",
+        "Configuration Artifact",
+        "Offering state",
+        "Contract",
+        "lifecycle state",
+        "Active"
+      ],
+      "link": "docs/14-glossary.md#g-draft"
+    },
+    {
+      "term": "effective CA-UNILIF basis",
+      "also": [],
+      "definition": "The CA-UNILIF basis, explicit or implicit, that CA-PLMGMT and CA-GTMACC depend on. When CA-UNILIF is omitted, one supplied implicit stage, after the Validated Unit Type prerequisite, counts as Validated for unlocking them.",
+      "statements": [
+        "3.18",
+        "3.20",
+        "3.24",
+        "3.25",
+        "3.23"
+      ],
+      "see_also": [
+        "CA-UNILIF",
+        "CA-PLMGMT",
+        "CA-GTMACC",
+        "Validated"
+      ],
+      "link": "docs/14-glossary.md#g-effective-ca-unilif-basis"
+    },
+    {
+      "term": "Enabling platform",
+      "also": [],
+      "definition": "An Offering Archetype that permits the business equations Per seat, Two part tariff, Parametric subscription, Plan and Unit based. Its suggested default is Per seat.",
+      "statements": [
+        "9.63",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "business equation",
+        "Per seat",
+        "Two part tariff",
+        "Parametric subscription"
+      ],
+      "link": "docs/14-glossary.md#g-enabling-platform"
+    },
+    {
+      "term": "encapsulated dependency",
+      "also": [],
+      "definition": "A Depends On Relation in the encapsulated sense, invisible to the buyer and priced inside the dependent Offering: the price of the Offering depended on is a cost of the dependent Offering.",
+      "statements": [
+        "11.13",
+        "11.12"
+      ],
+      "see_also": [
+        "Depends On",
+        "sense",
+        "buyer",
+        "Offering",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-encapsulated-dependency"
+    },
+    {
+      "term": "Equal split",
+      "also": [],
+      "definition": "An allocation method that gives the same share of the general pool to each Offering that takes part in the allocation.",
+      "statements": [
+        "19.16",
+        "19.11"
+      ],
+      "see_also": [
+        "allocation method",
+        "general pool",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-equal-split"
+    },
+    {
+      "term": "equity",
+      "also": [],
+      "definition": "The equity of an internal Node is recorded on its Cap Table, among holders that are Nodes or individual persons, in basis points that total exactly 10,000. It is independent of revenue allocation and operating hierarchy.",
+      "statements": [
+        "20.1",
+        "20.2",
+        "20.3",
+        "20.5",
+        "20.11"
+      ],
+      "see_also": [
+        "Cap Table",
+        "basis point",
+        "revenue allocation",
+        "operating hierarchy"
+      ],
+      "link": "docs/14-glossary.md#g-equity"
+    },
+    {
+      "term": "excluded payment",
+      "also": [],
+      "definition": "A payment that the selection rule of a Revenue Split excludes. It has not been allocated and remains whole at the source collection point.",
+      "statements": [
+        "14.23",
+        "14.25"
+      ],
+      "see_also": [
+        "payment",
+        "selection rule",
+        "Revenue Split",
+        "collection point"
+      ],
+      "link": "docs/14-glossary.md#g-excluded-payment"
+    },
+    {
+      "term": "external buyer",
+      "also": [],
+      "definition": "An external Node that buys through a Purchase. It must name its Customer type.",
+      "statements": [
+        "6.1",
+        "6.5",
+        "13.2"
+      ],
+      "see_also": [
+        "buyer",
+        "external Node",
+        "Purchase",
+        "Customer type",
+        "CA-GTMACC"
+      ],
+      "link": "docs/14-glossary.md#g-external-buyer"
+    },
+    {
+      "term": "external Node",
+      "also": [],
+      "definition": "An external Node represents a party outside the Root organization and stays outside its operating hierarchy.",
+      "statements": [
+        "4.13"
+      ],
+      "see_also": [
+        "Node",
+        "Root",
+        "operating hierarchy",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-external-node"
+    },
+    {
+      "term": "external Offering",
+      "also": [],
+      "definition": "Something an external Node provides to the organization. It belongs to that external Node.",
+      "statements": [
+        "8.6"
+      ],
+      "see_also": [
+        "external Node",
+        "Offering",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-external-offering"
+    },
+    {
+      "term": "family",
+      "also": [],
+      "definition": "A group of business equations that says what the buyer pays for. O2A defines six families for its fourteen business equations; a family does not replace the formulas of its equations.",
+      "statements": [
+        "9.17",
+        "9.18"
+      ],
+      "see_also": [
+        "business equation",
+        "buyer",
+        "O2A"
+      ],
+      "link": "docs/14-glossary.md#g-family"
+    },
+    {
+      "term": "first allocation",
+      "also": [],
+      "definition": "The allocation of a Cap Table's equity when its Node is created. For a contract node, it is the Cap Table allocation of its Joint Venture. For another new internal Node other than Root, it can give the equity to the Parent of the Node or to Root, or divide it among several holders.",
+      "statements": [
+        "20.6",
+        "20.8",
+        "20.7",
+        "15.16",
+        "15.8"
+      ],
+      "see_also": [
+        "Cap Table",
+        "equity",
+        "Parent",
+        "Root",
+        "Cap Table allocation",
+        "contract node"
+      ],
+      "link": "docs/14-glossary.md#g-first-allocation"
+    },
+    {
+      "term": "Fixed Allocation",
+      "also": [],
+      "definition": "A payment model that charges the shared-service Offering's fixed amount.",
+      "statements": [
+        "10.12",
+        "10.9"
+      ],
+      "see_also": [
+        "payment model",
+        "shared-service Offering"
+      ],
+      "link": "docs/14-glossary.md#g-fixed-allocation"
+    },
+    {
+      "term": "Fixed Cost",
+      "also": [],
+      "definition": "Records a real fixed cost of a Node. It can be attributed to one of that Node's own Offerings.",
+      "statements": [
+        "17.12"
+      ],
+      "see_also": [
+        "Node",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-fixed-cost"
+    },
+    {
+      "term": "Fixed per Employee",
+      "also": [],
+      "definition": "A payment model that multiplies the shared-service Offering's amount per employee by the consuming Node's employee headcount.",
+      "statements": [
+        "10.11",
+        "10.9"
+      ],
+      "see_also": [
+        "payment model",
+        "shared-service Offering",
+        "consuming Node"
+      ],
+      "link": "docs/14-glossary.md#g-fixed-per-employee"
+    },
+    {
+      "term": "Fixed price per scope",
+      "also": [],
+      "definition": "A business equation of the Work and delivery family that multiplies each named scope price by the number of accepted scopes and adds the results.",
+      "statements": [
+        "9.35",
+        "9.33"
+      ],
+      "see_also": [
+        "business equation",
+        "Work and delivery",
+        "accepted scope"
+      ],
+      "link": "docs/14-glossary.md#g-fixed-price-per-scope"
+    },
+    {
+      "term": "Flat subscription",
+      "also": [],
+      "definition": "A business equation of the Access per period family that charges a fixed fee for a billing period, reduced in proportion to the active days for a partial period.",
+      "statements": [
+        "9.24",
+        "9.23"
+      ],
+      "see_also": [
+        "Access per period",
+        "billing period",
+        "business equation"
+      ],
+      "link": "docs/14-glossary.md#g-flat-subscription"
+    },
+    {
+      "term": "General COGS",
+      "also": [],
+      "definition": "A cost of goods sold that a Node records without a target Offering. It goes into the Node's general pool.",
+      "statements": [
+        "17.11",
+        "17.9"
+      ],
+      "see_also": [
+        "COGS",
+        "Node",
+        "Offering",
+        "general pool"
+      ],
+      "link": "docs/14-glossary.md#g-general-cogs"
+    },
+    {
+      "term": "general pool",
+      "also": [],
+      "definition": "The pool of a Node that its General COGS goes into. When a P&L is read, it is divided among the Node's Offerings by the Node's allocation method.",
+      "statements": [
+        "17.11",
+        "19.10"
+      ],
+      "see_also": [
+        "General COGS",
+        "P&L",
+        "allocation method",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-general-pool"
+    },
+    {
+      "term": "Generic",
+      "also": [],
+      "definition": "A Node archetype that describes Unit Types that provide commodity services shared across the organization. It describes Unit Types for analysis and does not limit what their Nodes may do. The words \"shared across the organization\" recall Shared Service. They do not oblige a Generic Unit Type to provide shared services: each Unit Type states whether its Nodes may provide them.",
+      "statements": [
+        "5.18",
+        "5.15",
+        "5.20",
+        "10.3"
+      ],
+      "see_also": [
+        "Node archetype",
+        "organization",
+        "Unit Type",
+        "Shared Service"
+      ],
+      "link": "docs/14-glossary.md#g-generic"
+    },
+    {
+      "term": "gross margin",
+      "also": [],
+      "definition": "The gross margin of an Offering is its revenue minus its total COGS. For a Node, it is its revenue minus the Offering COGS of its Offerings and the General COGS allocated to them.",
+      "statements": [
+        "19.22",
+        "19.26",
+        "19.2"
+      ],
+      "see_also": [
+        "revenue",
+        "total COGS",
+        "Offering COGS",
+        "General COGS"
+      ],
+      "link": "docs/14-glossary.md#g-gross-margin"
+    },
+    {
+      "term": "hierarchy permission",
+      "also": [],
+      "definition": "What each Unit Type states, in CA-UNITYP, about whether its Nodes may contain children and whether they may have a parent.",
+      "statements": [
+        "3.2",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10"
+      ],
+      "see_also": [
+        "Unit Type",
+        "CA-UNITYP",
+        "Node",
+        "Root"
+      ],
+      "link": "docs/14-glossary.md#g-hierarchy-permission"
+    },
+    {
+      "term": "Hybrid",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for access plus each unit. Its equation is Two part tariff.",
+      "statements": [
+        "9.28",
+        "9.17"
+      ],
+      "see_also": [
+        "family",
+        "business equation",
+        "buyer",
+        "Two part tariff"
+      ],
+      "link": "docs/14-glossary.md#g-hybrid"
+    },
+    {
+      "term": "implementation",
+      "also": [],
+      "definition": "Used in statements [17.21](docs/10-payments-equity-and-results.md#recording-and-passing-a-cost), [17.22](docs/10-payments-equity-and-results.md#recording-and-passing-a-cost).",
+      "statements": [],
+      "see_also": [
+        "O2A",
+        "CAPEX",
+        "depreciation"
+      ],
+      "link": "docs/14-glossary.md#g-implementation"
+    },
+    {
+      "term": "Infrastructure capacity",
+      "also": [],
+      "definition": "An Offering Archetype that permits Unit based, Tiered usage, Volume usage, Cost pass through and Two part tariff. Its suggested default is Unit based.",
+      "statements": [
+        "9.61",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "Unit based",
+        "Cost pass through",
+        "Two part tariff"
+      ],
+      "link": "docs/14-glossary.md#g-infrastructure-capacity"
+    },
+    {
+      "term": "Instance Of",
+      "also": [],
+      "definition": "A structural-plane Relation type. Each such Relation points from an Offering to the platform Offering of which it is one instance; its multiplicity states among how many instances the platform's cost is divided.",
+      "statements": [
+        "11.9",
+        "11.6",
+        "11.17"
+      ],
+      "see_also": [
+        "Relation type",
+        "platform",
+        "multiplicity",
+        "plane",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-instance-of"
+    },
+    {
+      "term": "integral split",
+      "also": [],
+      "definition": "A Revenue Split that covers a whole Node: every collection point of its source Node, present and future, under one allocation.",
+      "statements": [
+        "14.31",
+        "14.30"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "collection point",
+        "Node",
+        "Joint Venture"
+      ],
+      "link": "docs/14-glossary.md#g-integral-split"
+    },
+    {
+      "term": "interest",
+      "also": [],
+      "definition": "A fixed amount that a loan can state: the borrower pays it to the lender on top of the loan's amount. Its payment is recorded as Direct Transfers, which never appear in a P&L.",
+      "statements": [
+        "18.24",
+        "18.26",
+        "18.22",
+        "18.20"
+      ],
+      "see_also": [
+        "loan",
+        "borrower",
+        "lender",
+        "repayment",
+        "Direct Transfer",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-interest"
+    },
+    {
+      "term": "Interface terms",
+      "also": [],
+      "definition": "The structured commercial values used by the business equation, such as rates, fees and pricing bands. They remain distinct from Contract terms.",
+      "statements": [
+        "9.3",
+        "12.3"
+      ],
+      "see_also": [
+        "business equation",
+        "Contract terms",
+        "Billable Interface"
+      ],
+      "link": "docs/14-glossary.md#g-interface-terms"
+    },
+    {
+      "term": "intermediary",
+      "also": [],
+      "definition": "The Node that owns the Offering at the target end of an Aggregates Relation.",
+      "statements": [
+        "11.11",
+        "11.10"
+      ],
+      "see_also": [
+        "Node",
+        "Aggregates",
+        "intermediary Offering",
+        "take"
+      ],
+      "link": "docs/14-glossary.md#g-intermediary"
+    },
+    {
+      "term": "intermediary Offering",
+      "also": [],
+      "definition": "The Offering of an intermediary, at the target end of an Aggregates Relation from a seller Offering.",
+      "statements": [
+        "11.10",
+        "11.11",
+        "9.41"
+      ],
+      "see_also": [
+        "intermediary",
+        "Aggregates",
+        "seller Offering",
+        "referenced transaction"
+      ],
+      "link": "docs/14-glossary.md#g-intermediary-offering"
+    },
+    {
+      "term": "Intermediation",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for the settlement of a flow. Its equations are Transaction fee and Percentage take.",
+      "statements": [
+        "9.38",
+        "9.17"
+      ],
+      "see_also": [
+        "family",
+        "business equation",
+        "buyer",
+        "Transaction fee",
+        "Percentage take"
+      ],
+      "link": "docs/14-glossary.md#g-intermediation"
+    },
+    {
+      "term": "internal Node",
+      "also": [],
+      "definition": "Used in statements [5.2](docs/07-nodes.md#what-a-unit-type-is), [5.13](docs/07-nodes.md#what-a-node-archetype-is), [20.1](docs/10-payments-equity-and-results.md#what-a-cap-table-records), [17.2](docs/10-payments-equity-and-results.md#wallets-and-the-unit-of-account), [20.2](docs/10-payments-equity-and-results.md#what-a-cap-table-records), [14.2](docs/09-contracts.md#what-a-revenue-split-is), [16.1](docs/09-contracts.md#what-an-investment-is), [16.3](docs/09-contracts.md#what-an-investment-is), [18.14](docs/10-payments-equity-and-results.md#a-manual-sale), [7.4](docs/07-nodes.md#the-stage-of-a-node), [5.3](docs/07-nodes.md#what-a-unit-type-is), [6.3](docs/07-nodes.md#the-roles-of-an-external-node).",
+      "statements": [
+        "4.13"
+      ],
+      "see_also": [
+        "external Node",
+        "Node",
+        "operating hierarchy"
+      ],
+      "link": "docs/14-glossary.md#g-internal-node"
+    },
+    {
+      "term": "investee",
+      "also": [],
+      "definition": "The existing internal Node whose Cap Table allocation an Investment sets and to which it may schedule disbursements. It must exist before the Contract is created.",
+      "statements": [
+        "16.3",
+        "16.1",
+        "16.11"
+      ],
+      "see_also": [
+        "Investment",
+        "internal Node",
+        "disbursement",
+        "Cap Table allocation"
+      ],
+      "link": "docs/14-glossary.md#g-investee"
+    },
+    {
+      "term": "Investment",
+      "also": [],
+      "definition": "A Contract that sets an existing internal Node's Cap Table allocation and may schedule capital payments to that Node. It is one of the three Contract types.",
+      "statements": [
+        "16.1",
+        "12.2"
+      ],
+      "see_also": [
+        "Contract",
+        "internal Node",
+        "equity",
+        "Cap Table allocation",
+        "disbursement",
+        "investor",
+        "investee"
+      ],
+      "link": "docs/14-glossary.md#g-investment"
+    },
+    {
+      "term": "investor",
+      "also": [
+        "investor Node"
+      ],
+      "definition": "A Node of an Investment from which the Investment may schedule disbursements to the investee. Every Investment has one or more investor Nodes.",
+      "statements": [
+        "16.2",
+        "16.11",
+        "16.1"
+      ],
+      "see_also": [
+        "Investment",
+        "Node",
+        "disbursement",
+        "investee"
+      ],
+      "link": "docs/14-glossary.md#g-investor"
+    },
+    {
+      "term": "Iterated",
+      "also": [],
+      "definition": "A configuration governance state: the Configuration Artifact has been refined at least once after validation and governs behavior as a Validated artifact does.",
+      "statements": [
+        "3.13",
+        "3.9"
+      ],
+      "see_also": [
+        "configuration governance state",
+        "Configuration Artifact",
+        "Validated",
+        "Draft"
+      ],
+      "link": "docs/14-glossary.md#g-iterated"
+    },
+    {
+      "term": "Joint Venture",
+      "also": [
+        "Joint Venture variant"
+      ],
+      "definition": "The variant of Revenue Split that creates a Node, its contract node, at Contract signature. It carries two allocations among its constructors: a Cap Table allocation for its contract node and a revenue allocation.",
+      "statements": [
+        "14.12",
+        "14.8",
+        "15.14"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "contract node",
+        "constructor",
+        "revenue allocation",
+        "Cap Table allocation",
+        "integral split"
+      ],
+      "link": "docs/14-glossary.md#g-joint-venture"
+    },
+    {
+      "term": "lender",
+      "also": [],
+      "definition": "The Node that makes a Direct Transfer marked as a loan. The borrower owes it the amount of the loan and pays it any interest. An external Node may act as a lender.",
+      "statements": [
+        "18.21",
+        "18.24",
+        "6.1"
+      ],
+      "see_also": [
+        "loan",
+        "borrower",
+        "interest",
+        "Direct Transfer",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-lender"
+    },
+    {
+      "term": "lifecycle state",
+      "also": [],
+      "definition": "The state of a Contract in its lifecycle, which O2A governs. A Purchase follows Draft → Active → Terminated; a Revenue Split and an Investment follow Draft → Signed → Active → Terminated.",
+      "statements": [
+        "12.6",
+        "12.11",
+        "12.13",
+        "12.14"
+      ],
+      "see_also": [
+        "Contract",
+        "Purchase",
+        "Revenue Split",
+        "Investment"
+      ],
+      "link": "docs/14-glossary.md#g-lifecycle-state"
+    },
+    {
+      "term": "loan",
+      "also": [],
+      "definition": "A Direct Transfer marked as a loan: the Node that receives it, the borrower, owes its amount to the Node that makes it, the lender. It can state a repayment date and its interest.",
+      "statements": [
+        "18.21",
+        "18.22",
+        "18.23",
+        "18.24"
+      ],
+      "see_also": [
+        "Direct Transfer",
+        "lender",
+        "borrower",
+        "repayment",
+        "repayment date",
+        "interest"
+      ],
+      "link": "docs/14-glossary.md#g-loan"
+    },
+    {
+      "term": "Managed service",
+      "also": [],
+      "definition": "An Offering Archetype that permits Flat subscription, Per seat, Outcome based, Two part tariff and Unit based. Its suggested default is Flat subscription.",
+      "statements": [
+        "9.60",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "Flat subscription",
+        "Per seat",
+        "Two part tariff"
+      ],
+      "link": "docs/14-glossary.md#g-managed-service"
+    },
+    {
+      "term": "manual sale",
+      "also": [],
+      "definition": "A recorded fixed-amount payment that an internal Node receives from another Node, naming no sold Offering and no Contract.",
+      "statements": [
+        "18.14"
+      ],
+      "see_also": [
+        "internal Node",
+        "Node",
+        "Offering",
+        "Contract"
+      ],
+      "link": "docs/14-glossary.md#g-manual-sale"
+    },
+    {
+      "term": "margin",
+      "also": [],
+      "definition": "Gross margin or net margin. A margin is read as an amount and as a percentage of the corresponding revenue; with zero revenue the percentage is undefined.",
+      "statements": [
+        "19.28",
+        "19.31",
+        "19.2"
+      ],
+      "see_also": [
+        "gross margin",
+        "net margin",
+        "revenue",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-margin"
+    },
+    {
+      "term": "mark",
+      "also": [],
+      "definition": "A mark an Offering can carry to say that it is intended for sale outside the organization. The mark does not make the Offering an external Offering or its owner an external Node.",
+      "statements": [
+        "8.9",
+        "8.10"
+      ],
+      "see_also": [
+        "Offering",
+        "organization",
+        "external Offering",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-mark"
+    },
+    {
+      "term": "markup",
+      "also": [],
+      "definition": "A percentage of the cost it applies to. The marked-up cost is that cost plus that percentage of it.",
+      "statements": [
+        "9.31"
+      ],
+      "see_also": [
+        "Time and materials",
+        "Cost pass through"
+      ],
+      "link": "docs/14-glossary.md#g-markup"
+    },
+    {
+      "term": "Measurement",
+      "also": [],
+      "definition": "A recorded value from an Oracle.",
+      "statements": [
+        "9.10"
+      ],
+      "see_also": [
+        "Oracle",
+        "recorded value"
+      ],
+      "link": "docs/14-glossary.md#g-measurement"
+    },
+    {
+      "term": "Metered usage",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for each unit. Its equations are Unit based, Tiered usage and Volume usage.",
+      "statements": [
+        "9.19"
+      ],
+      "see_also": [
+        "family",
+        "Unit based",
+        "Tiered usage",
+        "Volume usage"
+      ],
+      "link": "docs/14-glossary.md#g-metered-usage"
+    },
+    {
+      "term": "Milestone",
+      "also": [],
+      "definition": "A Milestone describes the condition that guarantees its acceptance. A Contract can have Milestones; each Milestone belongs to exactly one Contract and has an identifier unique within that Contract.",
+      "statements": [
+        "12.20",
+        "12.19",
+        "12.21"
+      ],
+      "see_also": [
+        "Contract",
+        "acceptance",
+        "Pending",
+        "Reached",
+        "Milestone effect"
+      ],
+      "link": "docs/14-glossary.md#g-milestone"
+    },
+    {
+      "term": "Milestone effect",
+      "also": [],
+      "definition": "Something a Milestone can carry that takes place when the Milestone is accepted, and only while its Contract is Active. O2A defines three effects: Move Cash, Change Parameters and Move Equity.",
+      "statements": [
+        "16.20",
+        "16.24",
+        "16.21"
+      ],
+      "see_also": [
+        "Milestone",
+        "Move Cash",
+        "Change Parameters",
+        "Move Equity"
+      ],
+      "link": "docs/14-glossary.md#g-milestone-effect"
+    },
+    {
+      "term": "minimally required configuration basis",
+      "also": [],
+      "definition": "The Configuration Artifacts CA-CUSNED, CA-UNITYP, CA-OFFTAX and CA-PLMGMT. An organization is operational only when each of them is Validated or Iterated.",
+      "statements": [
+        "3.34",
+        "3.35"
+      ],
+      "see_also": [
+        "CA-CUSNED",
+        "CA-UNITYP",
+        "CA-OFFTAX",
+        "CA-PLMGMT",
+        "operational",
+        "Configuration Artifact"
+      ],
+      "link": "docs/14-glossary.md#g-minimally-required-configuration-basis"
+    },
+    {
+      "term": "Move Cash",
+      "also": [],
+      "definition": "The Milestone effect by which a Milestone of an Investment releases a scheduled lump sum.",
+      "statements": [
+        "16.21",
+        "16.20",
+        "16.17"
+      ],
+      "see_also": [
+        "Milestone effect",
+        "Milestone",
+        "Investment",
+        "disbursement"
+      ],
+      "link": "docs/14-glossary.md#g-move-cash"
+    },
+    {
+      "term": "Move Equity",
+      "also": [],
+      "definition": "The Milestone effect by which a Milestone of an Investment moves equity from holder to holder among the existing holders, the investors and the investee of that Investment.",
+      "statements": [
+        "16.21",
+        "20.13",
+        "16.20"
+      ],
+      "see_also": [
+        "Milestone effect",
+        "Milestone",
+        "Investment",
+        "equity"
+      ],
+      "link": "docs/14-glossary.md#g-move-equity"
+    },
+    {
+      "term": "multiplicity",
+      "also": [],
+      "definition": "In an Instance Of Relation, the number of instances among which the cost of the platform is divided. Only an Instance Of Relation has a multiplicity.",
+      "statements": [
+        "11.9",
+        "11.17",
+        "11.49"
+      ],
+      "see_also": [
+        "Instance Of",
+        "platform",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-multiplicity"
+    },
+    {
+      "term": "Need",
+      "also": [
+        "Need category",
+        "need category"
+      ],
+      "definition": "A Need category configured in CA-CUSNED. Needs describe what the organization aims to address. Need category is another name for a Need.",
+      "statements": [
+        "3.30",
+        "3.4",
+        "3.28"
+      ],
+      "see_also": [
+        "CA-CUSNED",
+        "Customer type",
+        "Addresses",
+        "Need coverage"
+      ],
+      "link": "docs/14-glossary.md#g-need"
+    },
+    {
+      "term": "Need coverage",
+      "also": [
+        "coverage"
+      ],
+      "definition": "A derived reading of Addresses Relations and Need categories in CA-CUSNED, binary for each Need at time t: at least one addressing Offering, or none. Its result lists every current organization Need, including uncovered ones.",
+      "statements": [
+        "11.56",
+        "11.58",
+        "11.59",
+        "11.57"
+      ],
+      "see_also": [
+        "Need",
+        "Addresses",
+        "CA-CUSNED",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-need-coverage"
+    },
+    {
+      "term": "net margin",
+      "also": [],
+      "definition": "The net margin of an Offering is its gross margin minus the Fixed Costs attributed to it. For a Node, it is its gross margin minus its Fixed Costs, including those attributed to its Offerings.",
+      "statements": [
+        "19.23",
+        "19.27",
+        "19.2"
+      ],
+      "see_also": [
+        "gross margin",
+        "Fixed Cost",
+        "Offering",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-net-margin"
+    },
+    {
+      "term": "net revenue",
+      "also": [],
+      "definition": "The revenue an Offering or Node reads after the amounts a Revenue Split routes away from the Wallet on which that revenue arrived, shared revenue included. It is the same reading as its revenue.",
+      "statements": [
+        "19.4",
+        "19.20",
+        "19.24"
+      ],
+      "see_also": [
+        "revenue",
+        "shared revenue",
+        "Revenue Split",
+        "Offering",
+        "Node",
+        "Wallet"
+      ],
+      "link": "docs/14-glossary.md#g-net-revenue"
+    },
+    {
+      "term": "Node",
+      "also": [],
+      "definition": "A Node is an organizational unit. It can represent a team, department, business unit, subsidiary, shared vehicle or another discrete organizational group.",
+      "statements": [
+        "4.1",
+        "4.2"
+      ],
+      "see_also": [
+        "Unit Type",
+        "external Node",
+        "Root"
+      ],
+      "link": "docs/14-glossary.md#g-node"
+    },
+    {
+      "term": "Node archetype",
+      "also": [
+        "node archetype"
+      ],
+      "definition": "A Node archetype is a category defined by O2A that describes the general role of a Node. Each Unit Type selects exactly one: Core, Supporting, Generic, Container or Unspecified.",
+      "statements": [
+        "5.11",
+        "5.15",
+        "5.12"
+      ],
+      "see_also": [
+        "Node",
+        "Unit Type",
+        "Core",
+        "Supporting",
+        "Generic",
+        "Container",
+        "Unspecified"
+      ],
+      "link": "docs/14-glossary.md#g-node-archetype"
+    },
+    {
+      "term": "Node Lifecycle Stage",
+      "also": [],
+      "definition": "A stage an organization uses to describe its Nodes. CA-UNILIF configures the Node Lifecycle Stages for each Unit Type.",
+      "statements": [
+        "3.3",
+        "3.21",
+        "7.5"
+      ],
+      "see_also": [
+        "CA-UNILIF",
+        "Node",
+        "Unit Type"
+      ],
+      "link": "docs/14-glossary.md#g-node-lifecycle-stage"
+    },
+    {
+      "term": "O2A",
+      "also": [
+        "Open Organization Alliance"
+      ],
+      "definition": "O2A means Open Organization Alliance. It is a semantic standard for organizational structure, offerings, agreements and value flows.",
+      "statements": [
+        "1.1",
+        "1.2"
+      ],
+      "see_also": [],
+      "link": "docs/14-glossary.md#g-o2a"
+    },
+    {
+      "term": "Offering",
+      "also": [
+        "catalog item"
+      ],
+      "definition": "Something a Node provides: a catalog item that can be bought, subscribed to or used.",
+      "statements": [
+        "8.1",
+        "3.5"
+      ],
+      "see_also": [
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-offering"
+    },
+    {
+      "term": "Offering Archetype",
+      "also": [],
+      "definition": "An optional O2A classification that defines the permitted business equations and may suggest commercial defaults: a suggested default equation, Offering Units and SLA metrics.",
+      "statements": [
+        "8.14",
+        "8.15"
+      ],
+      "see_also": [
+        "O2A",
+        "business equation",
+        "Offering Unit",
+        "SLA",
+        "Professional service",
+        "Managed service",
+        "Infrastructure capacity",
+        "Building block",
+        "Enabling platform",
+        "Application",
+        "API token metered",
+        "Data product",
+        "Broker marketplace",
+        "bundle Offering Archetype"
+      ],
+      "link": "docs/14-glossary.md#g-offering-archetype"
+    },
+    {
+      "term": "Offering COGS",
+      "also": [],
+      "definition": "A cost recorded for one Offering. It counts in that Offering's P&L.",
+      "statements": [
+        "17.10",
+        "17.9"
+      ],
+      "see_also": [
+        "COGS",
+        "Offering",
+        "P&L",
+        "General COGS"
+      ],
+      "link": "docs/14-glossary.md#g-offering-cogs"
+    },
+    {
+      "term": "Offering state",
+      "also": [],
+      "definition": "One of the states an Offering can be in: Draft, Active, Deprecated or Retired. An Offering is created in Draft, and only a Draft Offering can become Active.",
+      "statements": [
+        "10.23",
+        "10.24",
+        "10.25"
+      ],
+      "see_also": [
+        "Offering",
+        "Draft",
+        "Active"
+      ],
+      "link": "docs/14-glossary.md#g-offering-state"
+    },
+    {
+      "term": "Offering taxonomy",
+      "also": [],
+      "definition": "An organization's Offering Taxonomy Types together with their admitted connections.",
+      "statements": [
+        "11.23"
+      ],
+      "see_also": [
+        "Offering Taxonomy Type",
+        "connection",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-offering-taxonomy"
+    },
+    {
+      "term": "Offering Taxonomy Type",
+      "also": [],
+      "definition": "An organization's classification of Offerings, configured in CA-OFFTAX.",
+      "statements": [
+        "8.11",
+        "3.5"
+      ],
+      "see_also": [
+        "organization",
+        "Offering",
+        "CA-OFFTAX"
+      ],
+      "link": "docs/14-glossary.md#g-offering-taxonomy-type"
+    },
+    {
+      "term": "Offering Unit",
+      "also": [],
+      "definition": "The name of what the business equation counts, such as an hour, a seat or a call. It must remain distinct from Unit Type, which classifies Nodes.",
+      "statements": [
+        "9.54",
+        "9.50"
+      ],
+      "see_also": [
+        "business equation",
+        "Unit Type",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-offering-unit"
+    },
+    {
+      "term": "Offering Wallet",
+      "also": [],
+      "definition": "The Wallet that matches an Offering. Every Offering except an external Offering has exactly one, and it belongs to the owner of its Offering.",
+      "statements": [
+        "17.4",
+        "17.5",
+        "18.9"
+      ],
+      "see_also": [
+        "Wallet",
+        "Offering",
+        "external Offering",
+        "Bundle Wallet"
+      ],
+      "link": "docs/14-glossary.md#g-offering-wallet"
+    },
+    {
+      "term": "operating hierarchy",
+      "also": [
+        "internal operating hierarchy"
+      ],
+      "definition": "A rooted, acyclic tree of arbitrary depth with Root at the top. External Nodes stay outside it.",
+      "statements": [
+        "4.10",
+        "4.9",
+        "4.13"
+      ],
+      "see_also": [
+        "Root",
+        "external Node",
+        "internal Node"
+      ],
+      "link": "docs/14-glossary.md#g-operating-hierarchy"
+    },
+    {
+      "term": "operational",
+      "also": [],
+      "definition": "A condition of an organization. An organization is operational only when each artifact of its minimally required configuration basis is Validated or Iterated.",
+      "statements": [
+        "3.35"
+      ],
+      "see_also": [
+        "organization",
+        "minimally required configuration basis",
+        "Validated",
+        "Iterated"
+      ],
+      "link": "docs/14-glossary.md#g-operational"
+    },
+    {
+      "term": "Oracle",
+      "also": [],
+      "definition": "An external information source, distinct from a person's human attestation. It is the named evidence source for current SLA and outcome Measurements.",
+      "statements": [
+        "9.9"
+      ],
+      "see_also": [
+        "Measurement",
+        "SLA"
+      ],
+      "link": "docs/14-glossary.md#g-oracle"
+    },
+    {
+      "term": "ordinary Offering",
+      "also": [],
+      "definition": "An Offering that is neither a shared-service Offering nor an external Offering.",
+      "statements": [
+        "8.7"
+      ],
+      "see_also": [
+        "Offering",
+        "shared-service Offering",
+        "external Offering"
+      ],
+      "link": "docs/14-glossary.md#g-ordinary-offering"
+    },
+    {
+      "term": "organization",
+      "also": [],
+      "definition": "Defined by the existence of its Root. Every organization has one Root.",
+      "statements": [
+        "4.6",
+        "4.7"
+      ],
+      "see_also": [
+        "Root"
+      ],
+      "link": "docs/14-glossary.md#g-organization"
+    },
+    {
+      "term": "Outcome based",
+      "also": [],
+      "definition": "A business equation of the Work and delivery family that multiplies the price per defined outcome by the number of achieved outcomes.",
+      "statements": [
+        "9.36",
+        "9.33"
+      ],
+      "see_also": [
+        "business equation",
+        "Work and delivery"
+      ],
+      "link": "docs/14-glossary.md#g-outcome-based"
+    },
+    {
+      "term": "overdraft",
+      "also": [],
+      "definition": "A negative balance on a Wallet, which a Wallet may have. Overdraft does not imply credit, interest or a P&L cost.",
+      "statements": [
+        "17.8"
+      ],
+      "see_also": [
+        "Wallet",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-overdraft"
+    },
+    {
+      "term": "P&L",
+      "also": [
+        "profit and loss"
+      ],
+      "definition": "Profit and loss. It shows revenues, costs and margins for a selected period, calculated from recorded values.",
+      "statements": [
+        "19.1"
+      ],
+      "see_also": [
+        "recorded value",
+        "revenue",
+        "margin"
+      ],
+      "link": "docs/14-glossary.md#g-p-and-l"
+    },
+    {
+      "term": "P&L objective",
+      "also": [
+        "objective"
+      ],
+      "definition": "A target margin, gross or net, expressed as a percentage of the corresponding revenue, that CA-PLMGMT may set for one Unit Type at one Node Lifecycle Stage, for comparison only.",
+      "statements": [
+        "19.29",
+        "19.31",
+        "19.34"
+      ],
+      "see_also": [
+        "CA-PLMGMT",
+        "Unit Type",
+        "Node Lifecycle Stage",
+        "margin"
+      ],
+      "link": "docs/14-glossary.md#g-p-and-l-objective"
+    },
+    {
+      "term": "Parametric subscription",
+      "also": [],
+      "definition": "A business equation of the Access per period family that adds a base amount to the sum of named parameter values multiplied by their coefficients. Only the base uses the covered-day proportion.",
+      "statements": [
+        "9.27",
+        "9.23"
+      ],
+      "see_also": [
+        "business equation",
+        "Access per period",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-parametric-subscription"
+    },
+    {
+      "term": "Parent",
+      "also": [
+        "parent"
+      ],
+      "definition": "Parent describes a relationship between Nodes. A Node can be Parent to other Nodes when the applicable Unit Types permit that relationship.",
+      "statements": [
+        "5.22",
+        "5.5"
+      ],
+      "see_also": [
+        "Node",
+        "Unit Type",
+        "Container",
+        "Node archetype",
+        "hierarchy permission",
+        "operating hierarchy"
+      ],
+      "link": "docs/14-glossary.md#g-parent"
+    },
+    {
+      "term": "payer",
+      "also": [],
+      "definition": "The Node configured to pay a consuming Node's shared-service charges: the same Node, its Parent or Root, independent of the payment model. The charge is Fixed Cost of the payer.",
+      "statements": [
+        "10.17",
+        "10.21",
+        "10.19"
+      ],
+      "see_also": [
+        "consuming Node",
+        "shared-service charge",
+        "payment model",
+        "Parent",
+        "Root",
+        "Fixed Cost",
+        "manual sale"
+      ],
+      "link": "docs/14-glossary.md#g-payer"
+    },
+    {
+      "term": "payment",
+      "also": [],
+      "definition": "A recorded amount that leaves a Wallet, lands on a Wallet, or both. A payment to an external Node leaves the tracked Wallets and a payment from an external Node enters them. A payment can carry tags.",
+      "statements": [
+        "17.3",
+        "18.8",
+        "14.13"
+      ],
+      "see_also": [
+        "Wallet",
+        "external Node",
+        "tag"
+      ],
+      "link": "docs/14-glossary.md#g-payment"
+    },
+    {
+      "term": "payment model",
+      "also": [],
+      "definition": "One of three models a shared-service Offering explicitly selects: Percentage of Revenue, Fixed per Employee or Fixed Allocation. The selected payment model uses its matching parameter; the other payment parameters do not apply.",
+      "statements": [
+        "10.9",
+        "10.14",
+        "10.15"
+      ],
+      "see_also": [
+        "shared-service Offering",
+        "Percentage of Revenue",
+        "Fixed per Employee",
+        "Fixed Allocation",
+        "CA-SHRSVC"
+      ],
+      "link": "docs/14-glossary.md#g-payment-model"
+    },
+    {
+      "term": "Pending",
+      "also": [],
+      "definition": "The state of a Milestone that has not been accepted. Its only transition is to Reached.",
+      "statements": [
+        "12.23",
+        "12.22"
+      ],
+      "see_also": [
+        "Milestone",
+        "Reached",
+        "acceptance"
+      ],
+      "link": "docs/14-glossary.md#g-pending"
+    },
+    {
+      "term": "Per seat",
+      "also": [],
+      "definition": "A business equation of the Access per period family that multiplies the seat rate by the seat count. The terms select the peak, average or end-of-period count.",
+      "statements": [
+        "9.25",
+        "9.23"
+      ],
+      "see_also": [
+        "Access per period",
+        "business equation"
+      ],
+      "link": "docs/14-glossary.md#g-per-seat"
+    },
+    {
+      "term": "Percentage of Revenue",
+      "also": [],
+      "definition": "A payment model that applies the shared-service Offering's selected percentage to the consuming Node's revenue.",
+      "statements": [
+        "10.10",
+        "10.9"
+      ],
+      "see_also": [
+        "payment model",
+        "shared-service Offering",
+        "consuming Node",
+        "revenue"
+      ],
+      "link": "docs/14-glossary.md#g-percentage-of-revenue"
+    },
+    {
+      "term": "Percentage take",
+      "also": [],
+      "definition": "A business equation of the Intermediation family that applies an agreed percentage to the sum of referenced transaction amounts.",
+      "statements": [
+        "9.44",
+        "9.38"
+      ],
+      "see_also": [
+        "business equation",
+        "Intermediation",
+        "referenced transaction",
+        "take"
+      ],
+      "link": "docs/14-glossary.md#g-percentage-take"
+    },
+    {
+      "term": "Person holder",
+      "also": [],
+      "definition": "A Cap Table holder who is an individual person and not a Node.",
+      "statements": [
+        "20.3"
+      ],
+      "see_also": [
+        "Cap Table holder",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-person-holder"
+    },
+    {
+      "term": "Plan",
+      "also": [],
+      "definition": "A business equation of the Access per period family that charges the fee of each selected plan in proportion to the days spent on that plan during the billing period.",
+      "statements": [
+        "9.26",
+        "9.23"
+      ],
+      "see_also": [
+        "Access per period",
+        "billing period",
+        "business equation"
+      ],
+      "link": "docs/14-glossary.md#g-plan"
+    },
+    {
+      "term": "plane",
+      "also": [],
+      "definition": "A grouping of Relation types by purpose. There are five planes: structural, alternative, commercial, lifecycle and demand. Each Relation type belongs to one, and the type determines the plane.",
+      "statements": [
+        "11.5"
+      ],
+      "see_also": [
+        "Relation type",
+        "Relation"
+      ],
+      "link": "docs/14-glossary.md#g-plane"
+    },
+    {
+      "term": "platform",
+      "also": [
+        "platform Offering"
+      ],
+      "definition": "The Offering at the target end of an Instance Of Relation, of which the Offering at the source end is one instance. Its cost is divided among its instances by the multiplicity.",
+      "statements": [
+        "11.9",
+        "11.49"
+      ],
+      "see_also": [
+        "Instance Of",
+        "multiplicity",
+        "composed cost",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-platform"
+    },
+    {
+      "term": "prerequisite",
+      "also": [],
+      "definition": "The Offering depended on in a prerequisite dependency. A prerequisite can be marked required, and an Offering cannot become Active while one of its required prerequisites is not Active.",
+      "statements": [
+        "11.14",
+        "11.15",
+        "11.16"
+      ],
+      "see_also": [
+        "prerequisite dependency",
+        "Depends On",
+        "Offering",
+        "Active"
+      ],
+      "link": "docs/14-glossary.md#g-prerequisite"
+    },
+    {
+      "term": "prerequisite dependency",
+      "also": [],
+      "definition": "A Depends On Relation in the prerequisite sense: the buyer must already have the Offering depended on, buys both Offerings, each from its own seller, and the prices add up.",
+      "statements": [
+        "11.14",
+        "11.12"
+      ],
+      "see_also": [
+        "Depends On",
+        "sense",
+        "prerequisite",
+        "buyer",
+        "seller",
+        "Offering",
+        "Active",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-prerequisite-dependency"
+    },
+    {
+      "term": "Professional service",
+      "also": [],
+      "definition": "An Offering Archetype that permits Time and materials, Fixed price per scope, Flat subscription and Outcome based. Its suggested default is Time and materials.",
+      "statements": [
+        "9.59",
+        "8.15"
+      ],
+      "see_also": [
+        "Offering Archetype",
+        "Time and materials",
+        "Fixed price per scope",
+        "Outcome based"
+      ],
+      "link": "docs/14-glossary.md#g-professional-service"
+    },
+    {
+      "term": "Proportional to headcount",
+      "also": [],
+      "definition": "An allocation method that divides the general pool in proportion to the allocation headcount stated on each Offering that takes part.",
+      "statements": [
+        "19.17",
+        "19.11"
+      ],
+      "see_also": [
+        "allocation method",
+        "general pool",
+        "allocation headcount",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-proportional-to-headcount"
+    },
+    {
+      "term": "Proportional to revenue",
+      "also": [],
+      "definition": "An allocation method that divides the general pool in proportion to the net revenue of each Offering that takes part in the allocation.",
+      "statements": [
+        "19.15",
+        "19.11"
+      ],
+      "see_also": [
+        "allocation method",
+        "general pool",
+        "net revenue",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-proportional-to-revenue"
+    },
+    {
+      "term": "Purchase",
+      "also": [],
+      "definition": "A Contract through which one Node buys exactly one Offering from another Node. It is one of the three Contract types.",
+      "statements": [
+        "13.1",
+        "12.2"
+      ],
+      "see_also": [
+        "Contract",
+        "Contract type",
+        "Offering",
+        "buyer"
+      ],
+      "link": "docs/14-glossary.md#g-purchase"
+    },
+    {
+      "term": "Reached",
+      "also": [],
+      "definition": "The state of a Milestone that has been accepted. A Milestone becomes Reached only from Pending.",
+      "statements": [
+        "12.23",
+        "12.22"
+      ],
+      "see_also": [
+        "Milestone",
+        "Pending",
+        "acceptance"
+      ],
+      "link": "docs/14-glossary.md#g-reached"
+    },
+    {
+      "term": "realized cost",
+      "also": [],
+      "definition": "The cost that an internal buyer reads from the payments under a Purchase.",
+      "statements": [
+        "11.54"
+      ],
+      "see_also": [
+        "buyer",
+        "payment",
+        "Purchase",
+        "composed cost"
+      ],
+      "link": "docs/14-glossary.md#g-realized-cost"
+    },
+    {
+      "term": "recorded value",
+      "also": [],
+      "definition": "A value that describes something that happened. Every value is authored, recorded or derived.",
+      "statements": [
+        "2.6",
+        "2.4"
+      ],
+      "see_also": [
+        "authored value",
+        "derived value"
+      ],
+      "link": "docs/14-glossary.md#g-recorded-value"
+    },
+    {
+      "term": "referenced transaction",
+      "also": [],
+      "definition": "A transaction that names its buyer, the buyer's Purchase of the intermediary Offering, the seller Offering and the amount of the transaction. Transaction fee counts referenced transactions; Percentage take sums their amounts.",
+      "statements": [
+        "9.40",
+        "9.43",
+        "9.44"
+      ],
+      "see_also": [
+        "buyer",
+        "Purchase",
+        "intermediary Offering",
+        "seller Offering",
+        "Aggregates"
+      ],
+      "link": "docs/14-glossary.md#g-referenced-transaction"
+    },
+    {
+      "term": "Relation",
+      "also": [],
+      "definition": "Connects an Offering to an Offering in a specified direction and with a specified type. An Addresses Relation instead connects an Offering to a Need category.",
+      "statements": [
+        "11.3"
+      ],
+      "see_also": [
+        "Offering",
+        "Relation type",
+        "Addresses",
+        "Need"
+      ],
+      "link": "docs/14-glossary.md#g-relation"
+    },
+    {
+      "term": "Relation type",
+      "also": [],
+      "definition": "The type of a Relation. O2A defines exactly eight: Depends On, Composes Into, Instance Of, Aggregates, Substitutable, Complements, Replaces and Addresses. Each belongs to one of five planes.",
+      "statements": [
+        "11.4",
+        "11.5",
+        "11.3"
+      ],
+      "see_also": [
+        "Relation",
+        "plane",
+        "Depends On",
+        "Addresses"
+      ],
+      "link": "docs/14-glossary.md#g-relation-type"
+    },
+    {
+      "term": "repayment",
+      "also": [],
+      "definition": "The borrower's return of the amount of a loan to the lender. It is recorded as one or more Direct Transfers from the borrower to the lender; each names the loan it repays.",
+      "statements": [
+        "18.25",
+        "18.22",
+        "18.20"
+      ],
+      "see_also": [
+        "loan",
+        "borrower",
+        "lender",
+        "repayment date",
+        "interest",
+        "Direct Transfer",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-repayment"
+    },
+    {
+      "term": "repayment date",
+      "also": [],
+      "definition": "The date, which a loan can state, by which the borrower repays the amount of the loan and pays any interest.",
+      "statements": [
+        "18.23"
+      ],
+      "see_also": [
+        "loan",
+        "repayment",
+        "interest",
+        "borrower"
+      ],
+      "link": "docs/14-glossary.md#g-repayment-date"
+    },
+    {
+      "term": "Replaces",
+      "also": [],
+      "definition": "A Relation type of the lifecycle plane. It records that one Offering is the successor of another, and by itself it changes the state of no Offering.",
+      "statements": [
+        "11.20",
+        "11.4",
+        "11.5"
+      ],
+      "see_also": [
+        "Relation type",
+        "plane",
+        "Offering",
+        "Offering state"
+      ],
+      "link": "docs/14-glossary.md#g-replaces"
+    },
+    {
+      "term": "resale",
+      "also": [],
+      "definition": "A supplier invoice in bulk, without transaction data for each buyer. A resale computes no take: the reseller records the supplier cost and the sale of its own Offering.",
+      "statements": [
+        "9.49"
+      ],
+      "see_also": [
+        "take",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-resale"
+    },
+    {
+      "term": "revenue",
+      "also": [],
+      "definition": "Offering revenue: its sales, less amounts Revenue Splits route away, plus shared revenue routed to it. Node revenue: its Offerings' revenue, revenue belonging to no Offering, and shared revenue routed to its default Wallet.",
+      "statements": [
+        "19.20",
+        "19.24",
+        "19.25",
+        "19.2"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "shared revenue",
+        "Offering Wallet",
+        "default Wallet"
+      ],
+      "link": "docs/14-glossary.md#g-revenue"
+    },
+    {
+      "term": "revenue allocation",
+      "also": [],
+      "definition": "The allocation of revenue a Revenue Split makes through Fixed Percentage shares. A Joint Venture carries one among its constructors, independent of its Cap Table allocation.",
+      "statements": [
+        "14.4",
+        "15.14",
+        "15.15"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "Joint Venture",
+        "Cap Table allocation"
+      ],
+      "link": "docs/14-glossary.md#g-revenue-allocation"
+    },
+    {
+      "term": "Revenue Split",
+      "also": [],
+      "definition": "A Contract that routes inbound revenue from its source collection points to its destinations through Fixed Percentage shares. It has one of three variants: Standalone, Bundle Linked or Joint Venture.",
+      "statements": [
+        "14.2",
+        "14.4",
+        "14.8",
+        "12.2"
+      ],
+      "see_also": [
+        "collection point",
+        "destination",
+        "Contract type",
+        "Standalone Revenue Split",
+        "Bundle Linked Revenue Split",
+        "Joint Venture",
+        "selection rule",
+        "Direct Transfer"
+      ],
+      "link": "docs/14-glossary.md#g-revenue-split"
+    },
+    {
+      "term": "Root",
+      "also": [
+        "organization Root",
+        "organization root"
+      ],
+      "definition": "Root is the Node at the top of an organization's operating hierarchy. Every organization has one Root, and an organization is defined by the existence of its Root.",
+      "statements": [
+        "4.8",
+        "4.9",
+        "4.7",
+        "4.6"
+      ],
+      "see_also": [
+        "Node",
+        "operating hierarchy",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-root"
+    },
+    {
+      "term": "routed amount",
+      "also": [],
+      "definition": "An amount that a Revenue Split routes from a source collection point to a destination. It keeps the reference to the Offering whose sale produced it, and a P&L reads it as it was recorded.",
+      "statements": [
+        "19.8",
+        "19.9",
+        "14.2"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "collection point",
+        "destination",
+        "Offering",
+        "P&L"
+      ],
+      "link": "docs/14-glossary.md#g-routed-amount"
+    },
+    {
+      "term": "selection rule",
+      "also": [],
+      "definition": "The rule by which a Revenue Split selects incoming revenue at its source collection point, according to the presence of a tag or any other agreed rule system. Without one, the Revenue Split applies to all incoming revenue there. A payment it excludes remains whole at the source collection point.",
+      "statements": [
+        "14.18",
+        "14.19",
+        "14.23"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "collection point",
+        "tag",
+        "tag filter"
+      ],
+      "link": "docs/14-glossary.md#g-selection-rule"
+    },
+    {
+      "term": "seller",
+      "also": [
+        "Purchase seller",
+        "selling Node"
+      ],
+      "definition": "The Node that sells through a Purchase or a manual sale. An external Node can sell its external Offerings through a Purchase, never through a manual sale.",
+      "statements": [
+        "13.3",
+        "6.1",
+        "18.17"
+      ],
+      "see_also": [
+        "buyer",
+        "Purchase",
+        "manual sale",
+        "external Node",
+        "seller Offering"
+      ],
+      "link": "docs/14-glossary.md#g-seller"
+    },
+    {
+      "term": "seller Offering",
+      "also": [],
+      "definition": "The Offering at the source end of an Aggregates Relation, which points to the Offering of an intermediary.",
+      "statements": [
+        "11.10",
+        "9.41"
+      ],
+      "see_also": [
+        "Aggregates",
+        "intermediary Offering",
+        "intermediary",
+        "referenced transaction"
+      ],
+      "link": "docs/14-glossary.md#g-seller-offering"
+    },
+    {
+      "term": "sense",
+      "also": [],
+      "definition": "A Depends On Relation has one of two senses: encapsulated or prerequisite. Only a Depends On Relation has a sense.",
+      "statements": [
+        "11.12",
+        "11.17"
+      ],
+      "see_also": [
+        "Depends On",
+        "encapsulated dependency",
+        "prerequisite dependency"
+      ],
+      "link": "docs/14-glossary.md#g-sense"
+    },
+    {
+      "term": "shared revenue",
+      "also": [],
+      "definition": "An amount routed to a Wallet and read apart from the sales of Offerings: an internal Node reads it on its default Wallet, and an Offering reads it on its Offering Wallet.",
+      "statements": [
+        "19.5",
+        "19.6"
+      ],
+      "see_also": [
+        "internal Node",
+        "default Wallet",
+        "Offering Wallet",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-shared-revenue"
+    },
+    {
+      "term": "Shared Service",
+      "also": [
+        "shared service"
+      ],
+      "definition": "A service shared within the organization. A Node provides it through a shared-service Offering to the whole organization and it gets paid through a tax-like model and not purchased.",
+      "statements": [
+        "10.1",
+        "10.6",
+        "10.8",
+        "10.9"
+      ],
+      "see_also": [
+        "shared-service Offering",
+        "Shared Service Provider",
+        "consuming Node",
+        "payment model",
+        "CA-SHRSVC"
+      ],
+      "link": "docs/14-glossary.md#g-shared-service"
+    },
+    {
+      "term": "Shared Service Provider",
+      "also": [],
+      "definition": "A Node that provides one or more shared-service Offerings.",
+      "statements": [
+        "10.2"
+      ],
+      "see_also": [
+        "Node",
+        "shared-service Offering",
+        "Unit Type"
+      ],
+      "link": "docs/14-glossary.md#g-shared-service-provider"
+    },
+    {
+      "term": "shared-service charge",
+      "also": [],
+      "definition": "The charge of a shared-service Offering for the period the Offering states. It is revenue on its Offering and Fixed Cost of its payer, and it preserves the identity of its consuming Node.",
+      "statements": [
+        "10.21",
+        "10.13",
+        "10.20"
+      ],
+      "see_also": [
+        "shared-service Offering",
+        "payer",
+        "consuming Node",
+        "Fixed Cost",
+        "payment model"
+      ],
+      "link": "docs/14-glossary.md#g-shared-service-charge"
+    },
+    {
+      "term": "shared-service Offering",
+      "also": [],
+      "definition": "An Offering through which a Node provides a service shared within the organization. It has no Offering Taxonomy Type, Offering Archetype, business equation, Billable Interface or Purchase. It explicitly selects one payment model.",
+      "statements": [
+        "10.1",
+        "10.7",
+        "10.8",
+        "10.9"
+      ],
+      "see_also": [
+        "Offering",
+        "Node",
+        "Shared Service",
+        "Shared Service Provider",
+        "payment model",
+        "Offering Taxonomy Type",
+        "Billable Interface"
+      ],
+      "link": "docs/14-glossary.md#g-shared-service-offering"
+    },
+    {
+      "term": "Signed",
+      "also": [],
+      "definition": "A Contract state meaning that all the parties have agreed and the Contract is not yet Active. Only Revenue Splits and Investments pass through it; a Purchase is never Signed.",
+      "statements": [
+        "12.8",
+        "12.13",
+        "12.14",
+        "12.12"
+      ],
+      "see_also": [
+        "Contract",
+        "Revenue Split",
+        "Investment",
+        "Purchase"
+      ],
+      "link": "docs/14-glossary.md#g-signed"
+    },
+    {
+      "term": "SLA",
+      "also": [
+        "service level agreement"
+      ],
+      "definition": "A service level agreement (SLA) specifies service metrics, their levels and their measurement sources within a Billable Interface version.",
+      "statements": [
+        "9.8"
+      ],
+      "see_also": [
+        "Billable Interface"
+      ],
+      "link": "docs/14-glossary.md#g-sla"
+    },
+    {
+      "term": "Standalone Revenue Split",
+      "also": [
+        "Standalone"
+      ],
+      "definition": "A Revenue Split variant that is created manually. It may use default or Offering Wallet sources, may route to default or Offering Wallets or to external Nodes, and may be indefinite or time-bounded.",
+      "statements": [
+        "14.9",
+        "14.8"
+      ],
+      "see_also": [
+        "Revenue Split",
+        "default Wallet",
+        "Offering Wallet",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-standalone-revenue-split"
+    },
+    {
+      "term": "Substitutable",
+      "also": [],
+      "definition": "A Relation type of the alternative plane. It is symmetric and serves the de-duplication of Offerings.",
+      "statements": [
+        "11.18",
+        "11.4",
+        "11.5"
+      ],
+      "see_also": [
+        "Relation type",
+        "plane",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-substitutable"
+    },
+    {
+      "term": "Supporting",
+      "also": [],
+      "definition": "A Node archetype that describes Unit Types that provide enabling capabilities to other Nodes.",
+      "statements": [
+        "5.17",
+        "5.15"
+      ],
+      "see_also": [
+        "Node archetype",
+        "Unit Type",
+        "Node"
+      ],
+      "link": "docs/14-glossary.md#g-supporting"
+    },
+    {
+      "term": "tag",
+      "also": [],
+      "definition": "A label. A payment, an Offering or a Contract can carry zero or more tags.",
+      "statements": [
+        "14.13"
+      ],
+      "see_also": [
+        "payment",
+        "Offering",
+        "Contract",
+        "tag filter"
+      ],
+      "link": "docs/14-glossary.md#g-tag"
+    },
+    {
+      "term": "tag filter",
+      "also": [],
+      "definition": "A filter that lists tags and selects a payment when at least one payment tag exactly matches a tag listed in the filter.",
+      "statements": [
+        "14.21"
+      ],
+      "see_also": [
+        "tag",
+        "payment",
+        "selection rule"
+      ],
+      "link": "docs/14-glossary.md#g-tag-filter"
+    },
+    {
+      "term": "take",
+      "also": [],
+      "definition": "The amount an intermediary keeps on transactions that it does not own.",
+      "statements": [
+        "9.39"
+      ],
+      "see_also": [
+        "intermediary"
+      ],
+      "link": "docs/14-glossary.md#g-take"
+    },
+    {
+      "term": "Terminated",
+      "also": [],
+      "definition": "A Contract state that records completion or cancellation. It is the last state in the lifecycle of every Contract type.",
+      "statements": [
+        "12.9",
+        "12.11",
+        "12.13",
+        "12.14",
+        "12.2"
+      ],
+      "see_also": [
+        "Contract",
+        "lifecycle state",
+        "Purchase",
+        "Revenue Split"
+      ],
+      "link": "docs/14-glossary.md#g-terminated"
+    },
+    {
+      "term": "Tiered usage",
+      "also": [],
+      "definition": "A business equation of the Metered usage family that applies each pricing band's rate to the units within that band, then applies the excess rate above the last band.",
+      "statements": [
+        "9.21",
+        "9.19"
+      ],
+      "see_also": [
+        "Metered usage",
+        "business equation",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-tiered-usage"
+    },
+    {
+      "term": "Time and materials",
+      "also": [],
+      "definition": "A business equation of the Work and delivery family that adds the amount for hours at each role's agreed rate to material costs with the agreed markup.",
+      "statements": [
+        "9.34",
+        "9.33"
+      ],
+      "see_also": [
+        "business equation",
+        "Work and delivery",
+        "markup"
+      ],
+      "link": "docs/14-glossary.md#g-time-and-materials"
+    },
+    {
+      "term": "total COGS",
+      "also": [],
+      "definition": "The total COGS of an Offering is its Offering COGS plus the General COGS allocated to it.",
+      "statements": [
+        "19.21"
+      ],
+      "see_also": [
+        "Offering COGS",
+        "General COGS",
+        "COGS",
+        "Offering"
+      ],
+      "link": "docs/14-glossary.md#g-total-cogs"
+    },
+    {
+      "term": "Transaction fee",
+      "also": [],
+      "definition": "A business equation of the Intermediation family that multiplies the fee per transaction by the number of referenced transactions.",
+      "statements": [
+        "9.43",
+        "9.38"
+      ],
+      "see_also": [
+        "business equation",
+        "Intermediation",
+        "referenced transaction"
+      ],
+      "link": "docs/14-glossary.md#g-transaction-fee"
+    },
+    {
+      "term": "Two part tariff",
+      "also": [],
+      "definition": "A business equation of the Hybrid family that adds a fixed fee to a unit rate multiplied by usage. Only the fixed fee uses the covered-day proportion.",
+      "statements": [
+        "9.29",
+        "9.28"
+      ],
+      "see_also": [
+        "business equation",
+        "Hybrid",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-two-part-tariff"
+    },
+    {
+      "term": "unallocated residual",
+      "also": [
+        "residual"
+      ],
+      "definition": "The amount left after allocating a selected payment. It remains at the source collection point or, in an integral split, at the collection point where the revenue arrived.",
+      "statements": [
+        "14.25",
+        "14.6",
+        "14.33"
+      ],
+      "see_also": [
+        "payment",
+        "collection point",
+        "Revenue Split",
+        "integral split"
+      ],
+      "link": "docs/14-glossary.md#g-unallocated-residual"
+    },
+    {
+      "term": "Unit based",
+      "also": [],
+      "definition": "A business equation of the Metered usage family that multiplies the unit rate by the number of units.",
+      "statements": [
+        "9.20",
+        "9.19"
+      ],
+      "see_also": [
+        "Metered usage",
+        "business equation",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-unit-based"
+    },
+    {
+      "term": "unit of account",
+      "also": [],
+      "definition": "The single unit in which all amounts in an organization are expressed.",
+      "statements": [
+        "17.1"
+      ],
+      "see_also": [
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-unit-of-account"
+    },
+    {
+      "term": "Unit Type",
+      "also": [],
+      "definition": "A Unit Type is a category of Nodes defined by an organization, with common rules for Nodes of that type. Each internal Node belongs to exactly one; an external Node has none.",
+      "statements": [
+        "5.1",
+        "5.2",
+        "5.4"
+      ],
+      "see_also": [
+        "Node",
+        "organization",
+        "Node archetype",
+        "CA-UNITYP",
+        "internal Node",
+        "external Node"
+      ],
+      "link": "docs/14-glossary.md#g-unit-type"
+    },
+    {
+      "term": "Unspecified",
+      "also": [],
+      "definition": "The Node archetype that is the explicit fallback when the Node archetype is not yet determined.",
+      "statements": [
+        "5.19",
+        "5.15"
+      ],
+      "see_also": [
+        "Node archetype",
+        "Unit Type"
+      ],
+      "link": "docs/14-glossary.md#g-unspecified"
+    },
+    {
+      "term": "Validated",
+      "also": [],
+      "definition": "A configuration governance state: the Configuration Artifact has been confirmed and actively governs behavior.",
+      "statements": [
+        "3.12",
+        "3.9"
+      ],
+      "see_also": [
+        "configuration governance state",
+        "Configuration Artifact",
+        "Draft",
+        "Iterated"
+      ],
+      "link": "docs/14-glossary.md#g-validated"
+    },
+    {
+      "term": "Volume usage",
+      "also": [],
+      "definition": "A business equation of the Metered usage family that selects the rate for the highest threshold reached by the total quantity and applies that rate to all units.",
+      "statements": [
+        "9.22",
+        "9.19"
+      ],
+      "see_also": [
+        "Metered usage",
+        "business equation",
+        "family"
+      ],
+      "link": "docs/14-glossary.md#g-volume-usage"
+    },
+    {
+      "term": "Wallet",
+      "also": [],
+      "definition": "A Wallet is a balance container owned by an internal Node or, for a Bundle Wallet, the organization. It is a landing or source point for value flows.",
+      "statements": [
+        "17.2"
+      ],
+      "see_also": [
+        "internal Node",
+        "default Wallet",
+        "Offering Wallet",
+        "Bundle Wallet",
+        "collection point",
+        "organization"
+      ],
+      "link": "docs/14-glossary.md#g-wallet"
+    },
+    {
+      "term": "Weighted",
+      "also": [],
+      "definition": "An allocation method that divides the general pool by a weight in basis points stated for each Active Offering of the Node. The weights total exactly 10,000 basis points.",
+      "statements": [
+        "19.19",
+        "19.11"
+      ],
+      "see_also": [
+        "allocation method",
+        "general pool",
+        "basis point",
+        "Active"
+      ],
+      "link": "docs/14-glossary.md#g-weighted"
+    },
+    {
+      "term": "Work and delivery",
+      "also": [],
+      "definition": "The family of business equations in which the buyer pays for effort, a scope or an outcome. Its equations are Time and materials, Fixed price per scope and Outcome based.",
+      "statements": [
+        "9.33",
+        "9.17"
+      ],
+      "see_also": [
+        "family",
+        "business equation",
+        "buyer",
+        "Time and materials",
+        "Fixed price per scope",
+        "Outcome based"
+      ],
+      "link": "docs/14-glossary.md#g-work-and-delivery"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+id,number,page,section,text
+S1,1.1,What is O2A,"Nodes, Offerings and Contracts",O2A means Open Organization Alliance.
+S2,1.2,What is O2A,"Nodes, Offerings and Contracts","O2A is a semantic standard for organizational structure, offerings, agreements and value flows."
+S3,1.3,What is O2A,"Nodes, Offerings and Contracts","O2A does not prescribe a software architecture, API, storage engine or user interface."
+S4,4.1,Nodes,The organization,A Node denotes an organizational unit.
+S5,4.2,Nodes,The organization,"A Node can represent a team, department, business unit, subsidiary, shared vehicle or another discrete organizational group."
+S6,4.3,Nodes,The organization,"A Node can own resources, provide services and enter Contracts, subject to its applicable rules."
+S7,4.8,Nodes,The organization,The organization Root is itself a Node.
+S8,4.9,Nodes,The organization,Root always occupies the top of the operating hierarchy.
+S9,4.13,Nodes,The organization,An external Node represents a party outside the Root organization and stays outside its operating hierarchy.
+S10,5.1,Nodes,Unit Types and archetypes,"A Unit Type is a category of Nodes defined by an organization, with common rules for Nodes of that type."
+S11,5.2,Nodes,Unit Types and archetypes,Each internal Node belongs to exactly one Unit Type.
+S12,5.11,Nodes,Unit Types and archetypes,A Node archetype is a category defined by O2A that describes the general role of a Node.
+S13,5.12,Nodes,Unit Types and archetypes,Each Unit Type selects exactly one Node archetype.
+S14,5.13,Nodes,Unit Types and archetypes,Each internal Node has the Node archetype selected for its Unit Type.
+S15,5.14,Nodes,Unit Types and archetypes,Different Unit Types can select the same Node archetype.
+S16,5.5,Nodes,Unit Types and archetypes,A Node can be Parent to other Nodes when the applicable Unit Types permit that relationship.
+S17,4.4,Nodes,The organization,A Node can record its employee headcount.
+S18,2.1,"Language, configuration, implementation",,Configuration is the process by which an organization tailors O2A to its structure.
+S19,2.2,"Language, configuration, implementation",,"A Configuration Artifact holds an organization's configuration for a defined area, under the configuration governance rules."
+S20,3.1,Configuration,,O2A defines seven kinds of Configuration Artifact.
+S21,3.2,Configuration,,Unit Types and Hierarchy (CA-UNITYP) configures the Unit Types and their hierarchy permissions.
+S22,3.3,Configuration,,Unit Lifecycle (CA-UNILIF) configures Node Lifecycle Stages for each Unit Type: the stages an organization uses to describe its Nodes.
+S23,3.4,Configuration,,Customers and Needs (CA-CUSNED) is the Configuration Artifact that defines an organization's customer-segment types and need categories.
+S24,3.5,Configuration,,"Offering Taxonomy Types (CA-OFFTAX) configures the organization's classifications of Offerings, the catalog items it makes available."
+S25,3.6,Configuration,,P&L Management (CA-PLMGMT) configures how the organization governs profit and loss by Unit Type and Node Lifecycle Stage.
+S26,3.7,Configuration,,Shared Services (CA-SHRSVC) configures payment parameter defaults for services shared within the organization.
+S27,3.8,Configuration,,Go-to-Market Access (CA-GTMACC) governs which Unit Types may offer to external Nodes and at which Node Lifecycle Stages.
+S28,3.27,Configuration,,Providing value to customers is the organization's primary collective outcome because it provides the means to sustain the organization over time.
+S29,3.28,Configuration,,Customer types and Needs describe whom the organization aims to serve and what it aims to address.
+S30,3.29,Configuration,,A Customer type is a customer segment configured in CA-CUSNED.
+S31,3.30,Configuration,,A Need is a Need category configured in CA-CUSNED. Need category is another name for a Need.
+S32,3.31,Configuration,,A Need may identify the Customer type that has it.
+S33,3.33,Configuration,,"O2A describes Customer types and Need categories, not individual accounts."
+S34,8.1,Offerings & Composition,Offerings,"An Offering is something a Node provides: a catalog item that can be bought, subscribed to or used."
+S35,8.2,Offerings & Composition,Offerings,An Offering has an owner.
+S36,8.3,Offerings & Composition,Offerings,An Offering can provide value to customers by addressing a Need.
+S37,8.4,Offerings & Composition,Offerings,An Offering may address no Need.
+S38,13.2,Contracts,Purchases,A buyer is the Node that buys an Offering through a Purchase.
+S39,11.25,Offerings & Composition,Composition,A Bundle is an Offering and inherits the general Offering model.
+S40,11.26,Offerings & Composition,Composition,A Bundle is a flat composition of at least two Offerings sold together as one unit.
+S41,8.11,Offerings & Composition,Offerings,An Offering Taxonomy Type is an organization's classification of Offerings.
+S42,9.1,Offerings & Composition,Billable Interfaces,"A business equation defines how quantities, parameters and conditions determine the amount owed for an Offering."
+S43,8.14,Offerings & Composition,Offerings,An Offering Archetype is an optional O2A classification that defines the permitted business equations and may suggest commercial defaults.
+S44,9.3,Offerings & Composition,Billable Interfaces,"Interface terms are the structured commercial values used by the business equation, such as rates, fees and pricing bands."
+S45,9.2,Offerings & Composition,Billable Interfaces,A Billable Interface is a versioned commercial definition that configures one business equation and its terms for one Offering.
+S46,9.4,Offerings & Composition,Billable Interfaces,A billing period is the recurring interval for which a Billable Interface defines its charge.
+S47,9.6,Offerings & Composition,Billable Interfaces,A Billable Interface maps its configured terms and one billing period's inputs to an amount.
+S48,9.54,Offerings & Composition,Billable Interfaces,"Offering Unit names what the equation counts and must remain distinct from Unit Type, which classifies Nodes."
+S49,9.8,Offerings & Composition,Billable Interfaces,"A service level agreement (SLA) specifies service metrics, their levels and their measurement sources within a Billable Interface version."
+S50,20.1,"Payments, equity and results",Equity,A Cap Table records the equity structure of an internal Node.
+S51,20.4,"Payments, equity and results",Equity,"A basis point is one hundredth of a percentage point; 10,000 basis points equal 100 percent."
+S52,17.2,"Payments, equity and results",Wallets and costs,"A Wallet is a balance container owned by an internal Node or, for a Bundle Wallet, the organization; it is a landing or source point for value flows."
+S53,20.2,"Payments, equity and results",Equity,Every internal Node has exactly one Cap Table from creation; an external Node has no Cap Table of its own. Each Cap Table identifies the Node whose equity it records.
+S54,20.3,"Payments, equity and results",Equity,"Cap Table holders may be Nodes or individual persons; a Person holder is not a Node, while an outside legal entity uses an external Node."
+S55,12.1,Contracts,Every Contract,A Contract is a formal agreement between at least two party Nodes.
+S56,12.4,Contracts,Every Contract,A Contract party may be an external Node.
+S57,12.2,Contracts,Every Contract,"O2A recognizes exactly these Contract types: Purchase, Revenue Split and Investment."
+S58,13.1,Contracts,Purchases,A Purchase is a Contract through which one Node buys exactly one Offering from another Node.
+S59,14.1,Contracts,Revenue Splits,A collection point is a Wallet used as a revenue entry point.
+S60,14.2,Contracts,Revenue Splits,A Revenue Split routes inbound revenue from its source collection points to its destinations. Each destination is either an external Node or a collection point of an internal Node.
+S61,14.3,Contracts,Revenue Splits,Collection points are a Node default Wallet or an Offering Wallet.
+S62,14.10,Contracts,Revenue Splits,Bundle Linked Revenue Split is created with its Bundle; its source is the organization-owned Bundle Wallet and its destinations are component Offering Wallets.
+S63,17.6,"Payments, equity and results",Wallets and costs,A Bundle Wallet is the Offering Wallet of a Bundle.
+S64,14.12,Contracts,Revenue Splits,Only the Joint Venture variant of Revenue Split creates a Node at Contract signature; this Node is called a contract node.
+S65,16.1,Contracts,Investments,An Investment is a Contract that sets an existing internal Node's Cap Table allocation and may schedule capital payments to that Node.
+S66,16.11,Contracts,Investments,A disbursement is a capital payment that an Investment schedules from one or more of its investors to the investee: a lump sum or a bounded recurring stream.
+S67,16.15,Contracts,Investments,An Investment may have zero disbursements.
+S68,16.2,Contracts,Investments,An Investment has one or more investor Nodes.
+S69,16.3,Contracts,Investments,The investee must be an internal Node that exists before Contract creation.
+S70,12.19,Contracts,Every Contract,A Contract can have Milestones.
+S71,12.20,Contracts,Every Contract,A Milestone describes the condition that guarantees its acceptance.
+S72,12.21,Contracts,Every Contract,Every Milestone belongs to exactly one Contract and has an identifier unique within that Contract.
+S73,9.9,Offerings & Composition,Billable Interfaces,"Oracle denotes an external information source, distinct from a person’s human attestation, and is the named evidence source for current SLA and outcome Measurements."
+S74,9.10,Offerings & Composition,Billable Interfaces,A Measurement is a recorded value from an Oracle.
+S75,19.1,"Payments, equity and results",Reading a P&L,"P&L means profit and loss. It shows revenues, costs and margins for a selected period, calculated from recorded values."
+S76,17.9,"Payments, equity and results",Wallets and costs,COGS means cost of goods sold. O2A distinguishes Offering COGS from General COGS.
+S77,17.12,"Payments, equity and results",Wallets and costs,Fixed Cost records a real fixed cost of a Node. It can be attributed to one of that Node's own Offerings.
+S78,18.19,"Payments, equity and results",Payments,"Direct Transfer classifies capital or another Node transfer without P&L effect, including Investment disbursements and Joint Venture payouts of retained revenue."
+S79,18.14,"Payments, equity and results",Payments,"A manual sale is a recorded fixed-amount payment that an internal Node receives from another Node, naming no sold Offering and no Contract."
+S80,11.3,Offerings & Composition,Composition,"A Relation connects an Offering to an Offering in a specified direction and with a specified type, except Addresses, which connects an Offering to a Need category."
+S81,11.7,Offerings & Composition,Composition,A Depends On Relation points from an Offering to an Offering it depends on.
+S82,11.4,Offerings & Composition,Composition,"O2A defines exactly eight Relation types: Depends On, Composes Into, Instance Of, Aggregates, Substitutable, Complements, Replaces and Addresses."
+S83,11.5,Offerings & Composition,Composition,"A plane groups Relation types by purpose. Each Relation type belongs to one of five planes: structural, alternative, commercial, lifecycle or demand. The type determines the plane."
+S84,11.6,Offerings & Composition,Composition,"Depends On, Composes Into, Instance Of and Aggregates belong to the structural plane."
+S85,11.8,Offerings & Composition,Composition,A Composes Into Relation points from a component Offering to the Bundle it belongs to.
+S86,11.9,Offerings & Composition,Composition,An Instance Of Relation points from an Offering to the platform Offering of which it is one instance. Its multiplicity states among how many instances the cost of the platform is divided.
+S87,11.10,Offerings & Composition,Composition,An Aggregates Relation points from a seller Offering to the Offering of an intermediary.
+S88,11.11,Offerings & Composition,Composition,The Node that owns the Offering at the target end of an Aggregates Relation is an intermediary.
+S89,11.18,Offerings & Composition,Composition,Substitutable belongs to the alternative plane and is symmetric; it serves the de-duplication of Offerings.
+S90,11.19,Offerings & Composition,Composition,Complements belongs to the commercial plane: it points from an Offering to another Offering that it makes more useful when a buyer has both. By itself it creates no Bundle.
+S91,11.20,Offerings & Composition,Composition,Replaces belongs to the lifecycle plane: it records that one Offering is the successor of another. By itself it changes the state of no Offering.
+S92,11.21,Offerings & Composition,Composition,Addresses belongs to the demand plane. It is the only link between an Offering and a Need.
+S93,2.4,"Language, configuration, implementation",,"Every value is authored, recorded or derived."
+S94,2.5,"Language, configuration, implementation",,Someone decides an authored value.
+S95,2.6,"Language, configuration, implementation",,A recorded value describes something that happened.
+S96,2.7,"Language, configuration, implementation",,A formula computes a derived value from source data.
+S97,11.47,Offerings & Composition,Composition,"Composed cost is calculated from the applicable Relations, published component Billable Interfaces and supplied inputs."
+S98,11.53,Offerings & Composition,Composition,Composed cost reads published default terms.
+S99,11.48,Offerings & Composition,Composition,"Composed cost counts three kinds of component of an Offering: an Offering it depends on in the encapsulated sense, an Offering that composes into it, and the platform of which it is an instance."
+S100,11.49,Offerings & Composition,Composition,Each component contributes the amount that its own published Billable Interface gives for the period with the inputs supplied for it; a platform contributes that amount divided by the multiplicity.
+S101,11.50,Offerings & Composition,Composition,Composed cost adds the direct components only: the published price of a component already includes its own dependencies.
+S102,11.51,Offerings & Composition,Composition,"A Depends On Relation in the prerequisite sense, an Aggregates Relation and every Relation outside the structural plane never enter composed cost."
+S103,11.52,Offerings & Composition,Composition,"An internal Offering can depend on an external Offering. When that dependency is encapsulated, the published price of the external Offering enters composed cost."
+S104,11.54,Offerings & Composition,Composition,Realized cost is the cost that an internal buyer reads from the payments under a Purchase.
+S105,11.55,Offerings & Composition,Composition,Neither composed cost nor realized cost replaces the other.
+S106,2.3,"Language, configuration, implementation",,"O2A contains the configuration rules, not an organization's actual configuration values."
+S107,3.36,Configuration,,"Nodes, Offerings and Contracts can be created only after their governing configuration basis exists."
+S108,3.35,Configuration,,An organization is operational only when each artifact of its minimally required configuration basis is Validated or Iterated.
+S109,3.34,Configuration,,"CA-CUSNED, CA-UNITYP, CA-OFFTAX and CA-PLMGMT form the minimally required configuration basis."
+S110,3.37,Configuration,,CA-SHRSVC is required to create shared-service Offerings.
+S111,3.38,Configuration,,CA-GTMACC is required where access to external buyers needs governance.
+S112,3.9,Configuration,,"The configuration governance state set is exactly Draft, Validated and Iterated."
+S113,3.10,Configuration,,"In Draft, configuration rules and structure are being defined."
+S114,3.11,Configuration,,A Draft artifact exists as authored configuration but does not unlock dependent areas.
+S115,3.12,Configuration,,A Validated artifact has been confirmed and actively governs behavior.
+S116,3.13,Configuration,,An Iterated artifact has been refined at least once after validation and governs behavior as a Validated artifact does.
+S117,3.14,Configuration,,A Configuration Artifact is unlocked only when every artifact it depends on is Validated or Iterated.
+S118,3.15,Configuration,,CA-CUSNED and CA-UNITYP depend on no other artifact.
+S119,3.16,Configuration,,CA-OFFTAX depends on CA-CUSNED and CA-UNITYP.
+S120,3.17,Configuration,,CA-UNILIF depends on CA-UNITYP.
+S121,3.18,Configuration,,"CA-PLMGMT depends on the effective CA-UNILIF basis, explicit or implicit."
+S122,3.19,Configuration,,CA-SHRSVC depends on CA-PLMGMT.
+S123,3.20,Configuration,,"CA-GTMACC depends on CA-CUSNED, CA-UNITYP and the effective CA-UNILIF basis."
+S124,3.32,Configuration,,Customer types and Needs are authored in CA-CUSNED and referenced from the Offering graph.
+S125,5.15,Nodes,Unit Types and archetypes,"The allowed node archetypes are Core, Supporting, Generic, Container and Unspecified."
+S126,5.16,Nodes,Unit Types and archetypes,The Core Node archetype describes revenue-generating Unit Types with differentiated value and P&L responsibility.
+S127,5.17,Nodes,Unit Types and archetypes,The Supporting Node archetype describes Unit Types that provide enabling capabilities to other Nodes.
+S128,5.18,Nodes,Unit Types and archetypes,The Generic Node archetype describes Unit Types that provide commodity services shared across the organization.
+S129,5.21,Nodes,Unit Types and archetypes,A Container Node can contain child Nodes in the operating hierarchy; it does not require a child at creation.
+S130,5.22,Nodes,Unit Types and archetypes,Container is a Node archetype; Parent describes a relationship between Nodes.
+S131,5.19,Nodes,Unit Types and archetypes,The Unspecified Node archetype is the explicit fallback when the Node archetype is not yet determined.
+S132,10.3,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Each Unit Type explicitly states whether its Nodes may provide shared services.
+S133,5.6,Nodes,Unit Types and archetypes,Each Unit Type explicitly states whether its Nodes may contain children.
+S134,5.7,Nodes,Unit Types and archetypes,Each Unit Type explicitly states whether its Nodes may have a parent.
+S135,5.20,Nodes,Unit Types and archetypes,"Core, Supporting, Generic and Unspecified describe Unit Types for analysis; none of them limits what the Nodes of a Unit Type may do."
+S136,5.23,Nodes,Unit Types and archetypes,Container is the only Node archetype that limits what its Nodes may do: it limits the ownership of Offerings.
+S137,3.21,Configuration,,CA-UNILIF configures Node Lifecycle Stages per Unit Type.
+S138,3.22,Configuration,,The selected configuration supplies one lifecycle definition per Unit Type.
+S139,7.6,Nodes,Change over time,"Stage strings establish no global taxonomy, stage order or transition graph."
+S140,3.23,Configuration,,Explicit authoring of CA-UNILIF is optional.
+S141,3.26,Configuration,,An explicit CA-UNILIF Draft is not an omitted artifact.
+S142,7.5,Nodes,Change over time,Each supplied Node Lifecycle Stage must belong to that Node's Unit Type.
+S143,7.4,Nodes,Change over time,An internal Node has exactly one current Node Lifecycle Stage.
+S144,3.24,Configuration,,An omitted CA-UNILIF uses one supplied implicit stage after the Validated Unit Type prerequisite.
+S145,3.25,Configuration,,That permitted implicit basis counts as the effective Validated CA-UNILIF state for unlocking CA-PLMGMT and CA-GTMACC.
+S146,19.29,"Payments, equity and results",Reading a P&L,A P&L objective is a target margin that CA-PLMGMT may set for one Unit Type at one Node Lifecycle Stage.
+S147,19.30,"Payments, equity and results",Reading a P&L,Each pair of Unit Type and Node Lifecycle Stage has at most one P&L objective.
+S148,19.31,"Payments, equity and results",Reading a P&L,"A P&L objective names one margin, gross or net, and is a percentage of the corresponding revenue."
+S149,19.32,"Payments, equity and results",Reading a P&L,"An objective of zero means break-even, a negative objective accepts a loss and a positive objective sets a profit target."
+S150,19.33,"Payments, equity and results",Reading a P&L,An absent P&L objective is not an objective of zero.
+S151,19.34,"Payments, equity and results",Reading a P&L,A P&L objective serves comparison only: it never changes how a P&L is calculated and it is never a recorded value.
+S152,4.6,Nodes,The organization,An organization is defined by the existence of its Root.
+S153,4.7,Nodes,The organization,Every organization has one Root.
+S154,4.16,Nodes,The organization,Root is never external.
+S155,5.3,Nodes,Unit Types and archetypes,Every internal Node references exactly one Unit Type in CA-UNITYP.
+S156,7.1,Nodes,Change over time,"Root is created once, when the organization is set up."
+S157,7.2,Nodes,Change over time,Root receives its Unit Type when the organization is set up.
+S158,20.9,"Payments, equity and results",Equity,"At its creation, Root holds all of its own equity."
+S159,7.3,Nodes,Change over time,Root never terminates.
+S160,4.10,Nodes,The organization,"The internal operating hierarchy is a rooted, acyclic tree of arbitrary depth."
+S161,4.11,Nodes,The organization,The organization root remains parentless.
+S162,4.12,Nodes,The organization,An ordinary internal non-root Node without an explicit parent is a direct child of Root.
+S163,5.8,Nodes,Unit Types and archetypes,Creation and parent reassignment require the parent’s Unit Type to permit children.
+S164,5.9,Nodes,Unit Types and archetypes,Creation and parent reassignment require the child’s Unit Type to permit a parent.
+S165,5.10,Nodes,Unit Types and archetypes,These hierarchy permissions also apply to an implicit Root parent.
+S166,5.4,Nodes,Unit Types and archetypes,An external Node has no Unit Type.
+S167,4.14,Nodes,The organization,An external Node has no parent.
+S168,4.15,Nodes,The organization,An external Node has no child.
+S169,6.2,Nodes,External Nodes,An external Node can own external Offerings.
+S170,10.5,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An external Node provides no shared services.
+S171,10.18,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An external Node pays no shared services.
+S172,19.3,"Payments, equity and results",Reading a P&L,Organization-level readings exclude external Nodes.
+S173,18.11,"Payments, equity and results",Payments,An external Offering has no P&L reading of its own; the buyer's P&L reads the payments made for it.
+S174,6.1,Nodes,External Nodes,"An external Node may act as a Contract party, Purchase buyer, seller of its external Offerings, investor, holder of another Node’s equity, Revenue Split destination, lender or borrower."
+S175,6.4,Nodes,External Nodes,An external Node can name one Customer type from the organization's configuration. The Customer type says which customer segment the external Node belongs to.
+S176,6.5,Nodes,External Nodes,An external Node that buys through a Purchase must name its Customer type.
+S177,6.6,Nodes,External Nodes,"An external Node that only invests, holds equity, is a Revenue Split destination, sells external Offerings, lends or borrows needs no Customer type."
+S178,6.7,Nodes,External Nodes,A Customer type classifies an external Node and neither adds nor removes any of its roles.
+S179,6.8,Nodes,External Nodes,A Customer type cannot be removed from the configuration while an external Node names it.
+S180,6.3,Nodes,External Nodes,An external Node can sell its external Offerings to internal Nodes through a Purchase.
+S181,18.17,"Payments, equity and results",Payments,An external Node cannot be the seller in a manual sale.
+S182,15.2,Contracts,Joint Ventures,An external Node cannot be a contract node.
+S183,4.5,Nodes,The organization,A natural person is never a Node.
+S184,14.7,Contracts,Revenue Splits,A Revenue Split share routed to an external Node is a payment to an external Node.
+S185,18.13,"Payments, equity and results",Payments,"A contribution of an external party is paid once: by a cost recorded directly, through a Purchase or through a Revenue Split."
+S186,5.24,Nodes,Unit Types and archetypes,A Container Node cannot own an Offering.
+S187,5.25,Nodes,Unit Types and archetypes,A Container Node cannot sell through a Purchase role that requires ownership of the sold Offering.
+S188,11.31,Offerings & Composition,Composition,Root may sell an organization-owned Bundle for the organization even when Root is a Container.
+S189,5.26,Nodes,Unit Types and archetypes,"A Container Node may act as buyer, investor, investee, Revenue Split participant or equity holder when the other Contract rules permit."
+S190,7.9,Nodes,Change over time,Ownership and investment eligibility are not constrained by the operating hierarchy.
+S191,7.7,Nodes,Change over time,Parent reassignment changes only the operating hierarchy.
+S192,7.8,Nodes,Change over time,Parent reassignment preserves equity.
+S193,8.5,Offerings & Composition,Offerings,An Offering that is neither a Bundle nor an external Offering belongs to one eligible internal Node.
+S194,8.7,Offerings & Composition,Offerings,An ordinary Offering is an Offering that is neither a shared-service Offering nor an external Offering.
+S195,8.8,Offerings & Composition,Offerings,External Nodes own no ordinary Offerings.
+S196,11.29,Offerings & Composition,Composition,A Bundle belongs to the organization.
+S197,8.6,Offerings & Composition,Offerings,An external Offering is something an external Node provides to the organization. It belongs to that external Node.
+S198,11.30,Offerings & Composition,Composition,Root sells a Bundle on the organization’s behalf.
+S199,8.12,Offerings & Composition,Offerings,Every ordinary Offering has one Offering Taxonomy Type and one selected business equation.
+S200,10.33,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An external Offering has no Offering Taxonomy Type.
+S201,8.16,Offerings & Composition,Offerings,An Offering Taxonomy Type may name one standard Offering Archetype.
+S202,9.55,Offerings & Composition,Billable Interfaces,An Offering Taxonomy Type chooses one default business equation within its admissible set.
+S203,8.13,Offerings & Composition,Offerings,An Offering Taxonomy Type lists the Unit Types whose Nodes can sell Offerings of that type. Root's Unit Type need not be listed.
+S204,8.17,Offerings & Composition,Offerings,"Without an Offering Archetype, all fourteen business equations are admissible."
+S205,10.32,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An external Offering names one Offering Archetype and uses one business equation that the archetype permits.
+S206,9.56,Offerings & Composition,Billable Interfaces,An ordinary Offering starts with its Offering Taxonomy Type's default equation.
+S207,9.57,Offerings & Composition,Billable Interfaces,"An ordinary Offering can change its equation only within the permitted set; each change records the date, previous equation, new equation, reason and actor."
+S208,9.58,Offerings & Composition,Billable Interfaces,An Offering Taxonomy Type default change does not rewrite existing Offerings or existing Contracts.
+S209,11.22,Offerings & Composition,Composition,"An Offering Taxonomy Type can declare the connections its Offerings admit. Each declaration names a Relation type; it may also name the Offering Taxonomy Type at the other end, the sense of a Depends On Relation and whether the connection is required."
+S210,11.24,Offerings & Composition,Composition,The declarations are defaults and constraints for a kind of Offering; the Relations of each Offering state the facts.
+S211,11.23,Offerings & Composition,Composition,The Offering taxonomy of an organization is its Offering Taxonomy Types with their admitted connections.
+S212,8.9,Offerings & Composition,Offerings,An Offering can carry a mark that it is intended for sale outside the organization.
+S213,8.10,Offerings & Composition,Offerings,The mark does not make the Offering an external Offering or its owner an external Node.
+S214,9.17,Offerings & Composition,Billable Interfaces,"O2A defines exactly fourteen business equations, in six families. A family says what the buyer pays for."
+S215,9.19,Offerings & Composition,Billable Interfaces,"In the Metered usage family the buyer pays for each unit; its equations are Unit based, Tiered usage and Volume usage."
+S216,9.23,Offerings & Composition,Billable Interfaces,"In the Access per period family the buyer pays for access over the period; its equations are Flat subscription, Per seat, Plan and Parametric subscription."
+S217,9.28,Offerings & Composition,Billable Interfaces,In the Hybrid family the buyer pays for access plus each unit; its equation is Two part tariff.
+S218,9.33,Offerings & Composition,Billable Interfaces,"In the Work and delivery family the buyer pays for effort, a scope or an outcome; its equations are Time and materials, Fixed price per scope and Outcome based."
+S219,9.38,Offerings & Composition,Billable Interfaces,In the Intermediation family the buyer pays for the settlement of a flow; its equations are Transaction fee and Percentage take.
+S220,9.30,Offerings & Composition,Billable Interfaces,In the Cost based family the buyer pays for the provider cost; its equation is Cost pass through.
+S221,9.18,Offerings & Composition,Billable Interfaces,A family groups equations and does not replace their formulas.
+S222,9.20,Offerings & Composition,Billable Interfaces,Unit based multiplies the unit rate by the number of units.
+S223,9.21,Offerings & Composition,Billable Interfaces,"Tiered usage applies each pricing band's rate to the units within that band, then applies the excess rate above the last band."
+S224,9.22,Offerings & Composition,Billable Interfaces,Volume usage selects the rate for the highest threshold reached by the total quantity and applies that rate to all units.
+S225,9.24,Offerings & Composition,Billable Interfaces,"Flat subscription charges a fixed fee for a billing period, reduced in proportion to the active days for a partial period."
+S226,9.25,Offerings & Composition,Billable Interfaces,"Per seat multiplies the seat rate by the seat count. The terms select the peak, average or end-of-period count."
+S227,9.26,Offerings & Composition,Billable Interfaces,Plan charges the fee of each selected plan in proportion to the days spent on that plan during the billing period.
+S228,9.27,Offerings & Composition,Billable Interfaces,Parametric subscription adds a base amount to the sum of named parameter values multiplied by their coefficients. Only the base uses the covered-day proportion.
+S229,9.29,Offerings & Composition,Billable Interfaces,Two part tariff adds a fixed fee to a unit rate multiplied by usage. Only the fixed fee uses the covered-day proportion.
+S230,9.34,Offerings & Composition,Billable Interfaces,Time and materials adds the amount for hours at each role's agreed rate to material costs with the agreed markup.
+S231,9.35,Offerings & Composition,Billable Interfaces,Fixed price per scope multiplies each named scope price by the number of accepted scopes and adds the results.
+S232,9.36,Offerings & Composition,Billable Interfaces,Outcome based multiplies the price per defined outcome by the number of achieved outcomes.
+S233,9.39,Offerings & Composition,Billable Interfaces,A take is the amount an intermediary keeps on transactions that it does not own.
+S234,9.40,Offerings & Composition,Billable Interfaces,"Each referenced transaction names its buyer, the buyer's Purchase of the intermediary Offering, the seller Offering and the amount of the transaction."
+S235,9.47,Offerings & Composition,Billable Interfaces,"For Transaction fee and Percentage take, only the take is revenue of the intermediary."
+S236,9.48,Offerings & Composition,Billable Interfaces,The seller amounts pass through into the buyer's cost and are never revenue of the intermediary.
+S237,9.46,Offerings & Composition,Billable Interfaces,"For Percentage take, a take added to the buyer amount means the buyer pays the seller amounts plus the take; a take deducted from seller receipts reduces what the sellers receive."
+S238,9.49,Offerings & Composition,Billable Interfaces,"A supplier invoice in bulk, without transaction data for each buyer, is a resale and computes no take: the reseller records the supplier cost and the sale of its own Offering."
+S239,9.41,Offerings & Composition,Billable Interfaces,A referenced transaction requires an Aggregates Relation from the seller Offering to the intermediary Offering that holds when the transaction occurs.
+S240,9.43,Offerings & Composition,Billable Interfaces,Transaction fee multiplies the fee per transaction by the number of referenced transactions.
+S241,9.44,Offerings & Composition,Billable Interfaces,Percentage take applies an agreed percentage to the sum of referenced transaction amounts.
+S242,9.32,Offerings & Composition,Billable Interfaces,Cost pass through charges the provider cost plus the agreed markup.
+S243,9.42,Offerings & Composition,Billable Interfaces,"For Transaction fee and Percentage take, a referenced transaction is counted only once and belongs to the buyer's Purchase."
+S244,9.45,Offerings & Composition,Billable Interfaces,"For Percentage take, the terms specify whether the take is added to the buyer amount or deducted from seller receipts."
+S245,9.31,Offerings & Composition,Billable Interfaces,A markup is a percentage of the cost it applies to: the marked-up cost is that cost plus that percentage of it.
+S246,9.37,Offerings & Composition,Billable Interfaces,"For Outcome based, Measurements of the defined outcome are the evidence of the number of achieved outcomes."
+S247,13.10,Contracts,Purchases,"For Fixed price per scope, an accepted scope is a Reached Milestone of the Purchase; that Milestone names the scope."
+S248,13.11,Contracts,Purchases,The acceptance of a scope moves no money by itself; it adds to the accepted scopes that the billing period counts.
+S249,8.15,Offerings & Composition,Offerings,"An Offering Archetype limits the permitted equations; its suggested default equation, Offering Units and SLA metrics remain optional."
+S250,9.59,Offerings & Composition,Billable Interfaces,"Professional service permits Time and materials, Fixed price per scope, Flat subscription and Outcome based. Its suggested default is Time and materials."
+S251,9.60,Offerings & Composition,Billable Interfaces,"Managed service permits Flat subscription, Per seat, Outcome based, Two part tariff and Unit based. Its suggested default is Flat subscription."
+S252,9.61,Offerings & Composition,Billable Interfaces,"Infrastructure capacity permits Unit based, Tiered usage, Volume usage, Cost pass through and Two part tariff. Its suggested default is Unit based."
+S253,9.62,Offerings & Composition,Billable Interfaces,"Building block permits Unit based, Per seat and Tiered usage. Its suggested default is Unit based."
+S254,9.63,Offerings & Composition,Billable Interfaces,"Enabling platform permits Per seat, Two part tariff, Parametric subscription, Plan and Unit based. Its suggested default is Per seat."
+S255,9.64,Offerings & Composition,Billable Interfaces,"Application permits Per seat, Plan, Flat subscription and Cost pass through. Its suggested default is Per seat."
+S256,9.65,Offerings & Composition,Billable Interfaces,"API token metered permits Unit based, Tiered usage, Volume usage and Two part tariff. Its suggested default is Unit based."
+S257,9.66,Offerings & Composition,Billable Interfaces,"Data product permits Flat subscription, Per seat, Unit based and Plan. Its suggested default is Flat subscription."
+S258,9.67,Offerings & Composition,Billable Interfaces,Broker marketplace permits Percentage take and Transaction fee. Its suggested default is Percentage take.
+S259,11.33,Offerings & Composition,Composition,"O2A defines a tenth Offering Archetype, the bundle Offering Archetype. It limits no equation: it permits all fourteen business equations and suggests no default equation."
+S260,11.35,Offerings & Composition,Composition,The bundle Offering Archetype creates no Bundle behavior. Bundle behavior comes only from composition.
+S261,11.36,Offerings & Composition,Composition,The Offering Taxonomy Type of a Bundle need not name the bundle Offering Archetype.
+S262,11.34,Offerings & Composition,Composition,"The bundle Offering Archetype can classify a Bundle, or an Offering that one Node assembles from Offerings it buys and prices itself, as in the base dynamic."
+S263,10.23,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","Offering states are Draft, Active, Deprecated and Retired."
+S264,10.28,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","Only Active Offerings accept new Purchases, including Bundles."
+S265,10.29,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Deprecation or retirement preserves existing Billable Interface versions and existing Contracts.
+S266,10.24,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An Offering is created in Draft.
+S267,10.25,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Only a Draft Offering can become Active.
+S268,10.26,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","An ordinary Offering can become Active only if it is still valid against its Offering Taxonomy Type, the Unit Type of its owner and its business equation."
+S269,11.16,Offerings & Composition,Composition,An Offering cannot become Active while one of its required prerequisites is not Active.
+S270,10.27,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An Offering other than a shared-service Offering can become Active only with a published Billable Interface version.
+S271,9.7,Offerings & Composition,Billable Interfaces,"An ordinary Offering contains no price, fee, rate, tier or SLA."
+S272,9.12,Offerings & Composition,Billable Interfaces,"A Billable Interface version publishes its equation, terms, billing period, validity and SLA."
+S273,10.31,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","An external Offering publishes its price on Billable Interface versions, like an ordinary Offering. An SLA is optional."
+S274,10.30,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",The organization records the terms of an external Offering as its external Node offers them.
+S275,9.5,Offerings & Composition,Billable Interfaces,"A billing period is a month, quarter, half-year or year."
+S276,9.51,Offerings & Composition,Billable Interfaces,"Unit based, Tiered usage, Volume usage, Two part tariff, Per seat, Time and materials and Transaction fee require an explicit Offering Unit."
+S277,9.50,Offerings & Composition,Billable Interfaces,"The Offering Unit names what is counted, such as an hour, a seat or a call."
+S278,9.52,Offerings & Composition,Billable Interfaces,Fixed price per scope names its scopes; Outcome based defines its outcome; Parametric subscription names its parameters.
+S279,9.53,Offerings & Composition,Billable Interfaces,Flat subscription and Plan use days for partial periods; Percentage take and Cost pass through read monetary amounts.
+S280,9.16,Offerings & Composition,Billable Interfaces,A second simultaneous pricing option requires a separate Offering.
+S281,9.11,Offerings & Composition,Billable Interfaces,A published Billable Interface of an ordinary Offering requires at least one SLA metric.
+S282,9.15,Offerings & Composition,Billable Interfaces,At most one Billable Interface version is effective for new Contracts at a time.
+S283,9.13,Offerings & Composition,Billable Interfaces,A published Billable Interface version is immutable.
+S284,9.14,Offerings & Composition,Billable Interfaces,"A change of equation, Offering Unit, terms, billing period or SLA requires a new version."
+S285,10.2,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A Shared Service Provider is a Node that provides one or more shared-service Offerings.
+S286,10.1,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A shared-service Offering is an Offering through which a Node provides a service shared within the organization.
+S287,10.7,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","A shared-service Offering has no Offering Taxonomy Type, Offering Archetype, business equation or Billable Interface."
+S288,10.8,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A shared-service Offering has no Purchase.
+S289,10.4,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A Shared Service Provider's Unit Type must permit shared-service provision.
+S290,10.9,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","Each shared-service Offering explicitly selects one payment model: Percentage of Revenue, Fixed per Employee or Fixed Allocation."
+S291,10.10,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Percentage of Revenue applies the Offering's selected percentage to the consuming Node's revenue.
+S292,10.11,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Fixed per Employee multiplies the Offering's amount per employee by the consuming Node's employee headcount.
+S293,10.12,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Fixed Allocation charges the Offering's fixed amount.
+S294,10.13,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Each shared-service Offering states the period that its charge covers.
+S295,10.6,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",The consuming Node is the Node that uses the shared-service Offering.
+S296,10.19,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",The consuming Node still supplies the revenue or headcount basis when its Parent or Root pays.
+S297,10.14,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",The selected payment model uses its matching parameter; the other payment parameters do not apply.
+S298,10.15,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",CA-SHRSVC supplies optional parameter defaults; it never selects a payment model implicitly.
+S299,10.16,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",An explicit Offering parameter takes precedence over its matching CA-SHRSVC default; an omitted parameter requires that default or an explicit value.
+S300,10.17,Offerings & Composition,"Shared services, the life of an Offering and external Offerings","Each consuming Node has a configured payer, independent of the payment model: the same Node, its Parent or Root."
+S301,10.20,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A shared-service charge preserves the identity of its consuming Node.
+S302,10.21,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",A shared-service charge is revenue on its Offering and Fixed Cost of its payer.
+S303,10.22,Offerings & Composition,"Shared services, the life of an Offering and external Offerings",Ordinary Revenue Split rules apply to the shared-service Offering's collection point.
+S304,11.41,Offerings & Composition,Composition,"A Relation holds from its start date, inclusive, until its end date, exclusive. Without an end date, it holds from its start date onward."
+S305,11.42,Offerings & Composition,Composition,Retirement preserves a Relation as readable history rather than deleting it.
+S306,11.43,Offerings & Composition,Composition,Structural Relations that hold at the same time must form no cycle.
+S307,11.12,Offerings & Composition,Composition,A Depends On Relation has one of two senses: encapsulated or prerequisite.
+S308,11.13,Offerings & Composition,Composition,An encapsulated dependency is invisible to the buyer and priced inside the dependent Offering: the price of the Offering it depends on is a cost of the dependent Offering.
+S309,11.14,Offerings & Composition,Composition,"In a prerequisite dependency, the buyer must already have the Offering depended on: the buyer buys both Offerings, each from its own seller, and the prices add up."
+S310,11.15,Offerings & Composition,Composition,A prerequisite can be marked required. The mark affects only the activation of the dependent Offering.
+S311,11.17,Offerings & Composition,Composition,"Only a Depends On Relation has a sense, and only an Instance Of Relation has a multiplicity."
+S312,11.56,Offerings & Composition,Composition,Coverage is a derived reading of Addresses Relations and Need categories in CA-CUSNED.
+S313,11.57,Offerings & Composition,Composition,"Coverage requires the governing Need categories, historical Addresses Relations and the reading time t."
+S314,11.58,Offerings & Composition,Composition,"Coverage is binary for each Need: at least one addressing Offering at t, or none."
+S315,11.59,Offerings & Composition,Composition,"A coverage result lists every current organization Need, including all uncovered Needs."
+S316,11.60,Offerings & Composition,Composition,"A Retired Offering with a valid Addresses Relation still covers its Need, and the result shows Retired."
+S317,11.61,Offerings & Composition,Composition,An external Offering does not count in Need coverage.
+S318,11.1,Offerings & Composition,Composition,"Buying Offerings as inputs and reselling at an authored price is the base O2A dynamic, not composition."
+S319,11.2,Offerings & Composition,Composition,"The base dynamic uses Purchase contracts, costs tagged as COGS and the reseller's own price."
+S320,11.37,Offerings & Composition,Composition,A Bundle sells its components together at one price and collects the revenue.
+S321,11.39,Offerings & Composition,Composition,"The revenue of a Bundle is divided among its components on the gross amount, through the Bundle’s Revenue Split."
+S322,11.38,Offerings & Composition,Composition,"Every component of a Bundle is required and the components activate together, so the buyer buys all of them or none."
+S323,11.32,Offerings & Composition,Composition,An external Offering cannot be a component of a Bundle.
+S324,11.28,Offerings & Composition,Composition,A Bundle has one Offering Taxonomy Type and one business equation and publishes its own pricing and SLA on its Billable Interface.
+S325,11.40,Offerings & Composition,Composition,"The part of a Bundle's revenue that its Revenue Split leaves unallocated is revenue of Root, read on the Bundle's own line in Root's P&L."
+S326,11.44,Offerings & Composition,Composition,A component leaves a Bundle when its Composes Into Relation to the Bundle ends. From that day the Bundle's Revenue Split stops routing to that component.
+S327,11.45,Offerings & Composition,Composition,The share of a component that has left stays in the Bundle Wallet as revenue of Root until the allocation changes. The other components keep their shares.
+S328,11.46,Offerings & Composition,Composition,A Bundle that is not Retired becomes Deprecated when one of its components becomes Deprecated or Retired.
+S329,12.5,Contracts,Every Contract,Contract parties identify at least two distinct Nodes; two roles held by one Node do not satisfy that requirement.
+S330,12.3,Contracts,Every Contract,Contract terms contain the agreement itself and remain distinct from Interface terms.
+S331,12.7,Contracts,Every Contract,Draft means the terms are being prepared and the Contract has no effect.
+S332,12.9,Contracts,Every Contract,Active permits the concrete Contract’s applicable effects; Terminated records completion or cancellation.
+S333,12.6,Contracts,Every Contract,O2A governs the lifecycle state of a Contract.
+S334,12.10,Contracts,Every Contract,An incomplete Draft does not establish that signing or activation is permitted.
+S335,12.11,Contracts,Every Contract,A Purchase follows Draft → Active → Terminated.
+S336,12.13,Contracts,Every Contract,A Revenue Split follows Draft → Signed → Active → Terminated.
+S337,12.14,Contracts,Every Contract,An Investment follows Draft → Signed → Active → Terminated.
+S338,12.8,Contracts,Every Contract,Signed means that all the parties have agreed and the Contract is not yet Active.
+S339,12.12,Contracts,Every Contract,A Purchase is never Signed: its agreement and its activation are one moment.
+S340,12.17,Contracts,Every Contract,A Signed Revenue Split or Investment can be cancelled before it becomes Active: it goes from Signed to Terminated.
+S341,12.18,Contracts,Every Contract,"A cancellation before activation records when and why it happened, and that the Contract never became Active."
+S342,12.15,Contracts,Every Contract,"Apart from the contract node of a Joint Venture and the Cap Table allocation of an Investment, the effects of a Revenue Split or an Investment start at activation: routing, disbursements and Milestone effects."
+S343,12.16,Contracts,Every Contract,"A Contract cannot skip a state, except for the cancellation of a Signed Revenue Split or Investment."
+S344,13.8,Contracts,Purchases,Purchase termination records its exclusive coverage end and retains final covered obligations; it does not erase or zero debt.
+S345,14.8,Contracts,Revenue Splits,"A Revenue Split has one of three variants: Standalone, Bundle Linked or Joint Venture."
+S346,14.4,Contracts,Revenue Splits,A Revenue Split allocates revenue through Fixed Percentage shares.
+S347,14.6,Contracts,Revenue Splits,An unallocated residual remains at the source collection point.
+S348,14.5,Contracts,Revenue Splits,An allocation conserves the source amount.
+S349,14.9,Contracts,Revenue Splits,"Standalone Revenue Split is created manually, may use default or Offering Wallet sources, may route to default or Offering Wallets or to external Nodes, and may be indefinite or time-bounded."
+S350,14.11,Contracts,Revenue Splits,The validity of a Bundle Linked Revenue Split follows its Bundle lifecycle and has no independent temporal validity.
+S351,15.24,Contracts,Joint Ventures,"A contribution is paid through a Purchase or a Revenue Split, never both for the same contribution."
+S352,16.22,Contracts,Investments,Revenue Split Milestones may change future allocation parameters only; they never change Joint Venture equity or rewrite prior routing.
+S353,15.15,Contracts,Joint Ventures,The Joint Venture Cap Table allocation is independent from its revenue allocation.
+S354,14.30,Contracts,Revenue Splits,"A Revenue Split covers one source collection point or, as an integral split, a whole Node."
+S355,14.31,Contracts,Revenue Splits,"An integral split covers every collection point of its source Node, present and future, under one allocation."
+S356,14.32,Contracts,Revenue Splits,"An integral split can be created only when no other Revenue Split claims a collection point of its source Node. While it exists, it claims all of them."
+S357,14.33,Contracts,Revenue Splits,"In an integral split, an unallocated residual remains at the collection point where the revenue arrived."
+S358,14.34,Contracts,Revenue Splits,Only a Standalone or a Joint Venture Revenue Split can be integral.
+S359,15.13,Contracts,Joint Ventures,Every constructor of a Joint Venture is one of its parties.
+S360,15.14,Contracts,Joint Ventures,A Joint Venture carries two allocations among its constructors: a Cap Table allocation for its contract node and a revenue allocation.
+S361,15.16,Contracts,Joint Ventures,The first Cap Table of a contract node is the Cap Table allocation of its Joint Venture. Every holder of that first Cap Table is a constructor.
+S362,15.17,Contracts,Joint Ventures,A contract node never starts by owning itself.
+S363,15.18,Contracts,Joint Ventures,"After its creation, the equity of a contract node changes only through an Investment in that Node and the Milestones of that Investment."
+S364,15.19,Contracts,Joint Ventures,"A Joint Venture routes revenue only to its constructors. Revenue routed to an internal constructor lands on the default Wallet of that constructor, never on an Offering Wallet of that constructor."
+S365,15.20,Contracts,Joint Ventures,A Joint Venture states whether it routes its revenue on arrival or retains it. Without a statement it routes on arrival.
+S366,15.21,Contracts,Joint Ventures,"A Joint Venture that retains its revenue routes nothing and still claims its source: the revenue stays in the Wallets of its contract node, and the revenue allocation only records the agreed shares."
+S367,15.22,Contracts,Joint Ventures,"The revenue that a Joint Venture retains, and the costs of its contract node, are read in the P&L of that contract node, as for any other Node."
+S368,15.25,Contracts,Joint Ventures,The contract node of a Joint Venture can buy contributions from other Nodes through Purchases.
+S369,15.23,Contracts,Joint Ventures,A payout of retained revenue to a constructor is recorded as a Direct Transfer from the contract node to that constructor. O2A defines no payout formula and guarantees neither a payout nor its time.
+S370,15.26,Contracts,Joint Ventures,"When a Joint Venture is not an integral split, its contract node can also pay contributors through a Standalone Revenue Split on the Offering Wallet of an Offering it sells, and keep the rest."
+S371,15.1,Contracts,Joint Ventures,"A contract node is an internal Node like any other, with its own identity, default Wallet and Cap Table."
+S372,15.8,Contracts,Joint Ventures,"In one act, a Joint Venture creates its contract node, the default Wallet and the first Cap Table of that Node, and sets its revenue allocation."
+S373,15.3,Contracts,Joint Ventures,No existing Node or Contract is later turned into a contract node.
+S374,15.12,Contracts,Joint Ventures,"After its creation, a contract node can own Offerings when its Unit Type permits it."
+S375,15.11,Contracts,Joint Ventures,"At creation a contract node has only its default Wallet, which is the source collection point of its Joint Venture. A Joint Venture that is an integral split also covers the Offering Wallets that its contract node gains later."
+S376,15.7,Contracts,Joint Ventures,"A contract node terminates only together with its Joint Venture, in the same act."
+S377,15.9,Contracts,Joint Ventures,A Joint Venture names the Unit Type of its contract node.
+S378,15.10,Contracts,Joint Ventures,"A Joint Venture may name the Parent of its contract node; without one, the contract node is a direct child of Root."
+S379,15.4,Contracts,Joint Ventures,Being a contract node is permanent.
+S380,15.5,Contracts,Joint Ventures,Being a contract node is independent of the Node archetype and is not a Node Lifecycle Stage.
+S381,15.6,Contracts,Joint Ventures,"When a Joint Venture terminates, its contract node terminates in the same act."
+S382,14.18,Contracts,Revenue Splits,A Revenue Split can select incoming revenue at its source collection point according to the presence of a tag or any other agreed rule systems.
+S383,14.19,Contracts,Revenue Splits,"Without a selection rule, the Revenue Split applies to all incoming revenue at its source collection point."
+S384,14.13,Contracts,Revenue Splits,"A tag is a label; a payment, an Offering or a Contract can carry zero or more tags."
+S385,14.21,Contracts,Revenue Splits,A tag filter selects a payment when at least one payment tag exactly matches a tag listed in the filter.
+S386,14.23,Contracts,Revenue Splits,A payment that the selection rule excludes remains whole at the source collection point.
+S387,14.26,Contracts,Revenue Splits,Only one Revenue Split can claim a source collection point at a time.
+S388,14.27,Contracts,Revenue Splits,A second Revenue Split cannot claim an excluded payment or an unallocated residual at that source collection point.
+S389,14.28,Contracts,Revenue Splits,Revenue that reaches a destination collection point can enter its own Revenue Split; the resulting route must contain no cycle.
+S390,14.29,Contracts,Revenue Splits,A destination may replace incoming payment tags with one specified tag; otherwise it preserves them. A downstream Revenue Split examines the received tags.
+S391,14.14,Contracts,Revenue Splits,"An Offering can carry tags, and a Contract can carry tags."
+S392,14.15,Contracts,Revenue Splits,"A payment for an Offering carries the tags of the Offering and, when it is made under a Contract, the tags of that Contract."
+S393,14.16,Contracts,Revenue Splits,A shared-service charge carries the tags of its Offering.
+S394,14.17,Contracts,Revenue Splits,A manual sale carries its own tags.
+S395,14.22,Contracts,Revenue Splits,An untagged payment does not pass a tag filter; several matching tags still produce only one allocation.
+S396,14.24,Contracts,Revenue Splits,"For example, a Revenue Split that selects the tag Partner allocates a payment tagged Partner; an untagged payment stays whole at the source collection point."
+S397,14.25,Contracts,Revenue Splits,An excluded payment has not been allocated; an unallocated residual is the amount left after allocating a selected payment.
+S398,13.6,Contracts,Purchases,A Purchase requires an Offering that is Active when the Purchase becomes Active.
+S399,13.4,Contracts,Purchases,"The Purchase seller must own the sold Offering, except when Root sells a Bundle."
+S400,13.5,Contracts,Purchases,A Purchase never has two external Nodes as parties.
+S401,13.7,Contracts,Purchases,A Purchase may agree its own values for Interface terms and SLA levels at activation.
+S402,13.9,Contracts,Purchases,A Purchase that uses Fixed price per scope has at least one Milestone when it becomes Active; each of its Milestones names one scope of its Interface terms.
+S403,13.12,Contracts,Purchases,A Purchase that uses another business equation has no Milestones.
+S404,16.4,Contracts,Investments,An Investment references no Offering.
+S405,16.5,Contracts,Investments,An Investment creates no Node.
+S406,16.6,Contracts,Investments,An Investment sets an explicit resulting Cap Table allocation when it becomes Signed.
+S407,16.9,Contracts,Investments,Cancelling a Signed Investment does not reverse the Cap Table allocation it set.
+S408,16.7,Contracts,Investments,The allocation may redistribute existing equity.
+S409,16.10,Contracts,Investments,An Investment that becomes Terminated does not roll back equity.
+S410,16.16,Contracts,Investments,"A disbursement is released once, on a fixed date or by acceptance of a Milestone of its Investment."
+S411,16.19,Contracts,Investments,Each amount released is recorded as a Direct Transfer from each investor that pays it to the investee; the investor parts add up to that amount.
+S412,16.12,Contracts,Investments,"A bounded recurring stream has a total amount, a number of periods and a period type: month, quarter, half-year or year."
+S413,16.18,Contracts,Investments,"A released stream pays, in each of its periods, the total amount divided by the number of periods, and ends after its last period."
+S414,16.17,Contracts,Investments,Acceptance of a Milestone releases once each disbursement tied to it: a lump sum is paid and a stream starts. A Milestone releases only what its Investment schedules.
+S415,16.13,Contracts,Investments,"With several investors, each disbursement states how its amount is divided among them, in basis points that total exactly 10,000."
+S416,16.14,Contracts,Investments,The investee never pays a part of a disbursement.
+S417,12.22,Contracts,Every Contract,Milestone states are Pending and Reached; the only transition is Pending → Reached.
+S418,12.23,Contracts,Every Contract,Pending means the Milestone has not been accepted; Reached means it has been accepted.
+S419,12.24,Contracts,Every Contract,Accepting a Milestone records the time of acceptance and does not change the state of its Contract.
+S420,16.20,Contracts,Investments,"A Milestone can carry effects, which take place when it is accepted. O2A defines three effects: Move Cash, Change Parameters and Move Equity."
+S421,16.21,Contracts,Investments,"A Milestone of an Investment can release a scheduled lump sum (Move Cash), start a scheduled bounded recurring stream (Change Parameters) or move equity (Move Equity)."
+S422,16.23,Contracts,Investments,A Milestone of a Purchase carries no effect.
+S423,16.8,Contracts,Investments,The resulting Cap Table allocation of an Investment is not a Milestone effect.
+S424,16.24,Contracts,Investments,Milestone effects take place only while the Contract is Active.
+S425,17.1,"Payments, equity and results",Wallets and costs,"All amounts in an organization are expressed in one unit of account (for example, a currency)."
+S426,17.4,"Payments, equity and results",Wallets and costs,Every internal Node has exactly one default Wallet; every Offering except an external Offering has exactly one matching Offering Wallet.
+S427,17.5,"Payments, equity and results",Wallets and costs,An Offering Wallet belongs to the owner of its Offering.
+S428,17.7,"Payments, equity and results",Wallets and costs,O2A tracks no Wallet for an external Node.
+S429,18.8,"Payments, equity and results",Payments,"A payment to an external Node leaves the tracked Wallets, and a payment from an external Node enters them."
+S430,18.9,"Payments, equity and results",Payments,An external Offering has no Wallet. A payment for it leaves a Wallet of the internal buyer.
+S431,18.10,"Payments, equity and results",Payments,A payment for an external Offering is a cost of the internal buyer. It is not revenue of the organization.
+S432,17.15,"Payments, equity and results",Wallets and costs,"A Node can record a cost directly, without a Purchase, such as payroll, rent, tooling or overhead."
+S433,18.12,"Payments, equity and results",Payments,"When a cost comes from an agreement with an external party, an internal Node can buy an external Offering through a Purchase. The cost then names its seller and its terms. A cost from an external party is recorded once: directly or through a Purchase."
+S434,18.1,"Payments, equity and results",Payments,A payment under a Purchase of an ordinary Offering lands on that Offering's Offering Wallet.
+S435,18.2,"Payments, equity and results",Payments,A payment under a Purchase is recorded once. An internal seller reads it as revenue and an internal buyer reads it as a cost.
+S436,18.3,"Payments, equity and results",Payments,"A Purchase can state how its buyer reads the cost: as a Fixed Cost, as Offering COGS or as General COGS. Without a statement the cost is a Fixed Cost."
+S437,18.4,"Payments, equity and results",Payments,"In a Purchase, a Fixed Cost reading may name one Offering of the buyer, an Offering COGS reading names exactly one and a General COGS reading names none."
+S438,18.5,"Payments, equity and results",Payments,The Offering that takes the cost belongs to the buyer and is distinct from the Offering sold.
+S439,18.6,"Payments, equity and results",Payments,Each payment under a Purchase records the cost reading that applies when it is made; a later change to the Purchase does not rewrite that reading.
+S440,18.18,"Payments, equity and results",Payments,"A manual sale paid by an internal Node records the payer's cost reading as a Fixed Cost, Offering COGS or General COGS; no default applies."
+S441,18.15,"Payments, equity and results",Payments,A manual sale lands on the default Wallet of the selling Node.
+S442,18.16,"Payments, equity and results",Payments,Revenue from a manual sale belongs to the selling Node and to none of its Offerings.
+S443,17.8,"Payments, equity and results",Wallets and costs,"A Wallet may have a negative balance; overdraft does not imply credit, interest or a P&L cost."
+S444,17.16,"Payments, equity and results",Wallets and costs,A recorded cost stays with the Node that recorded it.
+S445,17.17,"Payments, equity and results",Wallets and costs,"A Node passes a cost to another Node only through a sale, which the seller reads as revenue and an internal buyer reads as a cost."
+S446,20.5,"Payments, equity and results",Equity,"A Cap Table totals exactly 10,000 basis points, while Revenue Split destinations total at most 10,000."
+S447,20.11,"Payments, equity and results",Equity,"Equity is independent of revenue allocation and operating hierarchy; an equity change moves no cash and contributes no P&L revenue, cost or margin."
+S448,20.10,"Payments, equity and results",Equity,"Every equity change retains attributable history of what changed, when, between which holders and under which Contract or Milestone."
+S449,20.7,"Payments, equity and results",Equity,"A new internal Node other than Root or a contract node holds all of its own equity, unless its first allocation states otherwise."
+S450,20.8,"Payments, equity and results",Equity,"That first allocation can give the equity to the Parent of the Node or to Root, or divide it among several holders."
+S451,20.6,"Payments, equity and results",Equity,"A Cap Table changes in four ways only: its first allocation at the creation of its Node, a direct edit, an Investment, and a Milestone of an Investment that moves equity."
+S452,20.14,"Payments, equity and results",Equity,A Cap Table can be edited directly only while no Investment is Active on its Node; the Cap Table of a contract node is never edited directly.
+S453,20.12,"Payments, equity and results",Equity,"While an Investment is Active on a Node, the equity of that Node changes only through that Investment and its Milestones."
+S454,20.15,"Payments, equity and results",Equity,At most one Investment is Active on an investee at a time.
+S455,20.16,"Payments, equity and results",Equity,A new Investment on an investee cannot be signed while another Investment is Active on it.
+S456,20.13,"Payments, equity and results",Equity,"A Milestone that moves equity moves it from holder to holder among the existing holders, the investors and the investee of its Investment."
+S457,17.10,"Payments, equity and results",Wallets and costs,Offering COGS is a cost recorded for one Offering and counts in that Offering’s P&L.
+S458,17.11,"Payments, equity and results",Wallets and costs,General COGS is a cost of goods sold that a Node records without a target Offering. It goes into the Node’s general pool.
+S459,19.10,"Payments, equity and results",Reading a P&L,"When a P&L is read, the general pool is divided among the Node’s Offerings by the Node’s allocation method."
+S460,19.4,"Payments, equity and results",Reading a P&L,"Revenue that a Revenue Split routes away reduces the revenue of the Offering or Node on whose Wallet it arrived; that Offering or Node reads its net revenue, after the routed amounts."
+S461,19.5,"Payments, equity and results",Reading a P&L,"An internal Node reads an amount routed to its default Wallet as shared revenue, separate from the sales of its own Offerings."
+S462,19.6,"Payments, equity and results",Reading a P&L,"An amount routed to an Offering Wallet is shared revenue of that Offering, read apart from its sales, and counts in that Offering's margin."
+S463,19.7,"Payments, equity and results",Reading a P&L,Shared revenue that another Revenue Split routes onward reduces the shared revenue of the Offering or Node that passes it on.
+S464,19.8,"Payments, equity and results",Reading a P&L,A routed amount keeps the reference to the Offering whose sale produced it; an amount routed from a manual sale names no Offering.
+S465,19.9,"Payments, equity and results",Reading a P&L,A P&L reads the routed amounts as they were recorded; it neither performs nor recalculates a Revenue Split.
+S466,19.11,"Payments, equity and results",Reading a P&L,"O2A defines four allocation methods: Proportional to revenue, Equal split, Proportional to headcount and Weighted."
+S467,19.12,"Payments, equity and results",Reading a P&L,A Node that states no allocation method uses Proportional to revenue.
+S468,19.15,"Payments, equity and results",Reading a P&L,Proportional to revenue divides the general pool in proportion to the net revenue of each Offering that takes part in the allocation.
+S469,19.16,"Payments, equity and results",Reading a P&L,Equal split gives the same share of the general pool to each Offering that takes part in the allocation.
+S470,19.17,"Payments, equity and results",Reading a P&L,Proportional to headcount divides the general pool in proportion to the allocation headcount stated on each Offering that takes part.
+S471,19.18,"Payments, equity and results",Reading a P&L,The allocation headcount of an Offering serves only this method. It is distinct from the employee headcount of a Node.
+S472,19.19,"Payments, equity and results",Reading a P&L,"Weighted divides the general pool by a weight in basis points stated for each Active Offering of the Node; the weights total exactly 10,000 basis points."
+S473,19.13,"Payments, equity and results",Reading a P&L,The amounts allocated to the Offerings and the amount left unallocated always add up to the general pool.
+S474,17.13,"Payments, equity and results",Wallets and costs,General COGS is never also counted as a Fixed Cost.
+S475,18.20,"Payments, equity and results",Payments,A Direct Transfer changes Wallet balances and never appears in a P&L.
+S476,19.2,"Payments, equity and results",Reading a P&L,"Revenue, cost totals, gross margin, net margin and margin percentages of a P&L are derived values."
+S477,19.20,"Payments, equity and results",Reading a P&L,"The revenue of an Offering is the revenue of its sales, less what Revenue Splits route away from its Offering Wallet, plus the shared revenue routed to its Offering Wallet."
+S478,19.21,"Payments, equity and results",Reading a P&L,The total COGS of an Offering is its Offering COGS plus the General COGS allocated to it.
+S479,19.22,"Payments, equity and results",Reading a P&L,The gross margin of an Offering is its revenue minus its total COGS.
+S480,19.23,"Payments, equity and results",Reading a P&L,The net margin of an Offering is its gross margin minus the Fixed Costs attributed to it.
+S481,19.24,"Payments, equity and results",Reading a P&L,"The revenue of a Node is the revenue of its Offerings, plus its revenue that belongs to no Offering, plus the shared revenue routed to its default Wallet."
+S482,19.25,"Payments, equity and results",Reading a P&L,The revenue of Root also includes the part of each Bundle's revenue that the Bundle's Revenue Split leaves unallocated.
+S483,19.26,"Payments, equity and results",Reading a P&L,The gross margin of a Node is its revenue minus the Offering COGS of its Offerings and the General COGS allocated to them.
+S484,19.14,"Payments, equity and results",Reading a P&L,"General COGS that the allocation assigns to no Offering, for example because no Offering of the Node takes part, stays a separate line of the Node's P&L. It reduces no margin."
+S485,19.27,"Payments, equity and results",Reading a P&L,"The net margin of a Node is its gross margin minus its Fixed Costs, including those attributed to its Offerings."
+S486,19.28,"Payments, equity and results",Reading a P&L,A margin is read as an amount and as a percentage of the corresponding revenue. With zero revenue the percentage is undefined.
+S487,13.3,Contracts,Purchases,A seller is the Node that sells through a Purchase or a manual sale.
+S488,11.27,Offerings & Composition,Composition,A Bundle can be a component of another Bundle.
+S489,17.3,"Payments, equity and results",Wallets and costs,"A payment is a recorded amount that leaves a Wallet, lands on a Wallet, or both."
+S490,17.18,"Payments, equity and results",Wallets and costs,CAPEX means capital expenditure.
+S491,14.20,Contracts,Revenue Splits,A Revenue Split never routes a Direct Transfer.
+S492,18.7,"Payments, equity and results",Payments,Each payment under a Purchase records the CAPEX mark that applies when it is made; a later change to the Purchase does not rewrite it.
+S493,17.19,"Payments, equity and results",Wallets and costs,An internal Node can mark as CAPEX a cost it records directly or the cost it reads as the buyer of a Purchase.
+S494,17.20,"Payments, equity and results",Wallets and costs,A CAPEX mark can state the number of years over which the marked cost is depreciated.
+S495,17.21,"Payments, equity and results",Wallets and costs,O2A defines no way to depreciate a cost marked as CAPEX; an implementation can set one.
+S496,17.22,"Payments, equity and results",Wallets and costs,"When an implementation depreciates a cost marked as CAPEX, a P&L reads only the parts that fall in its period, and the parts add up to the whole cost."
+S497,17.14,"Payments, equity and results",Wallets and costs,"A cost marked as CAPEX stays a Fixed Cost, Offering COGS or General COGS."
+S498,18.21,"Payments, equity and results",Payments,"A Direct Transfer can be marked as a loan: the Node that receives it, the borrower, then owes its amount to the Node that makes it, the lender."
+S499,18.22,"Payments, equity and results",Payments,"A Direct Transfer that records an amount released by an Investment, a payout of retained revenue, the repayment of a loan or the payment of its interest is never a loan."
+S500,18.23,"Payments, equity and results",Payments,"A loan can state a repayment date, the date by which the borrower repays its amount and pays any interest."
+S501,18.24,"Payments, equity and results",Payments,A loan can state its interest: a fixed amount that the borrower pays to the lender on top of the amount of the loan.
+S502,18.25,"Payments, equity and results",Payments,The repayment of the amount of a loan is recorded as one or more Direct Transfers from the borrower to the lender; each names the loan it repays.
+S503,18.26,"Payments, equity and results",Payments,The payment of the interest of a loan is recorded as one or more Direct Transfers from the borrower to the lender; each names the loan whose interest it pays.

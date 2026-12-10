@@ -1,0 +1,2916 @@
+@prefix o2a: <https://w3id.org/o2a/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+o2a:Contract a sh:NodeShape ;
+    rdfs:comment "A formal agreement between at least two party Nodes (12.1). O2A recognizes exactly these Contract types: Purchase, Revenue Split and Investment (12.2)." ;
+    sh:closed false ;
+    sh:ignoredProperties ( rdf:type o2a:buyer o2a:cap_table_allocation o2a:capex_mark o2a:constructors o2a:contract_node o2a:cost_reading o2a:disbursements o2a:ends_on o2a:equation o2a:integral_source o2a:investee o2a:investors o2a:offering o2a:parent o2a:resulting_cap_table o2a:retains_revenue o2a:seller o2a:shares o2a:sources o2a:tag_filter o2a:unit_type o2a:variant ) ;
+    sh:property [ sh:class o2a:Cancellation ;
+            sh:description "Recorded when a Signed Revenue Split or Investment is cancelled before it becomes Active (12.17, 12.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 6 ;
+            sh:path o2a:cancellation ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:description "A Contract can carry zero or more tags (14.13, 14.14)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:tags ],
+        [ sh:datatype xsd:string ;
+            sh:description "The agreement itself, distinct from Interface terms (12.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:terms ],
+        [ sh:class o2a:Milestone ;
+            sh:description "A Contract can have Milestones (12.19); when written, at least one." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:milestones ],
+        [ sh:description "The lifecycle state of the Contract, which O2A governs (12.6)." ;
+            sh:in ( "DRAFT" o2a:Signed "ACTIVE" "TERMINATED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:Node ;
+            sh:description "At least two distinct party Nodes (12.1, 12.5). A party may be an external Node (12.4)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:parties ] ;
+    sh:targetClass o2a:Contract .
+
+o2a:OrganizationData a sh:NodeShape ;
+    rdfs:comment "The data of one organization, gathered to be checked against this model." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:SharedServiceCharge ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 16 ;
+            sh:path o2a:shared_service_charges ],
+        [ sh:class o2a:RoutedAmount ;
+            sh:nodeKind sh:IRI ;
+            sh:order 29 ;
+            sh:path o2a:routed_amounts ],
+        [ sh:class o2a:SharedServiceOffering ;
+            sh:nodeKind sh:IRI ;
+            sh:order 10 ;
+            sh:path o2a:shared_service_offerings ],
+        [ sh:class o2a:DirectCost ;
+            sh:nodeKind sh:IRI ;
+            sh:order 24 ;
+            sh:path o2a:direct_costs ],
+        [ sh:class o2a:Relation ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 12 ;
+            sh:path o2a:relations ],
+        [ sh:class o2a:JointVenture ;
+            sh:nodeKind sh:IRI ;
+            sh:order 21 ;
+            sh:path o2a:joint_ventures ],
+        [ sh:class o2a:ReferencedTransaction ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 15 ;
+            sh:path o2a:referenced_transactions ],
+        [ sh:class o2a:Organization ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:organizations ],
+        [ sh:class o2a:NodeLifecycleStage ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:node_lifecycle_stages ],
+        [ sh:class o2a:InternalNode ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:internal_nodes ],
+        [ sh:class o2a:Investment ;
+            sh:nodeKind sh:IRI ;
+            sh:order 22 ;
+            sh:path o2a:investments ],
+        [ sh:class o2a:PurchasePayment ;
+            sh:nodeKind sh:IRI ;
+            sh:order 25 ;
+            sh:path o2a:purchase_payments ],
+        [ sh:class o2a:RevenueSplit ;
+            sh:nodeKind sh:IRI ;
+            sh:order 20 ;
+            sh:path o2a:revenue_splits ],
+        [ sh:class o2a:NeedCoverage ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 18 ;
+            sh:path o2a:need_coverages ],
+        [ sh:class o2a:Purchase ;
+            sh:nodeKind sh:IRI ;
+            sh:order 19 ;
+            sh:path o2a:purchases ],
+        [ sh:class o2a:PersonHolder ;
+            sh:nodeKind sh:IRI ;
+            sh:order 30 ;
+            sh:path o2a:person_holders ],
+        [ sh:class o2a:Loan ;
+            sh:nodeKind sh:IRI ;
+            sh:order 28 ;
+            sh:path o2a:loans ],
+        [ sh:class o2a:DirectTransfer ;
+            sh:nodeKind sh:IRI ;
+            sh:order 27 ;
+            sh:path o2a:direct_transfers ],
+        [ sh:class o2a:ManualSale ;
+            sh:nodeKind sh:IRI ;
+            sh:order 26 ;
+            sh:path o2a:manual_sales ],
+        [ sh:class o2a:ExternalOffering ;
+            sh:nodeKind sh:IRI ;
+            sh:order 11 ;
+            sh:path o2a:external_offerings ],
+        [ sh:class o2a:Root ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:roots ],
+        [ sh:class o2a:ComposedCost ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 17 ;
+            sh:path o2a:composed_costs ],
+        [ sh:class o2a:ExternalBuyer ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:external_buyers ],
+        [ sh:class o2a:Oracle ;
+            sh:nodeKind sh:IRI ;
+            sh:order 13 ;
+            sh:path o2a:oracles ],
+        [ sh:class o2a:CapTable ;
+            sh:nodeKind sh:IRI ;
+            sh:order 31 ;
+            sh:path o2a:cap_tables ],
+        [ sh:class o2a:Bundle ;
+            sh:nodeKind sh:IRI ;
+            sh:order 9 ;
+            sh:path o2a:bundles ],
+        [ sh:class o2a:Wallet ;
+            sh:nodeKind sh:IRI ;
+            sh:order 23 ;
+            sh:path o2a:wallets ],
+        [ sh:class o2a:UnitType ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:unit_types ],
+        [ sh:class o2a:OrdinaryOffering ;
+            sh:nodeKind sh:IRI ;
+            sh:order 8 ;
+            sh:path o2a:ordinary_offerings ],
+        [ sh:class o2a:ExternalNode ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:external_nodes ],
+        [ sh:class o2a:Measurement ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 14 ;
+            sh:path o2a:measurements ],
+        [ sh:class o2a:PAndLObjective ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 32 ;
+            sh:path o2a:p_and_l_objectives ],
+        [ sh:class o2a:OfferingTaxonomy ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 7 ;
+            sh:path o2a:offering_taxonomies ] ;
+    sh:targetClass o2a:OrganizationData .
+
+o2a:PAndL a sh:NodeShape ;
+    rdfs:comment "A P&L, profit and loss: the revenues, costs and margins of an Offering, a Node or the organization for a selected period, calculated from recorded values (19.1). Its revenue, cost totals, gross margin, net margin and margin percentages are derived values (19.2), so no class of this model records them. The model records what a P&L reads (payments, routed amounts, recorded costs and their CAPEX marks, the allocation method of each Node) and lists the formulas below." ;
+    sh:closed false ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:targetClass o2a:PAndL .
+
+o2a:Payment a sh:NodeShape ;
+    rdfs:comment "A recorded amount that leaves a Wallet, lands on a Wallet, or both (17.3). A payment to an external Node leaves the tracked Wallets, and a payment from an external Node enters them (18.8). A payment can carry tags (14.13)." ;
+    sh:closed false ;
+    sh:ignoredProperties ( rdf:type o2a:capex_mark o2a:cost_reading o2a:from_node o2a:interest o2a:origin_offering o2a:payer o2a:pays_interest_of o2a:purchase o2a:repayment_date o2a:repays o2a:revenue_split o2a:seller o2a:to_node ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:tags ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment leaves; none when it comes from an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:from_wallet ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment lands on; none when it goes to an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:to_wallet ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:made_on ] ;
+    sh:targetClass o2a:Payment .
+
+o2a:BillableInterface a sh:NodeShape ;
+    rdfs:comment "A versioned commercial definition that configures one business equation and its terms for one Offering (9.2); the Offering holds it. It maps its configured terms and one billing period's inputs to an amount (9.6)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:BillableInterfaceVersion ;
+            sh:description "The version effective for new Contracts; at most one is effective at a time (9.15)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:effective_version ],
+        [ sh:class o2a:BillableInterfaceVersion ;
+            sh:description "Its published versions, at least one (9.2, 10.27)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:versions ] ;
+    sh:targetClass o2a:BillableInterface .
+
+o2a:Bundle a sh:NodeShape ;
+    rdfs:comment "An Offering that is a flat composition of at least two Offerings sold together as one unit (11.26). It is an Offering and inherits the general Offering model (11.25); it has one Offering Taxonomy Type and one business equation and publishes its own pricing and SLA on its Billable Interface (11.28). It belongs to the organization (11.29), and Root sells it on the organization's behalf (11.30)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:OrdinaryBillableInterface ;
+            sh:description "Its Billable Interface, where its price lives (9.2, 9.7). There is one per Offering: a second simultaneous pricing option requires a separate Offering (9.16). Every published version carries at least one SLA metric (9.11), so its class is OrdinaryBillableInterface." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 4 ;
+            sh:path o2a:billable_interface ],
+        [ sh:class o2a:EquationChange ;
+            sh:description "Each change of equation records the date, previous equation, new equation, reason and actor (9.57)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:equation_changes ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The weight in basis points stated for the Offering, by which Weighted divides the general pool (19.19)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 12 ;
+            sh:path o2a:allocation_weight ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The allocation headcount stated on the Offering, which serves only Proportional to headcount (19.17, 19.18). It is distinct from the employee headcount of a Node (19.18)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 11 ;
+            sh:path o2a:allocation_headcount ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "One eligible internal Node (8.5): external Nodes own no ordinary Offerings (8.8). A Bundle inherits this range and names no owner at all (11.29)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:owner ],
+        [ sh:datatype xsd:string ;
+            sh:description "An Offering can carry zero or more tags (14.13, 14.14, on the Contracts page)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:tags ],
+        [ sh:description "Its one selected business equation (8.12). It starts as the default equation of its Offering Taxonomy Type (9.56) and can change only within the permitted set (9.57)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:equation ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True when the Offering carries the mark that it is intended for sale outside the organization (8.9). The mark does not make the Offering an external Offering or its owner an external Node (8.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:external_sale_mark ],
+        [ sh:class o2a:Offering ;
+            sh:description "The Offerings that compose into the Bundle (11.8), at least two (11.26). A Bundle can be a component of another Bundle (11.27). Every component is required (11.38)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:components ],
+        [ sh:description "Draft, Active, Deprecated or Retired (10.23)." ;
+            sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 8 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:OfferingTaxonomyType ;
+            sh:description "Its one Offering Taxonomy Type (8.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:taxonomy_type ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:name ] ;
+    sh:targetClass o2a:Bundle .
+
+o2a:CapTable a sh:NodeShape ;
+    rdfs:comment "The record of the equity structure of an internal Node (20.1). Each Cap Table identifies the Node whose equity it records (20.2). Equity is independent of revenue allocation and operating hierarchy (20.11). This model holds a Cap Table as it stands, with its first allocation, and not the history of its changes." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The internal Node whose equity the Cap Table records (20.1, 20.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:node ],
+        [ sh:class o2a:CapTableLine ;
+            sh:description "The holders and their basis points (20.3), which total exactly 10,000 (20.5)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:lines ],
+        [ sh:class o2a:CapTableLine ;
+            sh:description "The allocation of the equity at the creation of the Node, when it states otherwise than the Node holding all of its own equity (20.7): it can give the equity to the Parent of the Node or to Root, or divide it among several holders (20.8). For a contract node, it is the Cap Table allocation of its Joint Venture (15.16)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:first_allocation ] ;
+    sh:targetClass o2a:CapTable .
+
+o2a:ComposedCost a sh:NodeShape ;
+    rdfs:comment "The composed cost of an Offering for a period, calculated from the applicable Relations, published component Billable Interfaces and supplied inputs (11.47). This class holds the reading and its supplied inputs; the Relations and Billable Interfaces are classes of their own." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The composed cost, a computed value." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:amount ],
+        [ sh:datatype xsd:string ;
+            sh:description "The period for which each component contributes its amount (11.49)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:period ],
+        [ sh:class o2a:Offering ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:offering ],
+        [ sh:class o2a:SuppliedInput ;
+            sh:description "The inputs supplied for each component (11.47, 11.49)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:inputs ] ;
+    sh:targetClass o2a:ComposedCost .
+
+o2a:Configuration a sh:NodeShape ;
+    rdfs:comment "An organization's configuration. Configuration is the process by which an organization tailors O2A to its structure (2.1); what it decides is held in Configuration Artifacts, each for a defined area (2.2)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:ConfigurationArtifact ;
+            sh:description "The organization's Configuration Artifacts (2.2); each is of one of the seven kinds that O2A defines (3.1). Explicit authoring of CA-UNILIF is optional (3.23)." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:artifacts ] ;
+    sh:targetClass o2a:Configuration .
+
+o2a:ConfigurationArtifact a sh:NodeShape ;
+    rdfs:comment "Holds an organization's configuration for a defined area, under the configuration governance rules (2.2). Its kind is one of the seven that O2A defines (3.1) and its state is Draft, Validated or Iterated (3.9). O2A leaves the form of an artifact open, so this class holds its kind and its state, and the content that section 3 places in an artifact: the Customer types and Needs of CA-CUSNED (3.29, 3.30, 3.32), the stages at which Unit Types may offer to external Nodes in CA-GTMACC (3.8) and the payment parameter defaults of CA-SHRSVC (3.7, 10.15). The content of the other kinds is modelled where it is used: Unit Types and Node Lifecycle Stages with the Nodes, the Offering taxonomy with the Offerings, P&L objectives with the P&L." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:NodeLifecycleStage ;
+            sh:description "In CA-GTMACC, the Node Lifecycle Stages at which Nodes may offer to external Nodes. Each stage belongs to one Unit Type, so the list says which Unit Types may offer to external Nodes and at which stages (3.8). What holds for a Unit Type none of whose stages is listed, O2A does not say, and the model leaves it open. For a Bundle offered to external Nodes the model reads CA-GTMACC as applying to the owner of each component." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:external_offering_stages ],
+        [ sh:description "The configuration governance state, exactly Draft, Validated or Iterated (3.9)." ;
+            sh:in ( "DRAFT" o2a:Validated o2a:Iterated ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:Need ;
+            sh:description "In CA-CUSNED, the Needs, also called Need categories, configured there (3.30, 3.32)." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:needs ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:CustomerType ;
+            sh:description "In CA-CUSNED, the Customer types, customer segments configured there (3.29, 3.32)." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:customer_types ],
+        [ sh:description "The area the artifact configures, one of the seven kinds (3.1 to 3.8)." ;
+            sh:in ( "CA_UNITYP" o2a:CAUNILIF "CA_CUSNED" "CA_OFFTAX" "CA_PLMGMT" o2a:CASHRSVC o2a:CAGTMACC ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:kind ],
+        [ sh:class o2a:SharedServiceDefaults ;
+            sh:description "In CA-SHRSVC, the optional defaults of the payment parameters of shared-service Offerings (3.7, 10.15). A default never selects a payment model (10.15); an Offering that omits a parameter takes its default, and an explicit parameter takes precedence over it (10.16)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 6 ;
+            sh:path o2a:shared_service_defaults ] ;
+    sh:targetClass o2a:ConfigurationArtifact .
+
+o2a:Connection a sh:NodeShape ;
+    rdfs:comment "A connection that an Offering Taxonomy Type declares its Offerings admit (11.22). The declarations are defaults and constraints for a kind of Offering; the Relations of each Offering state the facts (11.24)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:OfferingTaxonomyType ;
+            sh:description "The Offering Taxonomy Type at the other end, which the declaration may name (11.22)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:other_end_type ],
+        [ sh:description "The sense of a Depends On Relation, which the declaration may name (11.22)." ;
+            sh:in ( o2a:EncapsulatedDependency o2a:PrerequisiteDependency ) ;
+            sh:maxCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:sense ],
+        [ sh:description "Each declaration names a Relation type (11.22)." ;
+            sh:in ( o2a:DependsOn o2a:ComposesInto o2a:InstanceOf o2a:Aggregates o2a:Substitutable o2a:Complements o2a:Replaces o2a:Addresses ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:relation_type ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "Whether the connection is required, which the declaration may state (11.22)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:marked_required ] ;
+    sh:targetClass o2a:Connection .
+
+o2a:ConsumingNode a sh:NodeShape ;
+    rdfs:comment "The Node that uses a shared-service Offering (10.6), with its configured payer, independent of the payment model (10.17)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "The configured payer of its charges, independent of the payment model (10.17)." ;
+            sh:in ( "SAME_NODE" o2a:Parent "ROOT" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:payer ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "An internal Node: the services are shared within the organization (10.1), and an external Node pays no shared services (10.18), as it would when it is the consuming Node and pays itself." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:node ] ;
+    sh:targetClass o2a:ConsumingNode .
+
+o2a:CoveringOffering a sh:NodeShape ;
+    rdfs:comment "An Offering that covers a Need at t, shown with its state: a Retired Offering with a valid Addresses Relation still covers its Need, and the result shows Retired (11.60)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:Offering ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:offering ] ;
+    sh:targetClass o2a:CoveringOffering .
+
+o2a:DirectCost a sh:NodeShape ;
+    rdfs:comment "A cost that a Node records directly, without a Purchase, such as payroll, rent, tooling or overhead (17.15). A recorded cost stays with the Node that recorded it (17.16)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:amount ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the cost is recorded, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:recorded_on ],
+        [ sh:class o2a:CapexMark ;
+            sh:description "The CAPEX mark, when the Node marks the cost as CAPEX (17.19)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 6 ;
+            sh:path o2a:capex_mark ],
+        [ sh:class o2a:Offering ;
+            sh:description "For Offering COGS, the one Offering the cost is recorded for (17.10); for a Fixed Cost, the one Offering of the Node it may be attributed to (17.12). General COGS has no target Offering (17.11)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:offering ],
+        [ sh:class o2a:Node ;
+            sh:description "The Node that records the cost and keeps it (17.15, 17.16)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:node ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:description "Fixed Cost, Offering COGS or General COGS (17.9 to 17.12). A cost has one kind: General COGS is never also counted as a Fixed Cost (17.13), and a cost marked as CAPEX keeps its kind (17.14)." ;
+            sh:in ( o2a:FixedCost o2a:OfferingCOGS o2a:GeneralCOGS ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:kind ] ;
+    sh:targetClass o2a:DirectCost .
+
+o2a:DirectTransfer a sh:NodeShape ;
+    rdfs:comment "A capital or other transfer between Nodes without P&L effect, including Investment disbursements and Joint Venture payouts of retained revenue (18.19, 16.19, 15.23). It changes Wallet balances and never appears in a P&L (18.20). A Direct Transfer can be marked as a loan (18.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type o2a:interest o2a:repayment_date ) ;
+    sh:property [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment leaves; none when it comes from an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:from_wallet ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:made_on ],
+        [ sh:class o2a:Loan ;
+            sh:description "For a payment of the interest of a loan, the loan whose interest it pays (18.26)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:pays_interest_of ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment lands on; none when it goes to an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 8 ;
+            sh:path o2a:to_wallet ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Node ;
+            sh:description "The Node that receives the transfer (18.19); for a loan, the borrower (18.21)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:to_node ],
+        [ sh:class o2a:Node ;
+            sh:description "The Node that makes the transfer (18.19); for a loan, the lender (18.21)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:from_node ],
+        [ sh:class o2a:Loan ;
+            sh:description "For a repayment of the amount of a loan, the loan it repays (18.25)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:repays ] ;
+    sh:targetClass o2a:DirectTransfer .
+
+o2a:Disbursement a sh:NodeShape ;
+    rdfs:comment "A capital payment that an Investment schedules from one or more of its investors to the investee: a lump sum or a bounded recurring stream (16.11). It is released once, on a fixed date or by acceptance of a Milestone (16.16)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The amount; for a stream, its total amount (16.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Milestone ;
+            sh:description "The Milestone of the Investment whose acceptance releases the disbursement (16.16, 16.17)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:release_milestone ],
+        [ sh:in ( "MONTH" "QUARTER" "HALF_YEAR" "YEAR" ) ;
+            sh:maxCount 1 ;
+            sh:order 4 ;
+            sh:path o2a:period_type ],
+        [ sh:class o2a:InvestorPart ;
+            sh:description "With several investors, how the amount is divided among them, in basis points (16.13)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 5 ;
+            sh:path o2a:investor_parts ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:in ( "LUMP_SUM" o2a:BoundedRecurringStream ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:kind ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:release_date ],
+        [ sh:datatype xsd:integer ;
+            sh:description "For a stream, the number of periods (16.12)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:periods ] ;
+    sh:targetClass o2a:Disbursement .
+
+o2a:ExternalBuyer a sh:NodeShape ;
+    rdfs:comment "An external Node that buys through a Purchase (6.1, 13.2). It must name its Customer type (6.5)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:integer ;
+            sh:description "A Node can record its employee headcount (4.4)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:employee_headcount ],
+        [ sh:class o2a:CustomerType ;
+            sh:description "An external Node that buys through a Purchase must name its Customer type (6.5)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:customer_type ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:id ] ;
+    sh:targetClass o2a:ExternalBuyer .
+
+o2a:ExternalOffering a sh:NodeShape ;
+    rdfs:comment "Something an external Node provides to the organization; it belongs to that external Node (8.6). The organization records its terms as the external Node offers them (10.30): it publishes its price on Billable Interface versions like an ordinary Offering, and an SLA is optional (10.31). It names one Offering Archetype and uses one business equation that the archetype permits (10.32). It has no Offering Taxonomy Type (10.33)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "Draft, Active, Deprecated or Retired (10.23)." ;
+            sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 6 ;
+            sh:path o2a:state ],
+        [ sh:description "Its one Offering Archetype (10.32)." ;
+            sh:in ( o2a:ProfessionalService o2a:ManagedService o2a:InfrastructureCapacity o2a:BuildingBlock o2a:EnablingPlatform o2a:Application o2a:APITokenMetered o2a:DataProduct o2a:BrokerMarketplace o2a:BundleOfferingArchetype ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:archetype ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:name ],
+        [ sh:class o2a:BillableInterface ;
+            sh:description "The Billable Interface on whose versions it publishes its price (10.31)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:billable_interface ],
+        [ sh:description "Its one business equation, which its archetype permits (10.32)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:equation ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The weight in basis points stated for the Offering, by which Weighted divides the general pool (19.19)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:allocation_weight ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True when the Offering carries the mark that it is intended for sale outside the organization (8.9). The mark does not make the Offering an external Offering or its owner an external Node (8.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:external_sale_mark ],
+        [ sh:class o2a:ExternalNode ;
+            sh:description "The external Node it belongs to (8.6)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:owner ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The allocation headcount stated on the Offering, which serves only Proportional to headcount (19.17, 19.18). It is distinct from the employee headcount of a Node (19.18)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:allocation_headcount ],
+        [ sh:datatype xsd:string ;
+            sh:description "An Offering can carry zero or more tags (14.13, 14.14, on the Contracts page)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:tags ] ;
+    sh:targetClass o2a:ExternalOffering .
+
+o2a:HierarchyPermission a sh:NodeShape ;
+    rdfs:comment "What a Unit Type states, in CA-UNITYP, about whether its Nodes may contain children and whether they may have a parent (3.2, 5.6, 5.7). Creation and parent reassignment require the Parent's Unit Type to permit children and the child's Unit Type to permit a parent (5.8, 5.9), also when Root is the Parent by default (5.10)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:boolean ;
+            sh:description "Each Unit Type explicitly states whether its Nodes may contain children (5.6)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:may_contain_children ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "Each Unit Type explicitly states whether its Nodes may have a parent (5.7)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:may_have_parent ] ;
+    sh:targetClass o2a:HierarchyPermission .
+
+o2a:Investment a sh:NodeShape ;
+    rdfs:comment "A Contract that sets an existing internal Node's Cap Table allocation and may schedule capital payments to that Node (16.1)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "The agreement itself, distinct from Interface terms (12.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:terms ],
+        [ sh:datatype xsd:string ;
+            sh:description "A Contract can carry zero or more tags (14.13, 14.14)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Milestone ;
+            sh:description "A Contract can have Milestones (12.19); when written, at least one." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 9 ;
+            sh:path o2a:milestones ],
+        [ sh:class o2a:Cancellation ;
+            sh:description "Recorded when a Signed Revenue Split or Investment is cancelled before it becomes Active (12.17, 12.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 10 ;
+            sh:path o2a:cancellation ],
+        [ sh:class o2a:Node ;
+            sh:description "One or more investor Nodes (16.2)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:investors ],
+        [ sh:class o2a:Disbursement ;
+            sh:description "Zero or more capital payments (16.11, 16.15)." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:disbursements ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "An internal Node that exists before Contract creation (16.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:investee ],
+        [ sh:description "An Investment follows Draft, Signed, Active, Terminated (12.14)." ;
+            sh:in ( "DRAFT" o2a:Signed "ACTIVE" "TERMINATED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 6 ;
+            sh:path o2a:state ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:CapTableLine ;
+            sh:description "The explicit resulting Cap Table allocation, set when the Investment becomes Signed (16.6)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:resulting_cap_table ],
+        [ sh:class o2a:Node ;
+            sh:description "At least two distinct party Nodes (12.1, 12.5). A party may be an external Node (12.4)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:parties ] ;
+    sh:targetClass o2a:Investment .
+
+o2a:InvestorPart a sh:NodeShape ;
+    rdfs:comment "The part of a disbursement paid by one investor, in basis points (16.13)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:Node ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:investor ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minCount 1 ;
+            sh:minInclusive 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:basis_points ] ;
+    sh:targetClass o2a:InvestorPart .
+
+o2a:JointVenture a sh:NodeShape ;
+    rdfs:comment "The Joint Venture variant of Revenue Split. In one act it creates its contract node, the default Wallet and the first Cap Table of that Node, and sets its revenue allocation (14.12, 15.8)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:UnitType ;
+            sh:description "The Unit Type of the contract node (15.9)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:unit_type ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 12 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The one source collection point (14.2, 14.30). The list form is kept for the data; it holds exactly one Wallet. An integral split names integral_source instead." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:sources ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "For an integral split, the source Node, all of whose collection points it covers (14.30, 14.31)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 8 ;
+            sh:path o2a:integral_source ],
+        [ sh:class o2a:Share ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 9 ;
+            sh:path o2a:shares ],
+        [ sh:description "Always the Joint Venture variant (14.8)." ;
+            sh:in ( "JOINT_VENTURE" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 6 ;
+            sh:path o2a:variant ],
+        [ sh:class o2a:Node ;
+            sh:description "Every constructor is one of its parties (15.13)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:constructors ],
+        [ sh:class o2a:Milestone ;
+            sh:description "A Contract can have Milestones (12.19); when written, at least one." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 17 ;
+            sh:path o2a:milestones ],
+        [ sh:class o2a:Node ;
+            sh:description "At least two distinct party Nodes (12.1, 12.5). A party may be an external Node (12.4)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 13 ;
+            sh:path o2a:parties ],
+        [ sh:datatype xsd:string ;
+            sh:description "A Contract can carry zero or more tags (14.13, 14.14)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 16 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Cancellation ;
+            sh:description "Recorded when a Signed Revenue Split or Investment is cancelled before it becomes Active (12.17, 12.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 18 ;
+            sh:path o2a:cancellation ],
+        [ sh:class o2a:CapTableLine ;
+            sh:description "The first Cap Table of the contract node, independent from the revenue allocation (15.14 to 15.16)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 4 ;
+            sh:path o2a:cap_table_allocation ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The Parent of the contract node; without one, it is a direct child of Root (15.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:parent ],
+        [ sh:datatype xsd:date ;
+            sh:description "A Standalone Revenue Split may be indefinite or time-bounded (14.9)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 11 ;
+            sh:path o2a:ends_on ],
+        [ sh:datatype xsd:string ;
+            sh:description "The agreement itself, distinct from Interface terms (12.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 15 ;
+            sh:path o2a:terms ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The Node the Joint Venture creates at Contract signature (14.12): an internal Node like any other (15.1), never an external Node (15.2). A Draft Joint Venture has none yet." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:contract_node ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "Whether the Joint Venture retains its revenue; without a statement it routes on arrival (15.20, 15.21)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:retains_revenue ],
+        [ sh:description "A Revenue Split follows Draft, Signed, Active, Terminated (12.13)." ;
+            sh:in ( "DRAFT" o2a:Signed "ACTIVE" "TERMINATED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 14 ;
+            sh:path o2a:state ],
+        [ sh:datatype xsd:string ;
+            sh:description "Tags; a payment is selected when at least one of its tags exactly matches one of them (14.18, 14.21)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:tag_filter ] ;
+    sh:targetClass o2a:JointVenture .
+
+o2a:ManualSale a sh:NodeShape ;
+    rdfs:comment "A recorded fixed-amount payment that an internal Node receives from another Node, naming no sold Offering and no Contract (18.14); this class has no slot for either. It lands on the default Wallet of the selling Node (18.15), and its revenue belongs to the selling Node and to none of its Offerings (18.16)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:CostReading ;
+            sh:description "For a payer that is an internal Node, its cost reading: a Fixed Cost, Offering COGS or General COGS. No default applies (18.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:cost_reading ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The default Wallet of the selling Node (18.15)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:to_wallet ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment leaves; none when it comes from an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:from_wallet ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The internal Node that sells and receives the payment (18.14, 13.3): an external Node cannot be the seller (18.17). The revenue is its own (18.16)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:seller ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Node ;
+            sh:description "The other Node that pays, internal or external (18.14)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:payer ],
+        [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:tags ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:made_on ] ;
+    sh:targetClass o2a:ManualSale .
+
+o2a:Measurement a sh:NodeShape ;
+    rdfs:comment "A recorded value from an Oracle (9.10), for an SLA metric or a defined outcome (9.9). For Outcome based, Measurements of the defined outcome are the evidence of the number of achieved outcomes (9.37)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:Oracle ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:oracle ],
+        [ sh:datatype xsd:string ;
+            sh:description "The SLA metric or the defined outcome that the value measures (9.9, 9.37)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:measures ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:value ] ;
+    sh:targetClass o2a:Measurement .
+
+o2a:NeedCoverage a sh:NodeShape ;
+    rdfs:comment "Need coverage, a derived reading of Addresses Relations and Need categories in CA-CUSNED (11.56). It requires the governing Need categories, historical Addresses Relations and the reading time t (11.57)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:NeedCoverageLine ;
+            sh:description "One line for each Need of the result (11.59)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 1 ;
+            sh:path o2a:lines ],
+        [ sh:datatype xsd:dateTime ;
+            sh:description "The reading time t (11.57)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:reading_time ] ;
+    sh:targetClass o2a:NeedCoverage .
+
+o2a:NeedCoverageLine a sh:NodeShape ;
+    rdfs:comment "The coverage of one Need, which is binary: at least one addressing Offering at t, or none (11.58)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:CoveringOffering ;
+            sh:description "The Offerings that address the Need at t, each with its state (11.58, 11.60); when written, at least one." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:covering_offerings ],
+        [ sh:in ( "COVERED" "UNCOVERED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:result ],
+        [ sh:class o2a:Need ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:need ] ;
+    sh:targetClass o2a:NeedCoverageLine .
+
+o2a:OfferingTaxonomy a sh:NodeShape ;
+    rdfs:comment "The Offering taxonomy of an organization: its Offering Taxonomy Types with their admitted connections (11.23), configured in CA-OFFTAX." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:OfferingTaxonomyType ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:types ] ;
+    sh:targetClass o2a:OfferingTaxonomy .
+
+o2a:OrdinaryOffering a sh:NodeShape ;
+    rdfs:comment "An Offering that is neither a shared-service Offering nor an external Offering (8.7). It has one Offering Taxonomy Type and one selected business equation (8.12) and contains no price, fee, rate, tier or SLA, which live on the versions of its Billable Interface (9.7). A Bundle is an ordinary Offering too (class Bundle): the instances of this class are the ordinary Offerings that are not Bundles." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type o2a:components ) ;
+    sh:property [ sh:datatype xsd:boolean ;
+            sh:description "True when the Offering carries the mark that it is intended for sale outside the organization (8.9). The mark does not make the Offering an external Offering or its owner an external Node (8.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:external_sale_mark ],
+        [ sh:class o2a:OrdinaryBillableInterface ;
+            sh:description "Its Billable Interface, where its price lives (9.2, 9.7). There is one per Offering: a second simultaneous pricing option requires a separate Offering (9.16). Every published version carries at least one SLA metric (9.11), so its class is OrdinaryBillableInterface." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:billable_interface ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "One eligible internal Node (8.5): external Nodes own no ordinary Offerings (8.8). A Bundle inherits this range and names no owner at all (11.29)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:owner ],
+        [ sh:class o2a:EquationChange ;
+            sh:description "Each change of equation records the date, previous equation, new equation, reason and actor (9.57)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:equation_changes ],
+        [ sh:description "Draft, Active, Deprecated or Retired (10.23)." ;
+            sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 7 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:OfferingTaxonomyType ;
+            sh:description "Its one Offering Taxonomy Type (8.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:taxonomy_type ],
+        [ sh:description "Its one selected business equation (8.12). It starts as the default equation of its Offering Taxonomy Type (9.56) and can change only within the permitted set (9.57)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:equation ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The weight in basis points stated for the Offering, by which Weighted divides the general pool (19.19)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 11 ;
+            sh:path o2a:allocation_weight ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The allocation headcount stated on the Offering, which serves only Proportional to headcount (19.17, 19.18). It is distinct from the employee headcount of a Node (19.18)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:allocation_headcount ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:string ;
+            sh:description "An Offering can carry zero or more tags (14.13, 14.14, on the Contracts page)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:tags ] ;
+    sh:targetClass o2a:OrdinaryOffering .
+
+o2a:Organization a sh:NodeShape ;
+    rdfs:comment "An organization is defined by the existence of its Root (4.6). Every organization has one Root (4.7)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:boolean ;
+            sh:description "True when the organization is operational. An organization is operational only when each artifact of its minimally required configuration basis is Validated or Iterated (3.35)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:operational ],
+        [ sh:class o2a:Configuration ;
+            sh:description "The organization's configuration (2.1), held in its Configuration Artifacts (2.2)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:configuration ],
+        [ sh:class o2a:Root ;
+            sh:description "The one Root of the organization (4.6, 4.7), at the top of its operating hierarchy (4.9)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:root ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:UnitOfAccount ;
+            sh:description "The one unit of account in which all amounts in the organization are expressed (17.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 4 ;
+            sh:path o2a:unit_of_account ] ;
+    sh:targetClass o2a:Organization .
+
+o2a:PAndLObjective a sh:NodeShape ;
+    rdfs:comment "A target margin that CA-PLMGMT may set for one Unit Type at one Node Lifecycle Stage (19.29, 3.6). It names one margin, gross or net, and is a percentage of the corresponding revenue (19.31): zero means break-even, a negative objective accepts a loss and a positive objective sets a profit target (19.32). An absent P&L objective is not an objective of zero (19.33), so the percentage has no default." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The objective, as a percentage of the corresponding revenue (19.31); it can be zero, negative or positive (19.32), and it has no default (19.33)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:percentage ],
+        [ sh:description "The one margin the objective names, gross or net (19.31)." ;
+            sh:in ( o2a:GrossMargin o2a:NetMargin ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:margin ],
+        [ sh:class o2a:UnitType ;
+            sh:description "The Unit Type the objective is set for (19.29)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:unit_type ],
+        [ sh:class o2a:NodeLifecycleStage ;
+            sh:description "The Node Lifecycle Stage the objective is set for (19.29)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:stage ] ;
+    sh:targetClass o2a:PAndLObjective .
+
+o2a:ParameterCoefficient a sh:NodeShape ;
+    rdfs:comment "A named parameter of Parametric subscription, with its coefficient (9.27, 9.52)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:coefficient ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:parameter ] ;
+    sh:targetClass o2a:ParameterCoefficient .
+
+o2a:PlanFee a sh:NodeShape ;
+    rdfs:comment "A plan of the Plan equation, with its fee for a billing period (9.26)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:fee ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:plan ] ;
+    sh:targetClass o2a:PlanFee .
+
+o2a:PricingBand a sh:NodeShape ;
+    rdfs:comment "A pricing band of Tiered usage, up to a number of units, with its rate (9.3, 9.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The number of units at which the band ends." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:up_to ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:rate ] ;
+    sh:targetClass o2a:PricingBand .
+
+o2a:PurchasePayment a sh:NodeShape ;
+    rdfs:comment "A payment under a Purchase. It is recorded once: an internal seller reads it as revenue and an internal buyer reads it as a cost (18.2), its realized cost (11.54). Under a Purchase of an ordinary Offering it lands on that Offering's Offering Wallet (18.1)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:CapexMark ;
+            sh:description "The CAPEX mark that applies when the payment is made; a later change to the Purchase does not rewrite it (18.7)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 2 ;
+            sh:path o2a:capex_mark ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment leaves; none when it comes from an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:from_wallet ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:made_on ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment lands on; none when it goes to an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:to_wallet ],
+        [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:CostReading ;
+            sh:description "The cost reading that applies when the payment is made; a later change to the Purchase does not rewrite it (18.6)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 1 ;
+            sh:path o2a:cost_reading ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Purchase ;
+            sh:description "The Purchase the payment is made under (18.1, 18.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:purchase ] ;
+    sh:targetClass o2a:PurchasePayment .
+
+o2a:ReferencedTransaction a sh:NodeShape ;
+    rdfs:comment "A transaction through an intermediary Offering, which Transaction fee counts and Percentage take sums (9.43, 9.44). It names its buyer, the buyer's Purchase of the intermediary Offering, the seller Offering and the amount of the transaction (9.40), and belongs to that Purchase (9.42)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Offering ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:seller_offering ],
+        [ sh:class o2a:Node ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:buyer ],
+        [ sh:class o2a:Purchase ;
+            sh:description "The buyer's Purchase of the intermediary Offering, the only one it belongs to (9.40, 9.42)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:purchase ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the transaction occurs (9.41)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:occurred_on ] ;
+    sh:targetClass o2a:ReferencedTransaction .
+
+o2a:Relation a sh:NodeShape ;
+    rdfs:comment "Connects an Offering to an Offering in a specified direction and with a specified type, except Addresses, which connects an Offering to a Need category (11.3). The source is the Offering the Relation points from; the target is the Offering, or for Addresses the Need, it points to. A Relation holds from its start date, inclusive, until its end date, exclusive; without an end date it holds from its start date onward (11.41)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "Encapsulated or prerequisite, for a Depends On Relation only (11.12, 11.17)." ;
+            sh:in ( o2a:EncapsulatedDependency o2a:PrerequisiteDependency ) ;
+            sh:maxCount 1 ;
+            sh:order 4 ;
+            sh:path o2a:sense ],
+        [ sh:class o2a:Offering ;
+            sh:description "The Offering the Relation points to: the Offering depended on (11.7), the Bundle (11.8), the platform (11.9), the intermediary Offering, whose owner is an intermediary (11.10, 11.11)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:target_offering ],
+        [ sh:description "One of the eight Relation types (11.4); the type determines the plane (11.5)." ;
+            sh:in ( o2a:DependsOn o2a:ComposesInto o2a:InstanceOf o2a:Aggregates o2a:Substitutable o2a:Complements o2a:Replaces o2a:Addresses ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:relation_type ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "A prerequisite can be marked required; the mark affects only the activation of the dependent Offering (11.15). Written only on a prerequisite, and only when true." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:marked_required ],
+        [ sh:datatype xsd:integer ;
+            sh:description "For an Instance Of Relation only, among how many instances the cost of the platform is divided (11.9, 11.17)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:multiplicity ],
+        [ sh:class o2a:Offering ;
+            sh:description "The Offering the Relation points from: the dependent Offering (11.7), the component (11.8), the instance (11.9), the seller Offering (11.10), the successor (11.20), the addressing Offering (11.21)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:source ],
+        [ sh:datatype xsd:date ;
+            sh:description "The Relation holds until this date, exclusive (11.41)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:end_date ],
+        [ sh:datatype xsd:date ;
+            sh:description "The Relation holds from this date, inclusive (11.41)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:start_date ],
+        [ sh:class o2a:Need ;
+            sh:description "The Need category an Addresses Relation connects the Offering to (11.3, 11.21)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:target_need ] ;
+    sh:targetClass o2a:Relation .
+
+o2a:RoleRate a sh:NodeShape ;
+    rdfs:comment "A role of Time and materials, with its agreed rate per hour (9.34)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:rate ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:role ] ;
+    sh:targetClass o2a:RoleRate .
+
+o2a:RoutedAmount a sh:NodeShape ;
+    rdfs:comment "An amount that a Revenue Split routes from a source collection point to a destination, a collection point of an internal Node or an external Node (14.2, 14.7). It keeps the reference to the Offering whose sale produced it (19.8). A P&L reads routed amounts as they were recorded and neither performs nor recalculates a Revenue Split (19.9)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:amount ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:made_on ],
+        [ sh:class o2a:RevenueSplit ;
+            sh:description "The Revenue Split that routed the amount (14.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:revenue_split ],
+        [ sh:class o2a:ExternalNode ;
+            sh:description "The destination when it is an external Node; the amount then leaves the tracked Wallets (14.2, 14.7, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:to_node ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The destination when it is a collection point of an internal Node (14.2)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:to_wallet ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The source collection point (14.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:from_wallet ],
+        [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Offering ;
+            sh:description "The Offering whose sale produced the amount; an amount routed from a manual sale names no Offering (19.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:origin_offering ] ;
+    sh:targetClass o2a:RoutedAmount .
+
+o2a:SLAMetric a sh:NodeShape ;
+    rdfs:comment "A service metric of an SLA, with its level and its measurement source, an Oracle (9.8, 9.9)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:Oracle ;
+            sh:description "The Oracle named as evidence source for the metric's Measurements (9.9)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:measurement_source ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:level ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:metric ] ;
+    sh:targetClass o2a:SLAMetric .
+
+o2a:ScopePrice a sh:NodeShape ;
+    rdfs:comment "A named scope of Fixed price per scope, with its price (9.35, 9.52)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:scope ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:price ] ;
+    sh:targetClass o2a:ScopePrice .
+
+o2a:SharedServiceCharge a sh:NodeShape ;
+    rdfs:comment "The charge of a shared-service Offering for the period the Offering states (10.13). It preserves the identity of its consuming Node (10.20) and is revenue on its Offering and Fixed Cost of its payer (10.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The amount charged, which follows the payment model of its Offering (10.10 to 10.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:amount ],
+        [ sh:datatype xsd:string ;
+            sh:description "The period the charge covers (10.13)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:period ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The consuming Node, named even when its Parent or Root pays (10.19, 10.20)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:consuming_node ],
+        [ sh:class o2a:SharedServiceOffering ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:offering ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The Node that pays, as configured for the consuming Node (10.17, 10.21); an external Node pays no shared services (10.18)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:payer ] ;
+    sh:targetClass o2a:SharedServiceCharge .
+
+o2a:SharedServiceDefaults a sh:NodeShape ;
+    rdfs:comment "The payment parameter defaults that CA-SHRSVC configures for shared-service Offerings (3.7). Each is optional (10.15) and matches one payment model: the percentage of Percentage of Revenue, the amount of Fixed per Employee and the amount of Fixed Allocation (10.10 to 10.12)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The default amount for Fixed per Employee (10.11, 10.15)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:amount_per_employee ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The default percentage for Percentage of Revenue (10.10, 10.15)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:revenue_percent ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The default amount for Fixed Allocation (10.12, 10.15), charged to each consuming Node (the model's reading of 10.12)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:fixed_amount ] ;
+    sh:targetClass o2a:SharedServiceDefaults .
+
+o2a:SuppliedInput a sh:NodeShape ;
+    rdfs:comment "The inputs supplied for one component of a composed cost (11.49)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The quantity the component's equation counts, if any." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:quantity ],
+        [ sh:class o2a:Offering ;
+            sh:description "A component of the Offering in the sense of composed cost (11.48)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:component ] ;
+    sh:targetClass o2a:SuppliedInput .
+
+o2a:UnitOfAccount a sh:NodeShape ;
+    rdfs:comment "The single unit in which all amounts in an organization are expressed, for example a currency (17.1)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "The unit, such as euro (17.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:name ] ;
+    sh:targetClass o2a:UnitOfAccount .
+
+o2a:VolumeThreshold a sh:NodeShape ;
+    rdfs:comment "A threshold of Volume usage, with the rate that applies to all units once the total quantity reaches it (9.22)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:threshold ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:rate ] ;
+    sh:targetClass o2a:VolumeThreshold .
+
+o2a:BillableInterfaceVersion a sh:NodeShape ;
+    rdfs:comment "A published version of a Billable Interface. It publishes its equation, terms, billing period, validity and SLA (9.12), and its Offering Unit belongs to it: a change of equation, Offering Unit, terms, billing period or SLA requires a new version (9.14)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "The recurring interval for which it defines its charge (9.4)." ;
+            sh:in ( "MONTH" "QUARTER" "HALF_YEAR" "YEAR" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 4 ;
+            sh:path o2a:billing_period ],
+        [ sh:datatype xsd:date ;
+            sh:description "The start of its validity (9.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:valid_from ],
+        [ sh:datatype xsd:date ;
+            sh:description "The end of its validity, if it states one (9.12)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:valid_until ],
+        [ sh:description "The one business equation it configures (9.2, 9.12)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:equation ],
+        [ sh:class o2a:SLA ;
+            sh:description "Its SLA (9.8). A published version for an ordinary Offering requires at least one SLA metric (9.11); for an external Offering the SLA is optional (10.31)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 7 ;
+            sh:path o2a:sla ],
+        [ sh:datatype xsd:string ;
+            sh:description "The Offering Unit, which names what the equation counts, such as an hour, a seat or a call (9.50). It remains distinct from Unit Type, which classifies Nodes (9.54)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:offering_unit ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:InterfaceTerms ;
+            sh:description "Its Interface terms (9.3, 9.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:terms ] ;
+    sh:targetClass o2a:BillableInterfaceVersion .
+
+o2a:EquationChange a sh:NodeShape ;
+    rdfs:comment "The record of a change of equation of an ordinary Offering, within the permitted set: the date, previous equation, new equation, reason and actor (9.57)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "Who made the change, a person or a Node, given by name." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:actor ],
+        [ sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:previous_equation ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:date ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:reason ],
+        [ sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:new_equation ] ;
+    sh:targetClass o2a:EquationChange .
+
+o2a:InterfaceTerms a sh:NodeShape ;
+    rdfs:comment "The structured commercial values used by the business equation, such as rates, fees and pricing bands (9.3). They remain distinct from Contract terms (12.3). Each slot names the equations that use it." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "The seat count that Per seat uses, which the terms select (9.25)." ;
+            sh:in ( "PEAK" "AVERAGE" "END_OF_PERIOD" ) ;
+            sh:maxCount 1 ;
+            sh:order 6 ;
+            sh:path o2a:seat_count_basis ],
+        [ sh:class o2a:RoleRate ;
+            sh:description "The agreed rate of each role, for the hours of Time and materials (9.34)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 11 ;
+            sh:path o2a:role_rates ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The rate of Tiered usage above the last band (9.21)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:excess_rate ],
+        [ sh:description "For Percentage take, whether the take is added to the buyer amount or deducted from seller receipts (9.45)." ;
+            sh:in ( "ADDED_TO_BUYER_AMOUNT" "DEDUCTED_FROM_SELLER_RECEIPTS" ) ;
+            sh:maxCount 1 ;
+            sh:order 17 ;
+            sh:path o2a:take_application ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The price per defined outcome of Outcome based (9.36)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 14 ;
+            sh:path o2a:price_per_outcome ],
+        [ sh:class o2a:ParameterCoefficient ;
+            sh:description "The named parameters of Parametric subscription, each with its coefficient (9.27, 9.52)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 9 ;
+            sh:path o2a:parameters ],
+        [ sh:class o2a:VolumeThreshold ;
+            sh:description "The thresholds of Volume usage, each with its rate (9.22)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:volume_thresholds ],
+        [ sh:datatype xsd:string ;
+            sh:description "The defined outcome of Outcome based (9.36, 9.52)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 13 ;
+            sh:path o2a:outcome ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The agreed percentage of Percentage take (9.44); a take is the amount an intermediary keeps (9.39)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 16 ;
+            sh:path o2a:take_percent ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The unit rate of Unit based (9.20) and of Two part tariff (9.29)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:unit_rate ],
+        [ sh:class o2a:PlanFee ;
+            sh:description "The plans of Plan, each with its fee (9.26)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 7 ;
+            sh:path o2a:plans ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The seat rate of Per seat (9.25)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:seat_rate ],
+        [ sh:class o2a:PricingBand ;
+            sh:description "The pricing bands of Tiered usage, in ascending order (9.21)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 1 ;
+            sh:path o2a:pricing_bands ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The base amount of Parametric subscription (9.27)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:base_amount ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The agreed markup, a percentage of the cost it applies to (9.31), of Cost pass through (9.32) and on the material costs of Time and materials (9.34)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:markup_percent ],
+        [ sh:class o2a:ScopePrice ;
+            sh:description "The named scopes of Fixed price per scope, each with its price (9.35, 9.52)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 12 ;
+            sh:path o2a:scopes ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The fixed fee of Flat subscription (9.24) and of Two part tariff (9.29)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:fixed_fee ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The fee per referenced transaction of Transaction fee (9.43)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 15 ;
+            sh:path o2a:fee_per_transaction ] ;
+    sh:targetClass o2a:InterfaceTerms .
+
+o2a:OrdinaryBillableInterface a sh:NodeShape ;
+    rdfs:comment "The Billable Interface of an ordinary Offering, a Bundle included (11.25, 11.28): every published version of it requires at least one SLA metric (9.11). The Billable Interface of an external Offering keeps the SLA optional (10.31)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:OrdinaryBillableInterfaceVersion ;
+            sh:description "Its published versions, at least one (9.2, 10.27)." ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:versions ],
+        [ sh:class o2a:OrdinaryBillableInterfaceVersion ;
+            sh:description "The version effective for new Contracts; at most one is effective at a time (9.15)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:effective_version ] ;
+    sh:targetClass o2a:OrdinaryBillableInterface .
+
+o2a:OrdinaryBillableInterfaceVersion a sh:NodeShape ;
+    rdfs:comment "A published version of the Billable Interface of an ordinary Offering, with at least one SLA metric (9.11)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "The Offering Unit, which names what the equation counts, such as an hour, a seat or a call (9.50). It remains distinct from Unit Type, which classifies Nodes (9.54)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:offering_unit ],
+        [ sh:datatype xsd:date ;
+            sh:description "The start of its validity (9.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:valid_from ],
+        [ sh:description "The one business equation it configures (9.2, 9.12)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:equation ],
+        [ sh:class o2a:SLA ;
+            sh:description "At least one SLA metric (9.11); an SLA has at least one metric (9.8)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 7 ;
+            sh:path o2a:sla ],
+        [ sh:class o2a:InterfaceTerms ;
+            sh:description "Its Interface terms (9.3, 9.12)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:terms ],
+        [ sh:datatype xsd:date ;
+            sh:description "The end of its validity, if it states one (9.12)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:valid_until ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:description "The recurring interval for which it defines its charge (9.4)." ;
+            sh:in ( "MONTH" "QUARTER" "HALF_YEAR" "YEAR" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 4 ;
+            sh:path o2a:billing_period ] ;
+    sh:targetClass o2a:OrdinaryBillableInterfaceVersion .
+
+o2a:PersonHolder a sh:NodeShape ;
+    rdfs:comment "A Cap Table holder who is an individual person and not a Node (20.3)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ] ;
+    sh:targetClass o2a:PersonHolder .
+
+o2a:RevenueSplit a sh:NodeShape ;
+    rdfs:comment "A Contract that routes inbound revenue from its source collection points to its destinations (14.2) through Fixed Percentage shares (14.4). It has one of three variants (14.8)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type o2a:cap_table_allocation o2a:constructors o2a:contract_node o2a:parent o2a:retains_revenue o2a:unit_type ) ;
+    sh:property [ sh:class o2a:Wallet ;
+            sh:description "The one source collection point (14.2, 14.30). The list form is kept for the data; it holds exactly one Wallet. An integral split names integral_source instead." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:sources ],
+        [ sh:class o2a:Node ;
+            sh:description "At least two distinct party Nodes (12.1, 12.5). A party may be an external Node (12.4)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:parties ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "For an integral split, the source Node, all of whose collection points it covers (14.30, 14.31)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:integral_source ],
+        [ sh:class o2a:Milestone ;
+            sh:description "A Contract can have Milestones (12.19); when written, at least one." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 11 ;
+            sh:path o2a:milestones ],
+        [ sh:datatype xsd:string ;
+            sh:description "A Contract can carry zero or more tags (14.13, 14.14)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Share ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:shares ],
+        [ sh:description "A Revenue Split follows Draft, Signed, Active, Terminated (12.13)." ;
+            sh:in ( "DRAFT" o2a:Signed "ACTIVE" "TERMINATED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 8 ;
+            sh:path o2a:state ],
+        [ sh:datatype xsd:string ;
+            sh:description "Tags; a payment is selected when at least one of its tags exactly matches one of them (14.18, 14.21)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:tag_filter ],
+        [ sh:datatype xsd:date ;
+            sh:description "A Standalone Revenue Split may be indefinite or time-bounded (14.9)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:ends_on ],
+        [ sh:datatype xsd:string ;
+            sh:description "The agreement itself, distinct from Interface terms (12.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:terms ],
+        [ sh:class o2a:Cancellation ;
+            sh:description "Recorded when a Signed Revenue Split or Investment is cancelled before it becomes Active (12.17, 12.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 12 ;
+            sh:path o2a:cancellation ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:in ( o2a:StandaloneRevenueSplit o2a:BundleLinkedRevenueSplit "JOINT_VENTURE" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:variant ] ;
+    sh:targetClass o2a:RevenueSplit .
+
+o2a:Root a sh:NodeShape ;
+    rdfs:comment "The Node whose existence defines the organization (4.6). The organization Root is itself a Node (4.8) and is never external (4.16), so it is an internal Node. It always occupies the top of the operating hierarchy (4.9) and remains parentless (4.11). It receives its Unit Type when the organization is set up (7.2) and never terminates (7.3)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:InternalNode ;
+            sh:description "The organization root remains parentless (4.11), so nothing is above Root in the operating hierarchy (4.9)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:parent ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True for the contract node of a Joint Venture (14.12). Being a contract node is permanent (15.4). An external Node cannot be a contract node (15.2), so the flag exists only on internal Nodes." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:is_contract_node ],
+        [ sh:class o2a:NodeLifecycleStage ;
+            sh:description "The one current Node Lifecycle Stage of the Node (7.4). It must belong to the Node's Unit Type (7.5)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:lifecycle_stage ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "Root never terminates (7.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:terminated ],
+        [ sh:defaultValue "PROPORTIONAL_TO_REVENUE" ;
+            sh:description "The method by which the Node's general pool is divided among its Offerings when a P&L is read (19.10). A Node that states no allocation method uses Proportional to revenue (19.12)." ;
+            sh:in ( o2a:ProportionalToRevenue o2a:EqualSplit o2a:ProportionalToHeadcount o2a:Weighted ) ;
+            sh:maxCount 1 ;
+            sh:order 5 ;
+            sh:path o2a:allocation_method ],
+        [ sh:datatype xsd:integer ;
+            sh:description "A Node can record its employee headcount (4.4)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:employee_headcount ],
+        [ sh:class o2a:UnitType ;
+            sh:description "Root receives its Unit Type when the organization is set up (7.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:unit_type ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:name ] ;
+    sh:targetClass o2a:Root .
+
+o2a:SLA a sh:NodeShape ;
+    rdfs:comment "A service level agreement (SLA) specifies service metrics, their levels and their measurement sources within a Billable Interface version (9.8)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:SLAMetric ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 0 ;
+            sh:path o2a:metrics ] ;
+    sh:targetClass o2a:SLA .
+
+o2a:Share a sh:NodeShape ;
+    rdfs:comment "A Fixed Percentage share of a Revenue Split (14.4), in basis points, to one destination (14.2)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:ExternalNode ;
+            sh:description "An external Node; the share is then a payment to an external Node (14.2, 14.7)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:destination_node ],
+        [ sh:class o2a:Wallet ;
+            sh:description "A collection point of an internal Node (14.2)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:destination_wallet ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The share in basis points (20.4). Zero is allowed: no statement excludes it, and the revenue allocation of a Joint Venture could even give each constructor zero basis points (page Contracts, Joint Venture)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:basis_points ] ;
+    sh:targetClass o2a:Share .
+
+o2a:SharedServiceOffering a sh:NodeShape ;
+    rdfs:comment "An Offering through which a Node provides a service shared within the organization (10.1). It has no Offering Taxonomy Type, Offering Archetype, business equation or Billable Interface (10.7) and no Purchase (10.8). It explicitly selects one payment model (10.9) and states the period that its charge covers (10.13)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "The parameter of Fixed Allocation (10.12). The model reads it as the amount charged to each consuming Node for the period of the charge (10.13), as the other two payment models charge each consuming Node (10.10, 10.11); 10.12 does not say it in so many words." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:fixed_amount ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The Offering's selected percentage, the parameter of Percentage of Revenue (10.10). An omitted parameter requires its CA-SHRSVC default (10.16)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:revenue_percent ],
+        [ sh:datatype xsd:string ;
+            sh:description "An Offering can carry zero or more tags (14.13, 14.14, on the Contracts page)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 11 ;
+            sh:path o2a:tags ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True when the Offering carries the mark that it is intended for sale outside the organization (8.9). The mark does not make the Offering an external Offering or its owner an external Node (8.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:external_sale_mark ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The weight in basis points stated for the Offering, by which Weighted divides the general pool (19.19)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 13 ;
+            sh:path o2a:allocation_weight ],
+        [ sh:description "Draft, Active, Deprecated or Retired (10.23)." ;
+            sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 9 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:ConsumingNode ;
+            sh:description "The Nodes that use the shared-service Offering, each with its configured payer (10.6, 10.17)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 5 ;
+            sh:path o2a:consuming_nodes ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The parameter of Fixed per Employee (10.11)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:amount_per_employee ],
+        [ sh:description "Selected explicitly (10.9); CA-SHRSVC never selects a payment model implicitly (10.15)." ;
+            sh:in ( o2a:PercentageOfRevenue o2a:FixedPerEmployee o2a:FixedAllocation ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:payment_model ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The allocation headcount stated on the Offering, which serves only Proportional to headcount (19.17, 19.18). It is distinct from the employee headcount of a Node (19.18)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 12 ;
+            sh:path o2a:allocation_headcount ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The Shared Service Provider that provides it (10.2), one eligible internal Node (8.5): an external Node provides no shared services (10.5)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 8 ;
+            sh:path o2a:owner ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:description "The period that its charge covers (10.13)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:charge_period ] ;
+    sh:targetClass o2a:SharedServiceOffering .
+
+o2a:CapexMark a sh:NodeShape ;
+    rdfs:comment "The mark by which an internal Node records as CAPEX, capital expenditure, a cost it records directly or the cost it reads as the buyer of a Purchase (17.18, 17.19). A cost marked as CAPEX stays a Fixed Cost, Offering COGS or General COGS (17.14). O2A defines no way to depreciate it; an implementation can set one (17.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:integer ;
+            sh:description "The number of years over which the marked cost is depreciated, which a CAPEX mark can state (17.20)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:depreciation_years ] ;
+    sh:targetClass o2a:CapexMark .
+
+o2a:CostReading a sh:NodeShape ;
+    rdfs:comment "How a buyer reads the cost of a payment under a Purchase, or how the internal payer of a manual sale reads it: as a Fixed Cost, as Offering COGS or as General COGS (18.3, 18.18). A Fixed Cost reading may name one Offering of the buyer, an Offering COGS reading names exactly one and a General COGS reading names none (18.4)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "Fixed Cost, Offering COGS or General COGS (18.3, 18.18)." ;
+            sh:in ( o2a:FixedCost o2a:OfferingCOGS o2a:GeneralCOGS ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 0 ;
+            sh:path o2a:kind ],
+        [ sh:class o2a:Offering ;
+            sh:description "The Offering that takes the cost; it belongs to the buyer and is distinct from the Offering sold (18.4, 18.5)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:offering ] ;
+    sh:targetClass o2a:CostReading .
+
+o2a:Need a sh:NodeShape ;
+    rdfs:comment "A Need category configured in CA-CUSNED; Need category is another name for a Need (3.30). An Offering can provide value to customers by addressing a Need (8.3) and may address none (8.4); Addresses is the only link between an Offering and a Need (11.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:CustomerType ;
+            sh:description "A Need may identify the Customer type that has it (3.31). The slot renders a statement of the Configuration page." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:customer_type ] ;
+    sh:targetClass o2a:Need .
+
+o2a:Oracle a sh:NodeShape ;
+    rdfs:comment "An external information source, distinct from a person's human attestation; the named evidence source for current SLA and outcome Measurements (9.9)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ] ;
+    sh:targetClass o2a:Oracle .
+
+o2a:Purchase a sh:NodeShape ;
+    rdfs:comment "A Contract through which one Node buys exactly one Offering from another Node (13.1)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:description "The agreement itself, distinct from Interface terms (12.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 9 ;
+            sh:path o2a:terms ],
+        [ sh:class o2a:Milestone ;
+            sh:description "A Contract can have Milestones (12.19); when written, at least one." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 11 ;
+            sh:path o2a:milestones ],
+        [ sh:class o2a:Node ;
+            sh:description "The Node that sells (13.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:seller ],
+        [ sh:description "The business equation the Purchase uses, the one selected for the sold Offering (8.12). Only a Purchase that uses Fixed price per scope has Milestones (13.9, 13.12)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:order 3 ;
+            sh:path o2a:equation ],
+        [ sh:datatype xsd:string ;
+            sh:description "A Contract can carry zero or more tags (14.13, 14.14)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 10 ;
+            sh:path o2a:tags ],
+        [ sh:class o2a:Offering ;
+            sh:description "Exactly one Offering (13.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:offering ],
+        [ sh:class o2a:Node ;
+            sh:description "The Node that buys the Offering (13.2)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:buyer ],
+        [ sh:class o2a:CostReading ;
+            sh:description "How the buyer reads the cost: as a Fixed Cost, as Offering COGS or as General COGS, with the Offering that takes the cost when the reading names one (18.3, 18.4). Without a statement the cost is a Fixed Cost (18.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 4 ;
+            sh:path o2a:cost_reading ],
+        [ sh:class o2a:CapexMark ;
+            sh:description "The CAPEX mark that an internal buyer puts on the cost it reads as the buyer of the Purchase (17.19)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 5 ;
+            sh:path o2a:capex_mark ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Cancellation ;
+            sh:description "Recorded when a Signed Revenue Split or Investment is cancelled before it becomes Active (12.17, 12.18)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 12 ;
+            sh:path o2a:cancellation ],
+        [ sh:description "A Purchase follows Draft, Active, Terminated and is never Signed (12.11, 12.12)." ;
+            sh:in ( "DRAFT" "ACTIVE" "TERMINATED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 8 ;
+            sh:path o2a:state ],
+        [ sh:class o2a:Node ;
+            sh:description "At least two distinct party Nodes (12.1, 12.5). A party may be an external Node (12.4)." ;
+            sh:minCount 2 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 7 ;
+            sh:path o2a:parties ] ;
+    sh:targetClass o2a:Purchase .
+
+o2a:CapTableLine a sh:NodeShape ;
+    rdfs:comment "One line of a Cap Table or of a Cap Table allocation: a holder and its equity in basis points. Holders may be Nodes or individual persons; a Person holder is not a Node, while an outside legal entity uses an external Node (20.3). A basis point is one hundredth of a percentage point; 10,000 basis points equal 100 percent (20.4)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:integer ;
+            sh:description "The holder's equity, at most 10,000 basis points, 100 percent (20.4)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:basis_points ],
+        [ sh:class o2a:Node ;
+            sh:description "The holder, when it is a Node, internal or external (20.3, 6.1)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:holder_node ],
+        [ sh:class o2a:PersonHolder ;
+            sh:description "The holder, when it is a Person holder (20.3)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:holder_person ] ;
+    sh:targetClass o2a:CapTableLine .
+
+o2a:CustomerType a sh:NodeShape ;
+    rdfs:comment "A customer segment configured in CA-CUSNED (3.29, 3.4). An external Node can name one (6.4). A Customer type classifies an external Node and neither adds nor removes any of its roles (6.7). O2A describes Customer types, not individual accounts (3.33)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ] ;
+    sh:targetClass o2a:CustomerType .
+
+o2a:ExternalNode a sh:NodeShape ;
+    rdfs:comment "A Node that represents a party outside the Root organization and stays outside its operating hierarchy (4.13). An external Node has no parent (4.14), no child (4.15) and no Unit Type (5.4), so this class has none of those slots. It may act as a Contract party, Purchase buyer, seller of its external Offerings, investor, holder of another Node's equity, Revenue Split destination, lender or borrower (6.1). It can own external Offerings and sell them to internal Nodes through a Purchase (6.2, 6.3)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:CustomerType ;
+            sh:description "An external Node can name one Customer type from the organization's configuration; it says which customer segment the Node belongs to (6.4) and neither adds nor removes any of its roles (6.7). An external Node that only invests, holds equity, is a Revenue Split destination, sells external Offerings, lends or borrows needs no Customer type (6.6)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:customer_type ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:integer ;
+            sh:description "A Node can record its employee headcount (4.4)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:employee_headcount ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:id ] ;
+    sh:targetClass o2a:ExternalNode .
+
+o2a:OfferingTaxonomyType a sh:NodeShape ;
+    rdfs:comment "An organization's classification of Offerings (8.11). It lists the Unit Types whose Nodes can sell Offerings of that type (8.13), may name one standard Offering Archetype (8.16), chooses one default business equation within its admissible set (9.55) and can declare the connections its Offerings admit (11.22). Without an Offering Archetype all fourteen business equations are admissible (8.17), and so are they with the bundle Offering Archetype (11.33): the rules below cover the other nine archetypes." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:description "The one default business equation, within the admissible set (9.55). A change of default does not rewrite existing Offerings or existing Contracts (9.58)." ;
+            sh:in ( o2a:UnitBased o2a:TieredUsage o2a:VolumeUsage o2a:FlatSubscription o2a:PerSeat o2a:Plan o2a:ParametricSubscription o2a:TwoPartTariff o2a:CostPassThrough o2a:TimeAndMaterials o2a:FixedPricePerScope o2a:OutcomeBased o2a:TransactionFee o2a:PercentageTake ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 4 ;
+            sh:path o2a:default_equation ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:class o2a:Connection ;
+            sh:description "The connections its Offerings admit (11.22)." ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 5 ;
+            sh:path o2a:connections ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:description "At most one Offering Archetype (8.16). The Offering Taxonomy Type of a Bundle need not name the bundle Offering Archetype (11.36)." ;
+            sh:in ( o2a:ProfessionalService o2a:ManagedService o2a:InfrastructureCapacity o2a:BuildingBlock o2a:EnablingPlatform o2a:Application o2a:APITokenMetered o2a:DataProduct o2a:BrokerMarketplace o2a:BundleOfferingArchetype ) ;
+            sh:maxCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:archetype ],
+        [ sh:class o2a:UnitType ;
+            sh:description "The Unit Types whose Nodes can sell Offerings of this type. Root's Unit Type need not be listed (8.13)." ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:selling_unit_types ] ;
+    sh:targetClass o2a:OfferingTaxonomyType .
+
+o2a:Cancellation a sh:NodeShape ;
+    rdfs:comment "The record of a Signed Revenue Split or Investment cancelled before it became Active (12.17, 12.18)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:dateTime ;
+            sh:description "When the cancellation happened." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:at ],
+        [ sh:datatype xsd:string ;
+            sh:description "Why it happened." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:reason ] ;
+    sh:targetClass o2a:Cancellation .
+
+o2a:Loan a sh:NodeShape ;
+    rdfs:comment "A Direct Transfer marked as a loan: the Node that receives it, the borrower, then owes its amount to the Node that makes it, the lender (18.21). A loan can state a repayment date and its interest (18.23, 18.24)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:description "A fixed amount that the borrower pays to the lender on top of the amount of the loan (18.24)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:interest ],
+        [ sh:datatype xsd:string ;
+            sh:description "Zero or more tags (14.13); a manual sale carries its own tags (14.17)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 11 ;
+            sh:path o2a:tags ],
+        [ sh:datatype xsd:date ;
+            sh:description "The date by which the borrower repays the amount of the loan and pays any interest (18.23)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 0 ;
+            sh:path o2a:repayment_date ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment lands on; none when it goes to an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 10 ;
+            sh:path o2a:to_wallet ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Loan ;
+            sh:description "For a repayment of the amount of a loan, the loan it repays (18.25)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 4 ;
+            sh:path o2a:repays ],
+        [ sh:datatype xsd:date ;
+            sh:description "When the payment is made, so that a P&L for a selected period reads it (19.1)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:made_on ],
+        [ sh:class o2a:Node ;
+            sh:description "The borrower, the Node that receives the loan and owes its amount to the lender (18.21)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:to_node ],
+        [ sh:datatype xsd:decimal ;
+            sh:description "The amount, in the unit of account (17.1, 17.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:amount ],
+        [ sh:class o2a:Node ;
+            sh:description "The lender, the Node that makes the loan (18.21)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:from_node ],
+        [ sh:class o2a:Loan ;
+            sh:description "For a payment of the interest of a loan, the loan whose interest it pays (18.26)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 5 ;
+            sh:path o2a:pays_interest_of ],
+        [ sh:class o2a:Wallet ;
+            sh:description "The Wallet the payment leaves; none when it comes from an external Node (17.3, 18.8)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 9 ;
+            sh:path o2a:from_wallet ] ;
+    sh:targetClass o2a:Loan .
+
+o2a:NodeLifecycleStage a sh:NodeShape ;
+    rdfs:comment "A stage an organization uses to describe its Nodes (3.3). CA-UNILIF configures the Node Lifecycle Stages per Unit Type (3.21), and a Node's stage must belong to that Node's Unit Type (7.5). Stage strings establish no global taxonomy, stage order or transition graph (7.6): a stage has a name and a Unit Type, with no order and no transitions." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:UnitType ;
+            sh:description "The Unit Type for which CA-UNILIF configures the stage (3.21, 7.5)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:unit_type ],
+        [ sh:datatype xsd:string ;
+            sh:description "The stage string, such as \"Growth\". Stage strings establish no global taxonomy, stage order or transition graph (7.6)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ] ;
+    sh:targetClass o2a:NodeLifecycleStage .
+
+o2a:Milestone a sh:NodeShape ;
+    rdfs:comment "A Milestone of a Contract (12.19). It describes the condition that guarantees its acceptance (12.20), and its identifier is unique within its Contract (12.21)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:dateTime ;
+            sh:description "The time of acceptance (12.24)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:accepted_at ],
+        [ sh:description "Move Cash, Change Parameters or Move Equity, which take place when the Milestone is accepted (16.20)." ;
+            sh:in ( o2a:MoveCash o2a:ChangeParameters o2a:MoveEquity ) ;
+            sh:order 4 ;
+            sh:path o2a:effects ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:condition ],
+        [ sh:description "Pending or Reached; the only transition is Pending to Reached (12.22, 12.23)." ;
+            sh:in ( o2a:Pending o2a:Reached ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:state ],
+        [ sh:datatype xsd:string ;
+            sh:description "For a Purchase with Fixed price per scope, the scope of its Interface terms that the Milestone names (13.9, 13.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:scope ] ;
+    sh:targetClass o2a:Milestone .
+
+o2a:UnitType a sh:NodeShape ;
+    rdfs:comment "A category of Nodes defined by an organization, with common rules for Nodes of that type (5.1), configured with its hierarchy permissions in CA-UNITYP (3.2). Each internal Node belongs to exactly one Unit Type (5.2); an external Node has none (5.4)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:datatype xsd:boolean ;
+            sh:description "Each Unit Type explicitly states whether its Nodes may provide shared services (10.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:may_provide_shared_services ],
+        [ sh:description "The one Node archetype the Unit Type selects (5.12); different Unit Types can select the same one (5.14). Each internal Node of the type has it (5.13). It is required, so a Unit Type whose archetype is not yet determined states Unspecified, the explicit fallback (5.19)." ;
+            sh:in ( o2a:Core o2a:Supporting o2a:Generic o2a:Container o2a:Unspecified ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 2 ;
+            sh:path o2a:node_archetype ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:class o2a:HierarchyPermission ;
+            sh:description "Whether the Nodes of the type may contain children and whether they may have a parent (5.6, 5.7)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:BlankNodeOrIRI ;
+            sh:order 3 ;
+            sh:path o2a:hierarchy_permission ] ;
+    sh:targetClass o2a:UnitType .
+
+o2a:Offering a sh:NodeShape ;
+    rdfs:comment "Something a Node provides: a catalog item that can be bought, subscribed to or used (8.1). Every Offering is an ordinary Offering, a shared-service Offering or an external Offering (8.7); a Bundle is an ordinary Offering (11.25)." ;
+    sh:closed false ;
+    sh:ignoredProperties ( rdf:type o2a:amount_per_employee o2a:archetype o2a:billable_interface o2a:charge_period o2a:components o2a:consuming_nodes o2a:equation o2a:equation_changes o2a:fixed_amount o2a:payment_model o2a:revenue_percent o2a:taxonomy_type ) ;
+    sh:property [ sh:class o2a:Node ;
+            sh:description "An Offering has an owner (8.2): one eligible internal Node for an Offering that is neither a Bundle nor an external Offering (8.5), its external Node for an external Offering (8.6), the organization for a Bundle, which therefore names no owner Node (11.29)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:owner ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The weight in basis points stated for the Offering, by which Weighted divides the general pool (19.19)." ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:allocation_weight ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True when the Offering carries the mark that it is intended for sale outside the organization (8.9). The mark does not make the Offering an external Offering or its owner an external Node (8.10)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:external_sale_mark ],
+        [ sh:datatype xsd:integer ;
+            sh:description "The allocation headcount stated on the Offering, which serves only Proportional to headcount (19.17, 19.18). It is distinct from the employee headcount of a Node (19.18)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 6 ;
+            sh:path o2a:allocation_headcount ],
+        [ sh:datatype xsd:string ;
+            sh:description "An Offering can carry zero or more tags (14.13, 14.14, on the Contracts page)." ;
+            sh:nodeKind sh:Literal ;
+            sh:order 5 ;
+            sh:path o2a:tags ],
+        [ sh:description "Draft, Active, Deprecated or Retired (10.23)." ;
+            sh:in ( "DRAFT" "ACTIVE" "DEPRECATED" "RETIRED" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 3 ;
+            sh:path o2a:state ] ;
+    sh:targetClass o2a:Offering .
+
+o2a:Wallet a sh:NodeShape ;
+    rdfs:comment "A balance container owned by an internal Node or, for a Bundle Wallet, the organization; a landing or source point for value flows (17.2). A Wallet may have a negative balance, and overdraft does not imply credit, interest or a P&L cost (17.8); this model records payments, not balances." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:Offering ;
+            sh:description "For an Offering Wallet, the Offering it matches (17.4); for a Bundle Wallet, its Bundle (17.6)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 3 ;
+            sh:path o2a:offering ],
+        [ sh:description "Default Wallet, Offering Wallet or Bundle Wallet (17.4, 17.6)." ;
+            sh:in ( o2a:DefaultWallet o2a:OfferingWallet o2a:BundleWallet ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:order 1 ;
+            sh:path o2a:kind ],
+        [ sh:class o2a:InternalNode ;
+            sh:description "The internal Node that owns the Wallet (17.2): O2A tracks no Wallet for an external Node (17.7). An Offering Wallet belongs to the owner of its Offering (17.5). A Bundle Wallet names none: the organization owns it (17.2)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:owner ] ;
+    sh:targetClass o2a:Wallet .
+
+o2a:InternalNode a sh:NodeShape ;
+    rdfs:comment "A Node of the organization, inside its operating hierarchy (4.13). It belongs to exactly one Unit Type (5.2) and has exactly one current Node Lifecycle Stage (7.4). It has the Node archetype selected for its Unit Type (5.13), read through unit_type, and none of its own. The parent links between internal Nodes form the operating hierarchy, with Root at the top (4.9, 4.10)." ;
+    sh:closed true ;
+    sh:ignoredProperties ( rdf:type ) ;
+    sh:property [ sh:class o2a:InternalNode ;
+            sh:description "The Parent of the Node: Parent describes a relationship between Nodes (5.22), possible when the applicable Unit Types permit it (5.5). An ordinary internal non-root Node without an explicit parent is a direct child of Root (4.12). The range is InternalNode, because an external Node has no child (4.15). Parent reassignment changes only the operating hierarchy and preserves equity (7.7, 7.8); ownership and investment eligibility are not constrained by the operating hierarchy (7.9)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 1 ;
+            sh:path o2a:parent ],
+        [ sh:defaultValue "PROPORTIONAL_TO_REVENUE" ;
+            sh:description "The method by which the Node's general pool is divided among its Offerings when a P&L is read (19.10). A Node that states no allocation method uses Proportional to revenue (19.12)." ;
+            sh:in ( o2a:ProportionalToRevenue o2a:EqualSplit o2a:ProportionalToHeadcount o2a:Weighted ) ;
+            sh:maxCount 1 ;
+            sh:order 5 ;
+            sh:path o2a:allocation_method ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 6 ;
+            sh:path o2a:id ],
+        [ sh:class o2a:NodeLifecycleStage ;
+            sh:description "The one current Node Lifecycle Stage of the Node (7.4). It must belong to the Node's Unit Type (7.5)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 2 ;
+            sh:path o2a:lifecycle_stage ],
+        [ sh:class o2a:UnitType ;
+            sh:description "The one Unit Type of the Node (5.2), which it references in CA-UNITYP (5.3)." ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:unit_type ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 7 ;
+            sh:path o2a:name ],
+        [ sh:datatype xsd:integer ;
+            sh:description "A Node can record its employee headcount (4.4)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 8 ;
+            sh:path o2a:employee_headcount ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True once the Node has terminated; written only when true, so an absent value means the Node has not terminated. Root never terminates (7.3), so Root never carries it; a contract node terminates only together with its Joint Venture, in the same act (15.6, 15.7)." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 4 ;
+            sh:path o2a:terminated ],
+        [ sh:datatype xsd:boolean ;
+            sh:description "True for the contract node of a Joint Venture (14.12). Being a contract node is permanent (15.4). An external Node cannot be a contract node (15.2), so the flag exists only on internal Nodes." ;
+            sh:maxCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 3 ;
+            sh:path o2a:is_contract_node ] ;
+    sh:targetClass o2a:InternalNode .
+
+o2a:Node a sh:NodeShape ;
+    rdfs:comment "An organizational unit (4.1): a team, department, business unit, subsidiary, shared vehicle or another discrete organizational group (4.2). Subject to its applicable rules, a Node can own resources, provide services and enter Contracts (4.3). A natural person is never a Node (4.5). Every Node is an internal Node or an external Node, and its class says which (4.13): there is no separate flag that could contradict it, and Root, an internal Node, is never external (4.16)." ;
+    sh:closed false ;
+    sh:ignoredProperties ( rdf:type o2a:allocation_method o2a:customer_type o2a:is_contract_node o2a:lifecycle_stage o2a:parent o2a:terminated o2a:unit_type ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 1 ;
+            sh:path o2a:name ],
+        [ sh:maxCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:order 0 ;
+            sh:path o2a:id ],
+        [ sh:datatype xsd:integer ;
+            sh:description "A Node can record its employee headcount (4.4)." ;
+            sh:maxCount 1 ;
+            sh:minInclusive 0 ;
+            sh:nodeKind sh:Literal ;
+            sh:order 2 ;
+            sh:path o2a:employee_headcount ] ;
+    sh:targetClass o2a:Node .
+
