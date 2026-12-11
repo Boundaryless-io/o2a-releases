@@ -24,6 +24,8 @@ The reading aids add no rules. [Actions](docs/11-actions.md) arranges the same s
 
 [AGENTS.md](AGENTS.md) tells an agent how to help a person or an organization with O2A: to understand it, to read their own documents through it, to design their configuration, to map their software onto it, and to do the things it governs. It works for any agent that reads files, and Claude users can install the same instructions as a skill, from [kit/skills/o2a](kit/skills/o2a/SKILL.md).
 
+**Install the skill:** download [o2a-skill.zip](https://github.com/Boundaryless-io/o2a-releases/raw/main/kit/o2a-skill.zip), then unpack it into `~/.claude/skills/` for Claude Code, or upload it under Customize, then Skills, in Claude on the web, on the desktop or on the phone. [How to use it](kit/README.md#how-to-use-it) gives the commands.
+
 The [formal model](formal/README.md) renders O2A in LinkML, with JSON Schema, SHACL and OWL generated from it, and the guide uses it to check a file and name the statements the file breaks. It is non-normative: where the model and a statement disagree, the statement wins.
 
 The pages [O2A for agents](docs/15-o2a-for-agents.md) and [Formal model](docs/16-formal-model.md) say how to get the guide, how we suggest you use it, and who each format of the model is for.

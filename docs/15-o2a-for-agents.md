@@ -15,7 +15,21 @@ With the instructions come the 503 statements, the 73 acts of the [Actions](11-a
 
 ## Get it
 
-- **Claude Code:** copy the folder `kit/skills/o2a` of the repository into `.claude/skills/` of your project, or into `~/.claude/skills/` to have it in every project. Claude uses it when you ask about O2A, and you can call it with `/o2a`.
+- **Claude Code:** download the skill and unpack it into `~/.claude/skills/`, to have it in every project, or into `.claude/skills/` of one project. On macOS and Linux:
+
+  ```
+  curl -L -o o2a-skill.zip https://github.com/Boundaryless-io/o2a-releases/raw/main/kit/o2a-skill.zip
+  mkdir -p ~/.claude/skills && unzip -o o2a-skill.zip -d ~/.claude/skills/
+  ```
+
+  On Windows, in PowerShell:
+
+  ```
+  curl.exe -L -o o2a-skill.zip https://github.com/Boundaryless-io/o2a-releases/raw/main/kit/o2a-skill.zip
+  Expand-Archive o2a-skill.zip -DestinationPath $HOME\.claude\skills -Force
+  ```
+
+  If you have cloned the repository, copy the folder `kit/skills/o2a` instead. Claude uses the skill when you ask about O2A, and you can call it with `/o2a`.
 - **Claude on the web, on the desktop or on the phone:** download [o2a-skill.zip](https://github.com/Boundaryless-io/o2a-releases/raw/main/kit/o2a-skill.zip) and upload it as a skill, under Customize, then Skills. Code execution must be on.
 - **Another agent that reads skills:** the skill follows the open [Agent Skills](https://agentskills.io) format, which other agents read too, such as Codex and GitHub Copilot in VS Code. Copy the folder `kit/skills/o2a` into the skills folder your agent reads.
 - **Any other agent:** have it read `AGENTS.md` at the root of the repository. Many coding agents read it on their own when they work in the folder.
