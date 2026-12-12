@@ -2,10 +2,9 @@
 id: https://w3id.org/o2a
 name: o2a
 title: 'O2A, Open Organization Alliance: formal model (non-normative)'
-description: 'Informative rendering of O2A 1.0 of 10 December 2026, page by page. Every element names the statements
-  it renders (see_also, permanent identifiers S1...; the number in brackets is the citation number in this release). The statements
-  are O2A: where this model differs from a statement, the statement prevails. Rules this model cannot check are listed in the comments
-  of their class.'
+description: 'Informative rendering of O2A 1.0 of 10 December 2026, page by page. Every element names the statements it renders (see_also,
+  permanent identifiers S1...; the number in brackets is the citation number in this release). The statements are O2A: where this model
+  differs from a statement, the statement prevails. Rules this model cannot check are listed in the comments of their class.'
 license: https://opensource.org/license/mit
 version: '2026-12-10'
 see_also:
@@ -2910,6 +2909,8 @@ classes:
         slot_conditions:
           equation:
             equals_string: FIXED_PRICE_PER_SCOPE
+          milestones:
+            value_presence: PRESENT
       postconditions:
         slot_conditions:
           milestones:
@@ -3488,6 +3489,13 @@ classes:
         slot_conditions:
           repays:
             value_presence: ABSENT
+    - description: The repayment of a loan or the payment of its interest is never a loan (18.22).
+      preconditions:
+        slot_conditions:
+          id:
+            value_presence: PRESENT
+      postconditions:
+        slot_conditions:
           pays_interest_of:
             value_presence: ABSENT
     any_of:

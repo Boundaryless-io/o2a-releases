@@ -12,7 +12,7 @@ The model has 73 classes, and one more, `OrganizationData`, that holds the lists
 |---|---|
 | [o2a.yaml](o2a.yaml) | the model in LinkML, the source of everything else |
 | [o2a.schema.json](o2a.schema.json) | JSON Schema, generated: the fields, the lists of values and the rules |
-| [o2a.shacl.ttl](o2a.shacl.ttl) | SHACL shapes, generated: the fields, and the class of the object each reference points to |
+| [o2a.shacl.ttl](o2a.shacl.ttl) | SHACL shapes, generated: the fields, the rules, and the class of the object each reference points to |
 | [o2a.owl.ttl](o2a.owl.ttl) | OWL, generated: the classes and their hierarchy |
 | [o2a-statements-and-terms.ttl](o2a-statements-and-terms.ttl) | the statements and the glossary terms in RDF and SKOS, also in [JSON-LD](o2a-statements-and-terms.jsonld) |
 | [o2a-map.json](o2a-map.json) | for each class and field, the statements it renders; for each statement, its status |
@@ -44,7 +44,6 @@ Where a statement leaves a detail unsaid and the model has to choose, the choice
 - Rules between different objects, for example that the seller of a Purchase owns the Offering (13.4). The class of the object a reference points to is checked, by SHACL and by the checker of the agent kit.
 - The history of states and events over time, such as payments and routings: the model sees a picture of the data.
 - Distinct elements in a list (12.5).
-- The rules of the form "if ... then ..." are in the JSON Schema only: SHACL and OWL do not run them.
 - A yes-or-no field is written only when it is true, such as `terminated` and `marked_required`, because the generated JSON Schema cannot require a value of true or false.
 - Decimals become JSON numbers: software that handles amounts reads them as exact decimals. Default values, such as the allocation method of a Node (19.12), are applied by whoever reads the data.
 

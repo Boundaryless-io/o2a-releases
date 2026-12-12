@@ -4572,7 +4572,14 @@
       "18.22"
      ],
      "post_slots": [
-      "repays",
+      "repays"
+     ]
+    },
+    {
+     "statements": [
+      "18.22"
+     ],
+     "post_slots": [
       "pays_interest_of"
      ]
     }

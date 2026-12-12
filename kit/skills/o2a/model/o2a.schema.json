@@ -2814,6 +2814,48 @@
         },
         "Loan": {
             "additionalProperties": false,
+            "allOf": [
+                {
+                    "if": {
+                        "properties": {
+                            "id": {}
+                        },
+                        "required": [
+                            "id"
+                        ]
+                    },
+                    "then": {
+                        "not": {
+                            "required": [
+                                "repays"
+                            ]
+                        },
+                        "properties": {
+                            "repays": {}
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "id": {}
+                        },
+                        "required": [
+                            "id"
+                        ]
+                    },
+                    "then": {
+                        "not": {
+                            "required": [
+                                "pays_interest_of"
+                            ]
+                        },
+                        "properties": {
+                            "pays_interest_of": {}
+                        }
+                    }
+                }
+            ],
             "anyOf": [
                 {
                     "properties": {
@@ -2833,14 +2875,6 @@
                 }
             ],
             "description": "A Direct Transfer marked as a loan: the Node that receives it, the borrower, then owes its amount to the Node that makes it, the lender (18.21). A loan can state a repayment date and its interest (18.23, 18.24).",
-            "if": {
-                "properties": {
-                    "id": {}
-                },
-                "required": [
-                    "id"
-                ]
-            },
             "properties": {
                 "amount": {
                     "description": "The amount, in the unit of account (17.1, 17.3).",
@@ -2925,18 +2959,6 @@
                 "amount",
                 "made_on"
             ],
-            "then": {
-                "not": {
-                    "required": [
-                        "repays",
-                        "pays_interest_of"
-                    ]
-                },
-                "properties": {
-                    "pays_interest_of": {},
-                    "repays": {}
-                }
-            },
             "title": "Loan",
             "type": "object"
         },
@@ -4792,10 +4814,15 @@
                         "properties": {
                             "equation": {
                                 "const": "FIXED_PRICE_PER_SCOPE"
+                            },
+                            "milestones": {
+                                "items": {},
+                                "type": "array"
                             }
                         },
                         "required": [
-                            "equation"
+                            "equation",
+                            "milestones"
                         ]
                     },
                     "then": {
