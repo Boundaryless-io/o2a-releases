@@ -18,7 +18,7 @@ The model is written once, in LinkML, and the other formats are generated from i
 |---|---|---|
 | LinkML (`o2a.yaml`) | the model itself: classes, fields, lists of values and rules, each with the statements it renders | you want to read the model, or generate another format from it |
 | JSON Schema (`o2a.schema.json`) | the fields, the lists of values and the rules | you write software, in any language, and want the check in your tests or your pipeline |
-| SHACL (`o2a.shacl.ttl`) | the fields, and the class of the object each reference points to | your data is in RDF or in a knowledge graph |
+| SHACL (`o2a.shacl.ttl`) | the fields, the rules, and the class of the object each reference points to | your data is in RDF or in a knowledge graph |
 | OWL (`o2a.owl.ttl`) | the classes and their hierarchy | you work with ontology tools, or link O2A to another vocabulary |
 | RDF and JSON-LD (`o2a-statements-and-terms`) | the 503 statements and the 215 glossary terms, each with an identifier | you want to point at a statement or a term from your own data |
 
